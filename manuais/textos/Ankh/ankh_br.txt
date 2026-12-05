@@ -1,0 +1,169 @@
+Preparação
+• Cada jogador escolhe um dos poderosos deuses do Egito entre aqueles disponíveis e pega os seguintes componentes pertencentes a esse deus:
+➤ Miniatura do Deus
+➤ 6 miniaturas de Guerreiro
+➤ Tabuleiro do Deus
+➤ Tabuleiro de Fusão
+➤ Fichas de Ankh
+➤ Conjunto de 7 Cartas de Batalha
+➤ Carta de Auxílio ao Jogador
+➤ Se o jogador tiver Rá, ele pega as 3 Fichas de Sol. Se o jogador tiver Osíris, ele pega as 3 Fichas de Submundo. Se o jogador tiver Amon, ele pega a Ficha de Amon.
+• Cada jogador começa com 1 Ficha de Seguidor. Coloquem as Fichas de Seguidor restantes em uma reserva geral, onde todos os jogadores possam alcançá-las.
+IMPORTANTE: os Seguidores não são limitados. Se vocês ficarem sem, usem qualquer coisa para substituí-los.
+Cada jogador coloca 6 das suas Fichas de Ankh no tabuleiro do seu deus, nos espaços ao longo da linha de baixo, sob os Poderes do Ankh bloqueados. Eles mantêm as Fichas de Ankh restantes perto deles, formando uma reserva pessoal de Fichas de Ankh.
+• Determinem aleatoriamente o primeiro jogador (ou escolham o jogador que tiver mais gatos). Os outros jogadores jogam na ordem do sentido horário ao redor da mesa.
+• Na ordem inversa dos jogadores, começando pelo último, cada jogador coloca sua Ficha de Ankh de plástico no espaço de baixo da Trilha de Devoção, formando uma pilha. Assim, a Ficha de Ankh do primeiro jogador deve estar no topo, começando com mais Devoção.
+• Coloquem os 4 Marcadores de Ação nas Trilhas de Ação do Tabuleiro Central, nos espaços iniciais correspondentes ao número de jogadores na partida.
+• Coloquem o Marcador de Evento no primeiro espaço da Trilha de Eventos.
+• Escolham um cenário no Livro de Cenários (todos os jogadores devem concordar com um, ou escolham
+aleatoriamente). Cada cenário lista os números de jogadores possíveis. Certifiquem-se de que o cenário escolhido é compatível com o número de jogadores.
+• Coloquem os Monumentos (Pirâmides, Templos e Obeliscos), Fichas de Ordem de Conflito e Camelos no
+tabuleiro, como mostrado no diagrama de preparação do cenário (nem todos os cenários requerem que vocês coloquem Camelos). Coloquem o resto dos Monumentos, Fichas de Ordem de Conflito, Ficha de Desempate de Batalha e Camelos de lado, na reserva geral.
+Observação: Fichas de Ordem de Conflito não pertencem a nenhum espaço específico no tabuleiro. Elas são atribuídas a uma região inteira.
+• Coloquem suas miniaturas e Fichas de Ankh (nos Monumentos que controlam) no tabuleiro, como mostrado na preparação do cenário. O primeiro jogador é o jogador nº 1 na preparação do cenário, o jogador à esquerda dele é o jogador nº 2, e assim por diante.
+• Escolham (todos concordam ou escolham aleatoriamente) uma Carta de Guardião Nível 1, uma Nível 2 e uma Nível 3 e as coloquem ao lado do Tabuleiro de Jogo. Então, coloquem um número das miniaturas de Guardião delas ao lado das cartas, de acordo com a quantidade de jogadores:
+➤ 2 Jogadores: usem 1 miniatura de Guardião de cada tipo
+➤ 3 Jogadores: usem 2 miniaturas de Guardião de cada tipo
+➤ 4 ou 5 Jogadores: usem todas as miniaturas de Guardião de cada tipo disponíveis (3 para Guardiões de base pequena, 2 para Guardiões de base grande).
+• Sigam quaisquer Regras de Preparação Adicionais descritas no Livro de Cenários.
+
+VENCENDO A PARTIDA
+Há 3 formas de se tornar o único Deus do Egito e vencer a partida:
+➤ Um jogador vence imediatamente quando sua Ficha de Ankh alcança o último espaço no topo da Trilha
+de Devoção.
+➤ Um jogador vence imediatamente se for o único deus restante na partida depois do 4º evento de Conflito (se não restar nenhum deus em jogo nesse estágio, a partida termina em empate e o povo do Egito se torna ateu).
+➤ Se nenhuma das condições acima for atendida, vence a partida o jogador com mais Devoção depois
+que o último evento na trilha for resolvido.
+
+COMO JOGAR
+Ankh é jogado em turnos. Durante seu turno, um jogador realiza 1 ou 2 ações. Às vezes, a ação de um jogador também aciona um evento. Depois de resolver completamente a(s) ação(ões) e o evento (se um tiver sido acionado), o turno do jogador ativo termina e o próximo jogador no sentido horário realiza seu turno.
+
+AÇÕES
+Há 4 ações possíveis que um jogador pode realizar durante seu turno:
+• Mover Miniaturas
+• Invocar Miniatura
+• Ganhar Seguidores
+• Desbloquear Poder do Ankh
+Cada ação é mostrada como uma trilha no Tabuleiro Central.
+Para escolher uma ação, o jogador desliza o Marcador de Ação correspondente 1 espaço para a direita na trilha, e então realiza a ação completamente. Um jogador pode escolher uma Ação mesmo se não puder resolvê-la.
+Se o Marcador de Ação escolhido atingir o espaço mais à direita da trilha (fundo branco), um evento é acionado.
+Primeiro, resolvam completamente a ação do jogador que acionou o evento. Em seguida, resolvam o evento, avançando o Marcador de Evento 1 espaço para a direita na Trilha de Eventos. Depois de resolver o evento, devolvam o Marcador de Ação para a posição inicial na Trilha de Ação (o espaço correspondente ao número de jogadores no começo da partida).
+IMPORTANTE: se um jogador acionar um evento com sua primeira ação, ele não pode realizar uma segunda ação.
+Depois de realizar sua primeira ação, se o jogador não acionou um evento, ele pode escolher uma segunda ação. A segunda ação deve estar em uma linha mais baixa do Tabuleiro Central do que a primeira ação escolhida.
+OBSERVAÇÃO: mesmo se não puder resolver a segunda ação por algum motivo, o jogador ainda deve mover o Marcador de Ação correspondente. Os únicos casos em que um jogador move um único marcador no seu turno são: se acionar um evento com sua primeira ação, se sua primeira ação for Desbloquear um Poder do Ankh ou se ele estiver em uma Fusão.
+
+MOVER MINIATURAS
+Posicionar suas miniaturas corretamente é vital se você quiser tirar o máximo de proveito possível de cada região.
+Muitas situações na partida requerem que miniaturas estejam adjacentes a outra miniatura ou Monumento. Outras vezes, pode ser vantajoso ocupar um espaço simplesmente para que seu oponente não o possa fazer.
+Quando realizar a ação Mover Miniaturas, o jogador pode mover em 1, 2 ou 3 espaços todas as suas miniaturas no tabuleiro.
+As miniaturas podem se mover por espaços ocupados por miniaturas pertencentes a qualquer jogador ou por Monumentos e quaisquer outras fichas; elas podem atravessar Espaços de Água, Rios e Caravanas de Camelos, mas devem terminar seu movimento em um espaço vazio que não seja um Espaço de Água. Cada espaço no tabuleiro só pode ser ocupado por 1 miniatura ou 1 Monumento de cada vez.
+Observação: o controle dos Monumentos não muda por causa de movimentos. Os jogadores ganham (ou perdem) o controle de Monumentos durante eventos de Controlar Monumento.
+
+INVOCAR MINIATURA
+Os deuses têm imenso poder, mas até eles precisam do apoio de Guerreiros e Guardiões para espalhar seu domínio pelo território. 
+A ação Invocar Miniatura permite a um jogador escolher 1 miniatura da sua reserva (Guerreiro ou Guardião) e a colocar no Tabuleiro de Jogo. Essa miniatura deve ser colocada em um espaço vazio que não seja de Água, adjacente a uma das miniaturas do jogador que já esteja no tabuleiro, ou adjacente a um Monumento que esse jogador controle (lembre-se de que a adjacência requer que eles estejam na mesma região).
+
+GANHAR SEGUIDORES
+Todo ser divino precisa de Seguidores para realizar sua vontade. Os Seguidores são a chave para construir novos Monumentos em honra dos deuses e para desbloquear Poderes do Ankh.
+Ao realizar uma ação Ganhar Seguidores, o jogador ganha um número de Seguidores igual ao número de Monumentos (tanto os sob seu controle quanto os neutros) adjacentes a quaisquer miniaturas dele. O jogador pega esse número de Seguidores da reserva geral e os adiciona à sua reserva.
+
+DESBLOQUEAR PODER DO ANKH
+O Tabuleiro do Deus de um jogador mostra todos os Poderes do Ankh disponíveis. Os Poderes do Ankh só podem ser usados depois de terem sido desbloqueados pela ação Desbloquear Poder do Ankh. Os Poderes do Ankh são divididos em 3 níveis e são mostrados no Tabuleiro do Deus em 3 colunas. Cada deus pode ter, no máximo, 2 Poderes do Ankh desbloqueados em cada nível. 
+As Fichas de Ankh usadas para marcar os Poderes do Ankh desbloqueados ficam em uma fila na parte de baixo do Tabuleiro do Deus, com 2 fichas em cada coluna. Sempre que um jogador realizar uma ação Desbloquear Poder do Ankh, ele move a Ficha de Ankh mais à esquerda nessa fila para o Poder do Ankh à sua escolha na mesma coluna. Isso significa que dois Poderes do Ankh Nível 1 devem ser desbloqueados
+antes que um poder Nível 2 possa ser desbloqueado, e assim por diante. Sempre que um Poder do Ankh for desbloqueado,
+o jogador deve sacrificar um número de seus Seguidores igual ao nível do poder que está desbloqueando (1, 2 ou 3). Os Seguidores sacrificados são tirados da reserva do jogador e devolvidos para a reserva geral.
+Se um jogador não tiver Seguidores suficientes, ou se já tiver desbloqueado todos os seus Poderes do Ankh, ele ainda pode realizar essa ação ao mover o Marcador de Ação, mas sem ganhar nenhum benefício (sem sacrificar nenhum Seguidor).
+
+Controlando Guardiões
+Às vezes, quando um jogador realiza uma ação Desbloquear Poder do Ankh, ele revela um símbolo de Guardião no seu Tabuleiro do Deus. Isso significa que o deus adquiriu poder suficiente para atrair um Guardião para seu serviço.
+Quando um jogador revela um símbolo de Guardião na coluna de Nível 1 do seu Tabuleiro do Deus, ele ganha controle de 1 miniatura da Carta do Guardião Nível 1 e a adiciona à sua reserva. Da mesma forma, quando ele revela o símbolo do Guardião Nível 2, ele ganha controle de um Guardião Nível 2, e assim por diante. Em todos os casos, se não houver mais miniaturas disponíveis naquela Carta de Guardião, o jogador não ganha nada.
+Quando um jogador adiciona uma miniatura de Guardião à sua reserva, ele deve acoplar uma das suas bases coloridas do tamanho adequado à miniatura. Isso deixará claro qual jogador controla um Guardião específico quando ele estiver no tabuleiro. Se o jogador não tiver uma base disponível do tamanho adequado, ele não pode pegar a miniatura do Guardião.
+Os Guardiões na reserva de um jogador podem ser invocados para o tabuleiro com a ação Invocar Miniatura.
+
+EVENTOS
+Conforme o conflito entre os deuses se desenrola, eventos importantes marcam a passagem do tempo. Monumentos são erguidos, caravanas dividem as terras e conflitos violentos mudam o equilíbrio de poder. Todos esses eventos são representados na Trilha de Eventos, que serve como linha do tempo do jogo.
+Quando um Marcador de Ação atinge o espaço mais à direita da trilha, um evento é acionado depois que a ação for resolvida. Mova o Marcador de Evento para o próximo espaço na Trilha de Eventos. Então, resolva o evento mostrado naquele espaço. Existem dois tipos de espaços de evento: eventos individuais (espaços redondos) e conflitos (espaços quadrados). Eventos individuais envolvem apenas o jogador que acionou o evento. Conflitos, por outro lado, envolvem todos os jogadores.
+Depois que o evento for resolvido, o Marcador de Ação volta para o espaço correspondente ao número de jogadores no começo da partida.
+
+
+CONTROLAR MONUMENTO
+Monumentos são elementos estratégicos essenciais no Tabuleiro de Jogo. Eles são a principal fonte para ganhar Seguidores, ajudam os deuses a estabelecer sua presença na terra e podem ser reforçados com os Poderes do Ankh.
+Quando um jogador aciona um evento de Controlar Monumento, ele pode ganhar o controle de 1 Monumento neutro à sua escolha, desde que tenha pelo menos 1 miniatura adjacente a esse Monumento. O jogador coloca uma das Fichas de Ankh da sua reserva no Monumento para indicar seu controle.
+Se não houver Monumentos neutros restantes no tabuleiro quando esse evento for acionado, o jogador ganha o controle de um Monumento controlado por outro jogador. O jogador que acionou o evento ainda deve ter pelo menos 1 miniatura adjacente ao Monumento que deseja controlar.
+Se cumprir esse requerimento, ele remove a Ficha de Ankh do outro jogador do Monumento (devolvendo-a para a reserva daquele jogador) e a substitui por uma das suas.
+Se o jogador não estiver adjacente a um Monumento válido, ou se não tiver Fichas de Ankh na sua reserva, ele não ganha nenhum benefício por resolver esse evento (mas o Marcador de Evento é movido mesmo assim).
+
+CARAVANA DE CAMELOS
+Posicionando grandes Caravanas de Camelos, os deuses são capazes de redesenhar as fronteiras que dividem as terras. O evento de Caravana de Camelos permite a um jogador dividir uma região em 2 novas regiões menores, mudando o equilíbrio de poder e atrapalhando os planos dos oponentes.
+O jogador que acionou o evento de Caravana de Camelos pode colocar uma linha de até 6 Camelos da reserva geral no tabuleiro. Os Camelos são colocados nas linhas que separam os espaços; 1 Camelo por cada lado do hexágono (não em Rios ou Espaços de Água). O jogador deve colocar uma linha de Camelos conectando dois dos seguintes elementos do tabuleiro: Rios, Espaços de Água, outros Camelos ou as bordas externas do mapa. As duas novas regiões criadas por essa divisão devem ter pelo menos 6 espaços de tamanho (sem contar Espaços de Água).
+Depois de dividir uma região em duas novas regiões, o jogador escolhe uma das novas regiões para manter a Ficha de Ordem de Conflito da região original. O jogador deve, então, pegar a Ficha de Ordem de Conflito de menor número na reserva e colocá-la na nova região sem uma ficha. Finalmente, o jogador pode trocar a Ficha de Ordem de Conflito de uma das duas novas regiões por qualquer Ficha de Ordem de Conflito que já esteja no tabuleiro. Isso vai mudar a ordem em que as regiões são resolvidas durante conflitos.
+
+CONFLITO
+Na luta divina pela imortalidade, o conflito é tão sangrento quanto inevitável. Ter suas forças preparadas e posicionadas quando um Conflito acontece é a chave para a vitória final.
+O Conflito é um evento global que afeta todas as regiões e envolve todos os jogadores. Além de determinar quando ele acontece, o jogador que acionar o evento de Conflito também recebe uma vantagem especial em caso de empate em uma Batalha.
+A Ficha de Desempate de Batalha é entregue no começo de cada evento de Conflito para o jogador que acionou o evento, que a mantém virada para cima. Ela pode ser usada para vencer 1 Batalha empatada durante o evento (consulte Resolução da Batalha na página 24). Uma vez usada, a ficha é virada para baixo para indicar que não pode mais ser usada durante esse evento de Conflito. Depois que o evento for totalmente resolvido, a Ficha de Desempate de Batalha é devolvida para a reserva geral.
+Quando um evento de Conflito é acionado, cada região no Tabuleiro de Jogo é resolvida em ordem, seguindo as Fichas de Ordem de Conflito do número mais baixo para o mais alto:
+➤ Regiões sem miniaturas são ignoradas.
+➤ Se uma região tiver miniaturas pertencentes a apenas 1 jogador, esse jogador Domina essa região.
+➤ Se uma região tiver miniaturas pertencentes a 2 ou mais jogadores, acontece uma Batalha.
+
+Dominação
+Durante um evento de Conflito, se todas as miniaturas em uma região pertencerem a um único jogador, esse jogador domina a região automaticamente. Primeiro, ele ganha 1 de Devoção por cada maioria de Monumentos que tiver.
+Para ter uma maioria, ele precisa controlar o maior número de Monumentos de um tipo específico na região do que qualquer outro oponente. Depois, ele ganha 1 de Devoção por dominar a região.
+
+Batalha
+Durante um evento de Conflito, uma Batalha acontece em cada região em que pelo menos 2 jogadores tiverem pelo menos 1 miniatura presente. As etapas a seguir são realizadas em ordem para resolver cada Batalha durante um evento de Conflito:
+1. Selecionem e Revelem as Cartas: Cada jogador com pelo menos 1 miniatura na região escolhe, em segredo, 1 das Cartas de Batalha na sua mão e a coloca, virada para baixo, à sua frente. Todas as cartas escolhidas são reveladas simultaneamente.
+2. Construir Monumentos: Resolvam todas as Cartas de Batalha Construir Monumento reveladas em ordem crescente na Trilha de Devoção,
+começando pelo jogador com menos Devoção. Os efeitos das Cartas de Batalha são explicados em detalhes na página 29.
+3. Resolver Pragas: Resolvam todas as Cartas de Batalha Praga de Gafanhotos reveladas. Os efeitos das Cartas de Batalha são explicados
+em detalhes na página 29.
+4. Maioria de Monumentos: Primeiro, determinem quais jogadores têm a maioria de cada tipo de Monumento. Para ter uma maioria, o jogador precisa controlar mais Monumentos de um tipo específico na região do que qualquer outro oponente. Então, deem a cada jogador (em ordem inversa de Devoção) 1 de Devoção por maioria que ele tiver.
+5. Resolução da Batalha: Todos os jogadores com miniaturas na região calculam sua força total na Batalha. Cada miniatura proporciona 1 de força, mas as habilidades individuais dos Guardiões, os Poderes Divinos ou os Poderes do Ankh podem aumentar esse valor. Cada Carta de Batalha também tem um valor de força bônus, que é somado ao total do jogador (desde que ele tenha alguma miniatura na região). O jogador com maior força total vence a Batalha. Ele ganha 1 de Devoção e mata todas as miniaturas inimigas na região (Guerreiros e Guardiões, já que os deuses não podem ser mortos). Se 2 ou mais jogadores empatarem em maior força total e um dos jogadores empatados tiver a Ficha de Desempate de Batalha virada para cima, ele pode usá-la para desempatar e vencer a Batalha. A ficha é virada para baixo e não pode ser usada de novo em nenhuma Batalha que ocorra durante esse evento de Conflito. Se 2 ou mais jogadores estiverem empatados e a Ficha de Desempate de Batalha não for usada, todos os jogadores perdem a Batalha. Todas as miniaturas na região são mortas (exceto os deuses). As miniaturas mortas são devolvidas para as reservas dos jogadores.
+IMPORTANTE: todas as Cartas de Batalha que um jogador usou devem ficar viradas para cima perto dele, claramente visíveis para todos os outros jogadores. As cartas que um jogador usou funcionam como informação aberta para os oponentes considerarem quando tentarem superar uns aos outros.
+
+
+
+RESUMO DAS REGRAS
+SEQUÊNCIA DO TURNO
+➤ Os jogadores se revezam em turnos, realizando 1 ou 2 ações por turno.
+➤ Escolha sua primeira ação, avance o Marcador de Ação dela, resolva a ação.
+Evento acionado: avance o Marcador de Evento, resolva o evento, encerre seu turno. 
+Nenhum evento acionado: realize uma segunda ação.
+➤ Escolha sua segunda ação de uma linha abaixo da linha da primeira ação, avance o Marcador de Ação dela, resolva a ação.
+Evento acionado: avance o Marcador de Evento, resolva o evento, encerre seu turno.
+Nenhum evento acionado: encerre seu turno.
+Observação: você deve avançar um segundo marcador se possível, mesmo se não puder ou não quiser realizar uma segunda ação.
+AÇÕES
+Mover Miniaturas:
+Mova cada uma das suas miniaturas até 3 espaços.
+Invocar Miniatura:
+Coloque 1 miniatura da sua reserva no tabuleiro, adjacente a uma das suas miniaturas ou dos Monumentos controlados por você.
+Ganhar Seguidores:
+Ganhe 1 Seguidor por cada Monumento (seu ou neutro) que esteja adjacente a miniaturas suas.
+Desbloquear Poderes do Ankh:
+Sacrifique um número de Seguidores igual ao nível do próximo Poder do Ankh que você pode desbloquear.
+Ganhe o controle de uma miniatura de Guardião do mesmo nível se o símbolo dela for revelado.
+EVENTOS
+Controlar Monumento:
+Ganhe o controle de 1 Monumento neutro adjacente a uma miniatura sua. Se não houver Monumentos neutros no tabuleiro, ganhe o controle do Monumento adjacente que for controlado por um oponente em vez disso.
+Caravana de Camelos:
+Coloque até 6 Camelos para dividir uma região em 2 novas regiões com tamanho de pelo menos 6 espaços. Coloque a próxima Ficha de Ordem de Conflito em uma das novas regiões. Então, você pode trocar a ficha de uma das duas novas regiões pela ficha de qualquer outra região.
+Conflito:
+O jogador que acionou o evento pega a Ficha de Desempate de Batalha. Então, verifiquem cada região em ordem:
+➤ Dominação (um jogador): ganhe 1 de Devoção por cada maioria de Monumento que tiver. Então, ganhe 1 de Devoção por dominar a região.
+➤ Batalha (múltiplos jogadores): desconsiderem jogadores, miniaturas e Monumentos que não estejam na região.
+1. Selecionem e Revelem as Cartas: todos os jogadores escolhem e revelam uma Carta de Batalha.
+2. Construir Monumento: em ordem inversa de Devoção, resolvam quaisquer cartas Construir Monumento que tenham sido jogadas.
+3. Resolvam Pragas: resolvam cada carta Praga de Gafanhotos que tiver sido jogada.
+4. Maioria de Monumentos: em ordem inversa de Devoção, cada jogador ganha 1 de Devoção por cada maioria de Monumentos que tiver.
+5. Resolução da Batalha: o jogador com mais força vence a Batalha, ganha 1 de Devoção e mata todas as miniaturas inimigas. Em caso de empate, todos os jogadores perdem e suas miniaturas são mortas.
+A Ficha de Desempate de Batalha pode ser usada uma vez por Conflito para decidir um empate.
+➤ (Partida com 3+ jogadores) Depois do Terceiro Evento de Conflito: combinem em uma fusão os dois últimos deuses na Trilha de Devoção.
+➤ Depois do Quarto Evento de Conflito: eliminem quaisquer deuses na seção vermelha da Trilha de Devoção.
+VITÓRIA
+➤ Alcance o topo da Trilha de Devoção.
+➤ Apenas um deus em jogo depois do quarto evento de Conflito.
+➤ Maior Devoção depois do quinto evento de Conflito.
+Lembretes importantes:
+OS DEUSES NÃO PODEM SER MORTOS MINIATURAS E MONUMENTOS EM REGIÕES DIFERENTES NÃO SÃO ADJACENTES ENTRE SI

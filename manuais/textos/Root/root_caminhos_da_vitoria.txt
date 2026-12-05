@@ -1,2 +1,77 @@
-CARTA DE DOMÍNIO   Coalização  com outra facção com  menor PV’s além dele mesmo. Malandro Complexidade Agressividade MODERADA MODERADA Riqueza de Cartas Habilidade para Criação BAIXA MODERADA 1 BATALHA/ATAQUE 1 PV para cada construção ou  marcador inimigo removido,  mesmo fora da batalha*. ? CRIAÇÃO DE ITENS PVs de acordo com o que está  listado na carta de item. 1 EXPLORAR RUÍNAS 1 PV ao explorar uma Ruína. ? TAREFAS Valor em PVs de acordo com os  naipes de tarefas concluídas. AVENTURAS E TAREFAS  -  Inventário, RPG Malandro  cria  com itens de  Martelo com a  face para cima  em sua mochila. ? AJUDAR Valor em PVs de acordo a relação  com outra facção. 2 ALIADO 2 PVs ao ajudar uma facção aliada. 1 HOSTIL 1 PV ao remover uma Peça de um  inimigo Hostil (em adição ao *). Companhia Ribeirinha Complexidade Agressividade ALTA BAIXA Riqueza de Cartas Habilidade para Criação MODERADA ALTA 1 BATALHA 1 PV para cada construção ou  marcador inimigo removido,  mesmo fora da batalha. ? CRIAÇÃO DE ITENS PVs de acordo com o que está  listado na carta de item. ? DIVIDENDOS 1 PV para cada 2 Fundos caso  exista pelo menos um entreposto  comercial no mapa. 2 ENTREPOSTO COMERCIAL 2 PVs para cada entreposto  colocado no mapa. CARTA DE DOMÍNIO   Condição de vitória listada na carta. VENDAS E MAIS VENDAS -  Negociação, Alocação de Recursos Ribeirinhos  criam   comprometendo  fundos em entrepostos  comerciais vazios no  tabuleiro. CARTA DE DOMÍNIO   Condição de vitória listada na carta. Lagartos Cultistas Complexidade Agressividade ALTA MODERADA Riqueza de Cartas Habilidade para Criação ALTA ALTA 1 BATALHA 1 PV para cada construção ou  marcador inimigo removido,  mesmo fora da batalha. 1 CRIAÇÃO DE ITENS PVs de acordo com o que está  listado na carta de item. ? PONTUAR COM JARDINS Revele e descarte uma carta para  marcar PVs mostrados acima do  espaço de jardim vazio mais a direita  do tabuleiro de facção, do naipe  correspondente à carta revelada. CONVERTER E SACRIFICAR  -  Reciclar Recursos, Rotação de Naipes Lagartos  criam  com jardins no  mapa. Ducado Subterrâneo Complexidade Agressividade MODERADA MODERADA Riqueza de Cartas Habilidade para Criação MODERADA ALTA 1 BATALHA 1 PV para cada construção ou  marcador inimigo removido,  mesmo fora da batalha. ? CRIAÇÃO DE ITENS PVs de acordo com o que está  listado na carta de item. ? INFLUENCIAR MINISTROS   Ganhe PVs para cada Ministro  inﬂuenciado para a sua causa. ? PARLAMENTO   Ganhe PVs de acordo com ação de  cada Ministro inﬂuenciado uma vez,  caso ele forneça PVs ao ser ativado. CARTA DE DOMÍNIO   Condição de vitória listada na carta. PRUDÊNCIA E ORGANIZAÇÃO -  Controle de Área Ducado  cria  com cidadelas  e mercados no  mapa. Conspiração Corvídea Complexidade Agressividade BAIXA MODERADA Riqueza de Cartas Habilidade para Criação ALTA MODERADA 1 BATALHA 1 PV para cada construção ou  marcador inimigo removido,  mesmo fora da batalha. 1 CRIAÇÃO DE ITENS PVs de acordo com o que está  listado na carta de item. CAOS E TERRORISMO -  Ativação de Armadilhas CARTA DE DOMÍNIO   Condição de vitória listada na carta. ? REVELAR TRAMAS Ao revelar uma trama receba 1 PV  por cada marcador de trama virado  para cima presente no mapa  (incluindo o que foi revelado) . Conspiração  cria  marcadores de  trama (virados  para cima ou para  baixo) no mapa. joao.pereira89@gmail.com - V1.0 Marqueses Complexidade Agressividade BAIXA MODERADA Riqueza de Cartas Habilidade para Criação MODERADA MODERADA 1 BATALHA 1 PV para cada construção ou  marcador inimigo removido,  mesmo fora da batalha. ? CRIAÇÃO DE ITENS PVs de acordo com o que está  listado na carta de item. ? ERGUER CONSTRUÇÕES   Ganhe PVs para cada Construção  (requer Madeira) colocada no mapa  referente ao espaço de seu tabuleiro  de facção de onde ela foi retirada.  CARTA DE DOMÍNIO   Condição de vitória listada na carta. CONTROLE E PRODUÇÃO -  Desenvolvimento, Logística Marqueses  criam  com construções  no mapa. CARTA DE DOMÍNIO   Condição de vitória listada na carta. Dinastia das Rapinas Complexidade Agressividade BAIXA ALTA Riqueza de Cartas Habilidade para Criação MODERADA BAIXA 1 BATALHA 1 PV para cada construção ou  marcador inimigo removido,  mesmo fora da batalha. 1 CRIAÇÃO DE ITENS O valor em PVs dos itens criados é  sempre ignorado. A menos que esteja  sendo usado o  Líder Construtor . ? -? MANTENDO NINHOS Receba tantos PVs quanto  mostrados no espaço mais à direita  e descoberto da trilha de ninhos. TUMULTO Perca 1 PV por carta de pássaro  (incluindo os vizires leais)  presentes no decreto. EXPANSÃO E PLANEJAMENTO  -  Controle de Área, Programação Rapinas  criam  com ninhos  no mapa. Aliança da Floresta Complexidade Agressividade ALTA MODERADA Riqueza de Cartas Habilidade para Criação ALTA MODERADA 1 BATALHA 1 PV para cada construção ou  marcador inimigo removido,  mesmo fora da batalha. ? CRIAÇÃO DE ITENS PVs de acordo com o que está  listado na carta de item. ? MARCADORES DE SIMPATIA Ganhe PVs para cada marcador de  Simpatia colocado no mapa. CARTA DE DOMÍNIO   Condição de vitória listada na carta. CRESCER E SE MULTIPLICAR -  Controle de Área em etapas  Aliança  cria  com  marcadores de  Simpatia no mapa. 
-
+Marqueses Dinastia das Rapinas Aliançada Floresta
+CONTROLE E PRODUÇÃO - Desenvolvimento, Logística EXPANSÃO E PLANEJAMENTO - Controle de Área, Programação CRESCER E SE MULTIPLICAR - Controle de Área em etapas
+Complexidade 1 BATALHA Complexidade 1 BATALHA Complexidade 1 BATALHA
+BAIXA 1 PV para cada construçãoou BAIXA 1 PV para cada construçãoou ALTA 1 PV para cada construçãoou
+marcador inimigo removido, marcador inimigo removido, marcador inimigo removido,
+Agressividade mesmo fora da batalha. Agressividade mesmo fora da batalha. Agressividade mesmo fora da batalha.
+MODERADA ? CRIAÇÃO DE ITENS ALTA 1 CRIAÇÃO DE ITENS MODERADA ? CRIAÇÃO DE ITENS
+PVs de acordo com oque está Ovalor em PVs dos itens criados é PVs de acordo com oque está
+Riqueza de Cartas listado na carta de item. Riqueza de Cartas sempre ignorado. Amenos que esteja Riqueza de Cartas listado na carta de item.
+MODERADA BAIXA sendo usado o Líder Construtor . ? ERGUER CONSTRUÇÕES MODERADA ? MARCADORES DE SIMPATIA
+Ganhe PVs para cada Construção
+Habilidade para Criação ? MANTENDO NINHOS
+Ganhe PVs para cada marcador de
+Habilidade para Criação (requer Madeira) colocada no mapa Receba tantos PVs quanto Habilidade para Criação Simpatia colocado no mapa.
+MODERADA referente ao espaçode seu tabuleiro MODERADA mostrados no espaçomais à direita ALTA
+de facçãode onde ela foi retirada. edescoberto da trilha de ninhos. CARTA DE DOMÍNIO
+Marqueses criam Rapinas criam Aliançacria com Condiçãode vitória listada na carta.
+com construções CARTA DE DOMÍNIO com ninhos -? TUMULTO marcadores de
+no mapa. Condiçãode vitória listada na carta. no mapa. Perca 1 PV por carta de pássaro Simpatia no mapa.
+(incluindo os vizires leais)
+presentes no decreto.
+CARTA DE DOMÍNIO
+Condiçãode vitória listada na carta.
+Malandro Companhia Ribeirinha Lagartos Cultistas
+AVENTURAS E TAREFAS - Inventário, RPG VENDAS E MAIS VENDAS - Negociação, Alocaçãode Recursos CONVERTER E SACRIFICAR - Reciclar Recursos, Rotaçãode Naipes
+Complexidade 1 BATALHA/ATAQUE Complexidade 1 BATALHA Complexidade 1 BATALHA
+MODERADA 1 PV para cada construçãoou ALTA 1 PV para cada construçãoou ALTA 1 PV para cada construçãoou
+marcador inimigo removido, marcador inimigo removido, marcador inimigo removido,
+Agressividade mesmo fora da batalha*. Agressividade mesmo fora da batalha. Agressividade mesmo fora da batalha.
+MODERADA ? CRIAÇÃO DE ITENS BAIXA
+PVs de acordo com oque está ? CRIAÇÃO DE ITENS
+MODERADA 1 CRIAÇÃO DE ITENS
+listado na carta de item. PVs de acordo com oque está PVs de acordo com oque está
+Riqueza de Cartas Riqueza de Cartas listado na carta de item. Riqueza de Cartas listado na carta de item.
+MODERADA 1 EXPLORAR RUÍNAS ALTA
+1 PV ao explorar uma Ruína. ? DIVIDENDOS
+ALTA
+? PONTUAR COM JARDINS
+1 PV para cada 2 Fundos caso
+Habilidade para Criação ? TAREFAS Habilidade para Criação Habilidade para Criação Revele edescarte uma carta para exista pelo menos um entreposto
+BAIXA Valor em PVs de acordo com os
+marcar PVs mostrados acima do
+MODERADA comercial no mapa. ALTA
+naipes de tarefas concluídas. espaçode jardim vazio mais adireita
+2 ENTREPOSTO COMERCIAL do tabuleiro de facção, do naipe
+Malandro cria ? AJUDAR Ribeirinhos criam 2 PVs para cada entreposto Lagartos criam correspondente à carta revelada.
+com itens de Valor em PVs de acordo arelação comprometendo colocado no mapa. com jardins no
+Martelo com acom outra facção. fundos em entrepostos mapa. CARTA DE DOMÍNIO
+face para cima comerciais vazios no CARTA DE DOMÍNIO Condiçãode vitória listada na carta.
+em sua mochila. 2 ALIADO tabuleiro. Condiçãode vitória listada na carta.
+2 PVs ao ajudar uma facçãoaliada.
+1 HOSTIL
+1 PV ao remover uma Peçade um
+inimigo Hostil (em adiçãoao *).
+CARTA DE DOMÍNIO
+Coalizaçãocom outra facçãocom
+menor PV salém dele mesmo.
+Ducado Subterrâneo Conspiração Corvídea
+PRUDÊNCIA E ORGANIZAÇÃO - Controle de Área CAOS E TERRORISMO - Ativaçãode Armadilhas
+Complexidade 1 BATALHA Complexidade 1 BATALHA
+MODERADA 1 PV para cada construçãoou BAIXA 1 PV para cada construçãoou
+marcador inimigo removido, marcador inimigo removido,
+Agressividade mesmo fora da batalha. Agressividade mesmo fora da batalha.
+MODERADA ? CRIAÇÃO DE ITENS MODERADA 1 CRIAÇÃO DE ITENS
+PVs de acordo com oque está PVs de acordo com oque está
+Riqueza de Cartas listado na carta de item. Riqueza de Cartas listado na carta de item.
+ALTA ? INFLUENCIAR MINISTROS MODERADA ? REVELAR TRAMAS
+Ganhe PVs para cada Ministro Ao revelar uma trama receba 1 PV
+Habilidade para Criaçãoin uenciado para asua causa. Habilidade para Criaçãopor cada marcador de trama virado
+MODERADA ? PARLAMENTO ALTA para cima presente no mapa
+Ganhe PVs de acordo com açãode (incluindo oque foi revelado) .
+cada Ministro in uenciado uma vez, Conspiraçãocria
+Ducado cria marcadores de CARTA DE DOMÍNIO caso ele forneça PVs ao ser ativado.
+com cidadelas trama (virados Condiçãode vitória listada na carta.
+emercados no CARTA DE DOMÍNIO para cima ou para
+mapa. Condiçãode vitória listada na carta. baixo) no mapa.
+joao.pereira89@gmail.com - V1.0

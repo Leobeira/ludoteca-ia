@@ -1,0 +1,76 @@
+THE PEOPLE S REVOLT 2-5 players
+This is an advanced scenario, in
+which victory and domination in aregion carries aheavy cost!
+The Gods may have won over the Pharaoh and the upper class, but the working people
+of Egypt have had enough! They will revolt and destroy the warriors of the victorious God...
+making their message clear: Have your godly battles but stay out of our daily lives!
+2P 3P
+3
+1
+2
+2 1
+1 1
+2 2
+3
+2 2
+1 3
+1
+4P 5P
+3
+4 5 2
+2 4 4 1
+1 1
+2 3
+4
+1 3
+2
+3 3 5
+2
+1 4
+4 1
+3
+5
+2
+Player 1 Conflict Order Token
+Player 2 Player 4
+Pyramid Obelisk Temple Ankh token Warrior God Player 3 Player 5 Camels Line
+
+ADDITIONAL SETUP RULES Consolida ting Power
+During Consolidation events, instead of the regular
+Place 1 Follower token on each indicated Camel Caravan Camel Caravan event, the player that triggered the event
+event. This marks them as Consolidation events. does the following:
+ 1. Gain the Follower from the Event track.
+ 2. Choose 2 regions that are divided by Camels. They will
+be combined into asingle region. Remove ALL Camels
+standing between these 2 regions.
+ 3. Remove from the game the Conflict Order token with
+the highest number on the board. If there are still 2
+Conflict Order tokens in the newly-combined region,
+choose 1 of them to replace the one that was just
+removed from the game. This will change the order in
+which the regions resolve during Conflicts.
+The People Ha ve Had Enoug h! RULES CLARIFICATIONS
+Whenever aplayer Dominates or wins a Battle in aregion,
+the people rise up and kill all of that player sfigures in Battle Cards
+the region at the end of Battle Resolution. On the other Drought: The winner of a Battle gains the Devotion
+hand, the figures from players who lose a Battle (the less before their figures are killed. That means that if the
+disruptive gods) are not killed during Battle Resolution. winner played Drought, they gain the Devotion bonus for
+their figures in Desert spaces before they are killed.
+ Miracle: Figures killed when winning a Battle count for
+Miracle.
+ Flood: Flood protects figures in Fertile spaces from being
+killed when winning a Battle.
+Guardians
+ Serket: When you win a Battle with Serket, you may
+choose to move her to another region and prevent her
+from being killed.
+Gods
+ Ra: The winner of a Battle gains Devotion before their
+figures are killed. That means that Ra gains the Devotion
+bonus for Radiant figures before they are killed.
+ Isis: Protected figures can tbe killed when winning a
+Battle unless Isis allows it.
+ Set: If the Set player wins a Battle, opponent sfigures
+adjacent to Set are killed, since they count as belonging to
+Set (they trigger effects as if they belonged to Set). But if
+the Set player loses, those figures aren tkilled.

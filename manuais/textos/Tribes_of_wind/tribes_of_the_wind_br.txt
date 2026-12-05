@@ -1,0 +1,582 @@
+# 20 marcadores de templo
++
++
+# 35 marcadores de Cavaleiro do Vento
+# 20 cartas de Guia
++
++
+COMPONENTES + # 90 peças de poluição
++
++
+# 76 peças de água 1 4
+3
+3 5
+2 3 # 39 fichas de Floresta/Vila
+4
+1×
++ +
+3
++ + 1 4 3 2 6 1 2 6 1
+2 ? 1
+2 6 1 5 5 3 6 5 4 4 5 4 2 5 6 2 2 1 4 3 9 + /8/7 / / 3 12 / + + + 3 3 4/3 7 / 3
+? 1 2 6 1 5 5 3 / 6 5
++ 4 4
+5 4 2 5 6 2 2 1 4 3 3 3 4/3 7 / 3
+4 9
++ /8/7 / / 3 12 / / 3 6 5 2 3 6 5 ×5 ×5 ×5 4 4 24 5 6 22
+5 3
+2 4 4 4 4 2
++ + 2 + + 5
+2 6 + # 6 peças de Água x5 ×5 ? 1 1 5 5 3 6 5 + 4 4 5 4 2 5 6 2 2 1 4 3 3 3 4/3 7 / 3 9 + /8/7 / / +
+? 3 1 2 6 1 5 5 3 6 5
++ 4 4
+5 4 2 12 5 6 2 2 / 1 4 3 / 3 3 4/3 7 / 3 9 + /8/7 / / 3 1 +
++ +
+? 2 6 1 5 5 3 6 5
++ 4 4
+5 4 2 5 6 2 12 2 1 / 4 3 3 3 / 4/3 7 / 3 9 + /8/7 / / 3 12 / /
+# 5 tabuleiros de jogador 1 5 5 ×5
+# 5 fichas iniciais ×5
+×5 ×5
+×5
+# 1 peçade fim de jogo
+# 5 suportes de carta
+# 25 marcadores de vila
+80 cartas de Elemento OBJETIVO DO JOGO #
+Depois de séculos de exploraçãoda natureza, ahumanidade causou um novo tipo
+de poluiçãoque se espalhou por todo planeta, destruindo todas as formas de vida no
+seu caminho.
+/
+! / ! /
+! Grupos dispersos de homens emulheres conseguiram sobreviver em pequenas florestas
+que, de alguma forma permaneceram ilesas, escondidas em cidades elevadas, construídas
+nas copas das árvores. Eles sãochamados de Tribos do Vento, porque eles voam de um
+# 30 cartas da Vila local para outro, evitando ocontato com apoluição.
+Nesse jogo, vocêjoga como um Guia que usa magia elemental para lutar contra apoluição.
+Façaas florestas crescerem, construa novas cidades na copa das árvores, eassegure ofuturo
+da humanidade.
+Tradução ediagramação
+Daniel Portugal
+Setembro -2022 1
+
+Ficha de Floresta
+Número de
+jogadores
+SETUP
+Coloque apeça de Fim de Jogo na mesa, ao alcance de todos 1 Cor da
+os jogadores. Espaçodo Floresta
+Cavaleiro do Vento +
+Coloque as peças de Água e Poluiçãona mesa para formar 2
+areserva. Construção Bônus de
+Poluição Construção
+Embaralhe todas as cartas de Elemento para formar uma pilha de 3
+compra, com aface para baixo, no meio da mesa. Mantenha algum
+espaçoperto da pilha de compra para apilha de descarte (as cartas
+descartadas devem ser colocadas com aface para cima para evitar Faça omesmo com apilha de compra da Floresta e odisplay da Floresta. As 5
+confusão). Compre as 4 cartas do topo da pilha de compra ecoloque- fichas de Floresta devem ser colocadas com olado de Floresta virado para cima
+-as de lado, com aface para baixo, para forma odisplay de Elementos (vocêdeve ser capaz de ver os Espaços brancos do Cavaleiro do Vento).
+Faça omesmo para formar odisplay da Vila. Mas, as cartas do 4 Ooutro lado da ficha é chamado de "lado de Vila". Veja onúmero no canto
+display da Vila devem ficar com aface para cima, enão para baixo. superior esquerdo de cada ficha para ter certeza de que estáusando as fichas
+que combinam com onúmero de jogadores:
+# 2 jogadores: fichas sem qualquer símbolo*
+# 3 jogadores: adicione as fichas com um símbolo 3+
+# 4 jogadores: adicione as fichas com um símbolo 3+ e 4+
+# 5 jogadores: jogue com todas as fichas
++ +
+* Verifique tambémas regras específicas para 2 jogadores no fim dessas regras
+Área Compartilhada
+Dica: se sua pilha de fichas estiver muito alta, vocêpode
+2 Reserva Principal + 1 4 3
+dividi-la em 5 pilhas de compra pequenas para formar odisplay. Oque importa é ter 5 fichas disponíveis sempre.
+Pilha de compra de
+2 6 1 3 6 5 4 4 24 5 6 fichas de Floresta 22
+1 5 5
+×5 ×5 ×5
+5
+1
+Pilha de Compra
+da Vila Display de Floresta
+Pilha de Descarte
+4 da Vila
+Display da Vila
+3
+Descarte Pilha de Compra
+de Elementos de Elementos Display de Elementos
+2
+
+Escolha um tabuleiro de Jogador (cada jogador escolhe seu A G Determine um primeiro jogador aleatoriamente. Começando por esse jopróprio tabuleiro. Todos os tabuleiros dos jogadores sãodiferentes. gador eseguindo no sentido horário, dêas fichas Iniciais (com um símbolo de
+): oprimeiro jogador recebe aficha "1", osegundo recebe aficha "2", e
+Pegue as 4 cartas de Guia combinando com opersonagem Bassim em diante. Coloque sua ficha com olado colorido virado para cima no
+do seu tabuleiro de Jogador emantenha-operto de você. espaçomostrando uma bandeira no área de Terreno do seu tabuleiro de Jogador.
+Pegue 7 Cavaleiros do Vento ecoloque-os na área da Capital do Cseu tabuleiro de Jogador. Pegue 5 marcadores de Vila ecoloque-os
+no espaçodedicado na parte superior do seu tabuleiro de Jogador. Ordem do jogo
+Bônus
+1 4 3 iniciais
+Pegue 16 peças de Poluição ecoloque-as na área do Terreno do Dseu tabuleiro de Jogador (preste atençãoàs quantidades indicadas em
+cada espaço).
+Simbolo de
+Cor da floresta
+E Pegue 4 Templos ecoloque-os na área do Templo. Ficha Inicial
+Pegue um suporte de cartas. Compre 5 cartas de Elemento do Ftopo da pilha de compra ecoloque-as no seu suporte de cartas Ganhe os bônus Iniciais indicados no canto superior direito da sua H
+(seus adversários devem ser capazes de ver overso de cada carta). ficha Inicial:
+Essa é sua mãoinicial de cartas.
+Remova Xpeças de Poluiçãoda sua área de Terreno
+x
+Área Pessoal (em qualquer lugar).
+Pegue Xpeças de Água ecoloque-as na sua reserva pessoal.
+x
+F x Mova X Cavaleiros do Vento da sua Capital para sua ficha Inicial. 2 4 4
+x x 1 + 6
+2 x x
+3 1 + 5 3 6
+Compre uma carta de Vila do topo da pilha de compra da Vila eencaixe Iessa carta debaixo do lado esquerdo do seu tabuleiro de Jogador. Essa carta
+lhe dáum primeiro objetivo para essa partida.
+Capital A
+Reserva
+Cpessoal
+10 10 !
+I 5× 1 + 2 Condições
+4
++ 2 do guia
+Espaços de Carta +1 Bde Vila
+2 =
+1 4 3 3 H Cartas de Guia 1
+3 D 3
+G
+E 2
+Espaços para
+4 carta de Guia
++
+Temple area + Área do Terreno
++ +
+2 6 1 3 6 5 1 4 4 4 4 3 2
+1 5 6 2 2 ? 5 5 5 3 3 4/3 7 / 3 9 + ? 5 /8/7 / / 3 0/1/2 / / 3
+3
+
+COMO JOGAR
+Cada rodada, começando pelo primero jogador (veja o Setup) e Jogar uma Carta de Elemento
+seguindo no sentido horário, cada jogador joga seu turno. Arodada Essa é aação mais comum do jogo. Essa açãopermite que
+termina quando todos jogadores tiverem jogado seus turnos. vocêative efeitos específicos graças aos elementos que estãona sua mão e/ou nas mãos dos seus vizinhos. Olhe para verso
+Entãouma nova rodada começa, eassim em diante atéque um das cartas dos seus vizinhos para saber seus elementos.
+jogador ative ofim do jogo ao construir sua 5 Vila. Quando isso
+acontece, complete arodada atual de modo que todos tenham
+jogado omesmo número de rodadas: em seguida, jogue uma
+rodada final (todos os jogadores jogam seus turnos).
+Cada turno estádividido em duas fases:
+1. Realizar uma ação Cor / Elemento
+2. Preencher sua mãocom cartas da carta
+Vocêdeve completar ambas as fases no seu turno. Depois,
+opróximo jogador joga oturno dele, eassim em diante.
+Requisito
+1. Realizar uma ação
+Vocêdeve realizar uma açãodentre as trêsações aseguir:
+2 5
+# Jogar uma Carta de Elemento, ou
+# Colocar um Templo, ou
+Efeito
+# Construir uma Vila
+As cartas de Elemento da sua mãotem uma ou duas linhas de
+símbolos
+Uma linha
+2 5
+Linha n 1
+2 4
+3 1 Linha n 2 + 5
+Os símbolos à esquerda sãoos que vocêtem que requisitos
+alcançar para jogar acarta; os símbolos à direita sãoos efeitos
+ativados pela carta assim que ela é jogada.
+Se acarta tiver duas linhas, vocêdeve atender orequisito de
+cima (omenor ) ou orequisito de baixo (omaior).
+4
+
+Aqui estãoos diferentes possíveis (os exemplos abaixo requisitos Depois de jogar acarta, resolva seu . efeito
+estãoilustrados com elementos específicos, mas os símbolos podem Aqui estãoos diferentes efeitos possíveis.
+se estender para cada elemento existente). Quando uma regra afeta
+"seu vizinho", ela se refere indiferentemente ao vizinho à sua esquerda Pegue onúmero indicado de peças de Água (na imagem à
+e à sua direita. + + esquerda, 4) da reserva principal ecoloque-as na sua reserva 4
++ + pessoal.
+Conte onúmero total de cartas desse elemento Remova onúmero indicado de peças de Poluição (na imagem 2
+que você eseus vizinhos possuam para à esquerda, 2) da sua área de Terreno ecoloque-as de volta na
+xdeterminar aforça desse efeito. reverva principal. As peças de Poluiçãopodem ser pegas de qualquer
+lugar, dos mesmos espaços ou de espaços diferentes.
+1 de seus vizinhos (requisito menor) ou Gaste peças de Água (na imagem à esquerda, 6) da sua reserva 6
+ambos (requisito maior) deve possuir pelo pessoal para pegar uma ficha de Floresta do display de Floresta
+menos uma carta desse elemento. ou do topo da pilha de compra de Floresta. Coloque essa ficha, com olado de Floresta para cima, em qualquer espaço (sem ficha esem vazio
+peçade Poluição) da sua área de Terreno. Esse espaçovazio deve ser
+aoutra ficha que você jácolocou. Se necessário, preencha adjacente
+Vocêdeve possuir pelo menos 1 carta de cada odisplay da Floresta, de modo que sempre existam 4 fichas visíveis.
+elemento.
+Exemplo: com sua carta de Elemento, Jennifer pode gastar 4 peças
+de Água para pegar uma ficha de Floresta do display. Ela coloca aficha num espaçovazio na sua área de Terreno, certificando-se que
+Vocêdeve possuir cartas desse elemento mais esse espaços seja adjacente auma ficha que ela jácolocou antes.
+do que um de seus vizinhos (requisito menor) Em seguida, ela preenche odisplay da Floresta, de modo que sempre
++ ou do que cada um de seus vizinhos (requisito existam 4 fichas visíveis.
+maior).
+Vocêdeve possuir onúmero pelo menos
+2 indicado de cartas desse elemento.
+Vocêter nenhuma carta desse nãodeve
+elemento.
+Vocêdeve ter cartas desse elemento menos 1×do que um de seus vizinhos (requisito menor) 4
+ou do que cada um de seus vizinhos (requisito
+- maior). Vocênão pode ter menos cartas do que
+um vizinho que tenha 0 cartas desse elemento. 3
+2
+2 Conte onúmero total de cartas desse elemento
+/ 4 que você eseus vizinhos possuam. Aforça do
+4 efeito dependerádo número de cartas que todos 5 + +
+/
+vocêstenham: (ou 3), (ou 5), (ou mais). 2 4 6 2 6 +
+6 o o d = ? ? 1
+1 3
+5 5 6
++ 5
+4 4 4 2 5 6 2 2 1 4 3
+= 5 5 = 3 3 4/3 = 7 7 / 3 3 9 + /8/7 = 12 12 / 7 7 / 3 3 0/1/2 = 12 12 / 7 7 / 3 3
+IMPORTANTE: acarta que vocêjoga sempre conta para seus
+próprios requisitos. Verifique toda asua mão ANTES de jogar
+acarta para ver se vocêatendeu os requisitos.
+5
+
+Realize uma quantidade de movimentos com os Cavaleiros 3 1 + 5 3 / 6
+do Vento conforme indicado (na imagem à esquerda, 3). Mover e . Se oefeito mostrar vários ícones,
+Cavaleiro do Vento para qualquer ficha ortogonalmente adjacente um preste atençãoaos sinais. "+" significa E, ou seja, vocêresolve
+conta como um movimento. A é considerada adjacente à ficha Capital todos os efeitos, enquanto "/" significa OU, ou seja, vocêdeve
+Inicial. Mover um Cavaleiro do Vento da Capital para as fichas Iniciais escolher efeito entre vários. um
+conta como um movimento.
+Exemplo: Jennifer tem 5 movimentos. 2 Cavaleiros do Vento se 1 Se 2 ou 3 ícones formam uma coluna, um acima dos
+movem 2 espaços da Capital. Ooutro se move um espaçoem / outros, combine seus valores aos da coluna que aparece
+outro lugar. 2 / na seçãode requisito para saber qual ícone se aplica ao
+seu caso.
+3
+Exemplo: Joachim joga essa carta. Ele possui 3 cartas
+na sua mão. Seu vizinho à esquerda possui
+1× 1 carta , enquanto seu vizinho à direita não
++ + tem nenhuma carta . Jáque eles têmum total de
++ + de 4 cartas , Joachim remove
+2 da sua área de Terreno.
+3
+1
+/ 2 /
+2 4 / 2
+/
+6 3
+4
++
+5 +
++ + Assim que uma carta tenha sido jogada, seu requisito cumprido, 1 4
+Pegue uma quantidade de peças de Água conforme indicado 3 eseus efeitos resolvidos, coloque-a, com aface para cima, na
+ou mova um Cavaleiro do Vento uma quantidade de vezes 6 pilha de descarte.
+conforme indicado (na imagem à esquerda, 6). Vocêtambém pode
+dividir suas escolhas (por exemplo, pegar 2 peças de Água é realizar
+4 movimentos).
+Se um efeito mencionar um X, isso significa onúmero definido
+por Xno requisito. x
+Esse é outro exemplo onde Xsignifica onúmero definido
+8-xpor Xno requisito. Ocusto final nãopode ser menos do
+que 1 Água.
+Exemplo: se você eseus vizinhos possuem 6 cartas
+de , entãovocêpode comprar uma Ficha de Floresta por
+8 - 6 = 2 peças de Água.
+x 8-x
+6
+
++ +
++ + 1×
+Colocar um Templo Construir uma Vila
+Descarte 3 cartas de Elemento da sua mão (vocênão Lembre-se: as Vilas nãose constroem automaticamente.
+tem que atender seus requisitos, evocênão ativa seus Vocêprecisa usar todo oseu turno para realizar essa ação!
+efeitos) para colocar um templo.
+Esse símbolo é um espaçode Cavaleiro do Vento. Cada ficha de
+Floresta tem 2 e 4 desses símbolos. Quando todos os espaços
+Dica: essa açãopode ser útil (mesmo no começodo jogo), se estiverem ocupados com Cavaleiros de Vento (um por espaço),
+todos os requisitos de suas cartas forem difíceis ou impossíveis vocêpode virar aficha para seu lado de Vila. Você sópode construir
+de se alcançar, ou se vocêquer substituir suas cartas mais . Remova os Cavaleiros do Vento dos espaços euma vila por turno
+rápido (veja Preencher sua mãona página 9). coloque-os de volta na sua Capital. Qualquer Cavaleiro do Vento extra
+na ficha equalquer Templo permanecem lá (coloque-os de volta no lado
+2 da Vila da ficha, depois que ela tiver sido virada).
+Escolha um templo da área do Templo do seu tabuleiro (vocêpode
+construí-los em qualquer ordem).
+em cada espaçode Terreno Coloque uma peçade Poluição
+Coloque otemplo numa na sua área de Terreno sem qualquer ficha
+4 que esteja eque jáortogonalmente adjacente à nova ficha de Vila Templo (vocênão pode ter mais do que um templo por ficha). Mas,
+uma vila nãoimpede que vocêcoloque um templo (veja Construir nãocontenha uma ficha (oícone atua como um lembrete).
+uma Vila).
++ +
+Oespaço onde vocêescolheu colocar otemplo pode ser importante
+para alcançar alguns objetivos de cartas de Vila.
+2 6 1 3 6 5 4 4 4 2
+5 6 2 2
+1
+= ? ? 5 5 = 5 5 = 3 3 4/3 = 7 7 / 3 3 9 + /8/7 = 12 12 / 7 7 / 3 3 0/1/2 = 12 12 / 7 7 / 3 3 1×
++
+3
+2
+4
+3
+Em seguida, peque um de seus Marcadores de Vila da parte
+2 superior do seu tabuleiro ecoloque-ona ficha que vocêvirou.
+= ? ? 1 5 5 = 5 5 = 3 3 4/3 = 7 7 / 3 3 9 + /8/7 = 12 12 / 7 7 / 3 3 0/1/2 = 12 12 / 7 7 / 3 3
+4
++ +
++
+2 + 6 1 3 6 5
+1 4 4 4 2
+1
+5 6 2 4 3 5 5 2
+? 5 5 3 3 4/3 7 / 9 + /8/7 12 / / 0/1/2 / 7 / 3 1×
+Dependendo do templo que vocêconstruiu, vocêimediatamente
+ativa um efeito cuja forçadepende do seu tabuleiro de Jogador.
+Vocênão pode reutilizar um efeito concedido por um templo 3
+construído anteriormente.
+2
+Exemplo: Ben descarta 3 cartas da sua mão ecoloca um templo
+numa ficha na sua área de Terreno. Esse templo permite que ele
+imediatamente realize 2 movimentos de Cavaleiro do Vento. 4
++
+5 +
+2 + + 6 1 3 6 5 4 4 4 2 5 6 2 1 2 4 3
+= ? ? 1 5 5 = 5 5 = 3 3 4/3 = 7 7 / 3 3 9 + /8/7 = 12 12 / 7 7 / 3 3 0/1/2 = 12 12 / 7 7 / 3 3
+7
+
+Bônus de Construção Carta da Vila
+Cada ficha tem um ou vários bônus de construçãoque se ativam Toda vez que vocêconstrói uma vila, pegue uma carta de Vila
+uma vez quando aficha é virada para sua lado de Vila. Enquanto ? 2 1 à sua escolha do display. Vocêpode imediatamente usar seu 6 1 3 5 5 6 5 4 4 4 5 2 5 6 2 2 4/3 4 3 3 3 / 9 + = 12 12 // 7 7 3 3 0/1/2 = 1 12 12 // 7 7 3 3 + +
+aficha estiver com seu lado de Floresta, obônus estáacinzentado + + lado direito; ou manter acarta para tentar completar oobjetivo
+para indicar que ele nãoestáativo. 4 mostrado no seu lado esquerdo, no fim do jogo. !
+2
+Se aficha tem uma , não Turbina de Vento 3
+coloque nenhuma peçade Poluição, quando + + + + + 2
+11 11 ! construir essa vila. (Perceba tambémque alado
+ficha nãotem oícone ). 11 11 ! 1× + +
+lado esquerdo direito
+! +
+2
+Se aficha tem uma , quando vocêconstruir a Catapulta
+vila, vocêpode mover qualquer Cavaleiro do Vento para
+qualquer outra ficha (incluindo fichas que nãoestejam
+adjacente à catapulta). Vocêpode usar esse bônus para Se vocêescolher o , imediatamente resolva lado direito
+mover uma dos Cavaleiros do Vento que vocêusou para ! os efeitos indicados, em seguida, descarte acarta.
+construir avila.
+Uma Catapulta permite que vocêmova um de
+seus Cavaleiros do Vento para qualquer ficha.
+Algumas fichas têmum . Isso nãotem Portal de Vento
+efeito quando construir avila; mas, uma vila com um
+Portal de Vento é considerada adjacente à Capital e a Um Templo permite que vocêrealize imediatamente
+outros Portais de Vento. Para um Cavaleiro do Vento, mover-se uma açãode Colocar um Templo, sem descartar cartas
+da Capital para um Portal do Vento, ou entre dois Portais de Vento, de Elemento - vocêainda tiva oefeito do templo.
+sóconta um movimento.
+Exemplo: Jennifer jogou uma carta que permite que ela realize Se vocêescolher o , encaixe acarta abaixo lado esquerdo
+2 movimentos. Ela se move conforme mostrado aseguir: do lado esquerdo do seu tabuleiro, mantendo somente aparte esquerda visível. Vocênão pode mudar sua escolha mais à
+frente para usar olado direito. Vocênão pode ter mais do que 4
+cartas de Vila à esquerda do seu tabuleiro (incluindo acarta que
+vocêcolocou durante o Setup). Se vocêganhar uma 5 carta de
+Vila equiser usar seu lado esquerdo, vocêdeve descartar outra
+1×carta de Vila do seu tabuleiro.
+Vocêirámarcar pontos extras, no fim do jogo, se vocêconseguir
+completar os objetivos presentes nas cartas que vocêmanteve.
+3 11 11
+2 + 1 + 4
+4
+5 + +
+2 6 + 1 3 6 + 5 4 4 4 2 5
+= ? ? = 5 5
+6 2 2 1 4 3 1 5 5
+= 3 3 4/3 = 7 7 / 3 3 9 + /8/7 = 12 12 / 7 7 / 3 3 0/1/2 = 12 12 / 7 7 / 3 3
+11 11
++ 2
+8 8
+
+Aqui estãoos diferentes objetivos existentes (tipos, espaços, Vocêdeve ter pelo menos essa quantidade de
+quantidades, regiões ebônus podem variar, e acor do requisito fichas com uma vila mostrando omesmo bônus de
+pode ser "da mesma cor" ou "de cores diferentes"). Perceba 3× 3×construção (na imagem à esquerda, 3 fichas com
+que todos os objetivos se aplicam à sua área de Terreno: um marcador de Vila com um Portal de Vento).
+Vocêdeve ter 9 bônus de Construçãonas suas
+Ambos os espaços de Terreno devem estar fichas com um marcador de Vila.
+cobertos com uma ficha. 9× 9× / /
+2. Preencher sua mão
+Cada espaçoindicado deve estar coberto com No fim do seu turno, depois de completar sua ação, pegue cartas atéum marcador de Vila. que vocêtenha 5 cartas na mão. Pegue-as do display de Elementos
+e/ou do topo da pilha de compra de Elementos.
+Se vocêtiver que comprar 3 cartas por causa de uma ação "Colocar
+um Templo", olhe suas cartas de uma em uma ao comprá-las: nãovocêdeve comprar suas 3 cartas de uma sóvez.
+Cada espaçoindicado deve estar coberto com
+um marcador de Templo. Assim que tiver completado sua mão, preencha odisplay (se necessário),
+para que ele fique com 4 cartas.
+Vocêdeve colocar pelo menos Xfichas na
+regiãodestacada (na imagem à esquerda,
+3 fichas na linha de baixo).
+3×
+= = = Vocêdeve ter uma linha com 3 fichas adjacentes
+da mesma cor.
+=
+Vocêdeve ter uma coluna com 3 fichas
+= 2 4 adjacentes da mesma cor.
+3 1 + 5
+2 4 x x
+= x x 1 + 6 3 6
+= Vocêdeve ter uma diagonal (pode ser
+ao contrário) de 3 fichas adjacentes da
+= mesma cor.
+=
+=
+Vocêdeve ter um padrãono formato de L
+= = (em qualquer orientação) de 3 fichas
+adjacentes da mesma cor.
+9
+
+Ooutro Requisito do Guia é específico acada Guia:
+PODERES DO GUIA
+= ? ? 1 3 5 5 6 = 5 4 4 4 5 5 2 5 6 2 2 = 3 3 4/3 = 7 7 / 3 3 9 + /8/7 / / 3 / 7 / 3 Ter 8 de Terreno sem uma espaços
+2 6 + 1 + 1 4 3 peçade Poluição (independente do
+Cada tabuleiro de Jogador tem dois requisitos específicos 5 + + número de peças de Poluiçãoem
+mostrados como os "Requisitos do Guia". 2 =
+1 3
+4 outros espaços). Os espaços com
+8
+2 uma ficha (incluindo aficha Inicial)
+tambémcontam.
+1× 3
+Usar olado direito de duas cartas
+2 ! de Vila.
+Se vocêalcançar um Requisito do Guia, vocêpode escolher uma
+3 Encaixar 3 cartas de Vila debaixo do de suas cartas de Guia no final do seu turno. Isso lhe dáacesso aseu tabuleiro (incluindo acarta
+um novo poder. Cada requisito sópode ser alacançado uma vez. 3 colocada durante o Setup).
+2 Se vocêalcançar ambos os Requisitos do Guia, vocêteráaceso adois poderes! Construir uma vila em um dos
+1×espaços de Terreno destacados
+4 dessa região.
++ +
+5 REQUISITOS DO GUIA Construir uma vila em um dos
++ + + + 1×espaços de Terreno destacados
+2 6 1 3 6 5
+1 4 4 4 2 = ? ? 5 5 = 5 5 Um dos requisitos é colocar suas fichas de acordo com um dessa região.
+determinado layout. Cada guida tem seu próprio layout de
+cores. Para alcançar esse requisito, as fichas devem estar
+ortogonalmente adjacentes ena ordem correta. Cada ficha , quando vocêalcançar um dos Requisitos do No fim do seu turno
+sópode ser usadas uma vez. Alémdisso, você é livre para Guia, escolha uma de suas cartas de Guia eencaixe-adabaixo da
+criar seu "caminho" como quiser: sua ficha Inicial não é parte direita do seu tabuleiro de Jogador. Vocêpode usar oefeito
+necessariamente aficha inicial do seu caminho, evocêpode dessa carta apartir do seu próximo turno. É possível alcançar ambos
+atéconstruir um caminho sem aficha Inicial. os Requisitos do Guia no mesmo turno, nesse caso vocêpode escolher
+2 cartas de Guia no fim do seu turno.
+Exemplo: olayout aseguir estácorreto.
+2 =
+3
+2 6 1 1
+4 3
+5
++1
+3
+5 2
+3
++
+6 + 1
++ +
+2 6 1 3 6 5 4 4 4
+= ? ? 1
+2 1 4 3 5 6
+5 5 2 2 5 5 3 3 4/3 7 / 9 + /8/7 / / 3 0/1/2 12 / 7 / 3 Aqui estãoos poderes que podem ser desbloqueados (os exemplos
+estãoilustrados com elementos ecores específicas, mas os símbolos
+podem se estender para cada elemento ecor existente).
+10
+
+Toda vez que vocêjogar uma determina carta (na
+imagem à esquerda, uma carta vermelha), ganhe obenefício indicado (na imagem, 3 movimentos). -2 Gaste 2 peças de Água amenos para colocar suas
+fichas de Floresta. Vocêainda deve gastar pelo
+3 Esse poder não é ativado se acarta for descartada
+com aação de "Colocar um Templo". Esse efeito menos 1 peçade Água. ( ) 0
+sófunciona com uma ação "Jogar uma Carta de
+Elemento".
+Em cada um de seus turnos, vocêpode descartar FIM DO JOGO
+uma certa quantidade de peças de Água para ga-
+2 = 3 nhar obenefício indicado (na imagem à esquerda,
+descarte 2 Águas para remover 3 Poluição). Você
+1 Ofim do jogo é ativado quando alguémconstrói sua 5 vila. sópode fazer isso uma vez por turno.
+Esse jogador pega apeça de Fim de Jogo ecoloca-aperto de si.
+Conclua arodada atual (todos os demais jogadores jogam seu
+Toda vez que vocêadicionar uma ficha de Floresta turno, ojogador com ficha Inicial de maior numeraçãojoga por
+à sua área de Terreno, ganhe obenefício indicado último), de modo que todos tenham jogado omesmo número de
+4 (na imagem à esquerda, pegue 4 peças de Água). turnos. Em seguida, jogue uma rodada final (todos jogam um
+último turno).
+Toda vez que vocêresolver oefeito indicado
+por causa de uma carta de Elemento, um Templo,
+ou uma carta de Vila, oefeito é alterado (na PONTUAÇÃO FINAL
++1 imagem à esquerda, quando vocêremover peças
+de Poluição, remova 1 peçaextra). Os Pontos de Vitória (PV) estãoidentificados com esse símbolo.
+X X Veja aparte de baixo de seu tabuleiro para um lembrete rápido
+de como vocêpode marcar pontos.
+Em cada um de seus turnos, vocêpode descartar # Se vocêtiver apeça de Fim de Jogo (porque vocêfoi oprimeiro
+2 = 2 peças de Água para mover qualquer Cavaleiro aconstruir sua 5 vila) entãovocêmarca 5 PV.
+do Vento para qualquer destino. Você sópode
+1 fazer isso uma vez por turno. # Cada marcador de Vila colocado na sua área de Terreno vale
+3 PV.
+Toda vez que vocêadicionar uma ficha de Floresta
+à sua área de Terreno, vocêpode mover um de # Se vocêtiver colocado seus 4 Templos na sua área de Terreno, marque
+seus Cavaleiros do Vento para qualquer destino. 7 PV. Se vocêtiver colocado somente 3 Templos, marque 3 PV.
+# Dependendo do número de de Terrenos que ainda contémespaços
+peças de Poluição (nãoimporta quantas), marque PV conforme
+Toda vez que vocêadicionar uma ficha de Floresta mostrado aseguir:
+todas à sua Área de Terreno, vocêpode remover
+as peças de poluiçãode um de seus espaços de Número de espaços de 3 ou
+Terreno. Terreno poluídos 0 1 2 mais
+Gaste uma peçade Água amenos para colocar suas Pontos de Vitória 12 7 3 0
+-1 fichas de Floresta. Tambémremova uma peçade
+1 Poluiçãoquando colocar uma ficha de Floresta. # Dependendo do número de fichas (com ou sem um marcador de
+Vocêainda deve gastar pelo menos 1 peçade Água. Vila, eincluindo sua ficha Inicial) na sua área de Terreno, marque
+PV conforme mostrado aseguir:
+Para cada peçade Poluiçãoque vocêremover, 9 ou 6 ou
+ganhe 2 peças de Água. Número de fichas mais 8 7 menos
+1,2,3 2,4,6 
+Pontos de Vitória 12 7 3 0
+Uma vez por turno, vocêpode gastar 6 peças de
+6 Água para colocar uma ficha de Floresta (além Tambémmarque PV pelos objetivos concluídos de suas cartas #
+da sua ação). de Vila, se houver alguma.
+1
+Some todos os seus Pontos de Vitória. Ojogador com mais PV vence.
+No caso de um empate, ojogador com mais peças de Água vence. Se oempate persistir, os jogadores empatados compartilham avitória.
+11
+
+8 8 !
+Exemplo:
+6
+Esse é otabuleiro de Joachim no fim do jogo.
+Ele nãotem apeça de Fim de Jogo (0 PV). 10 10 !
+Ele colocou 5 marcadores de Vila (5 x 3 = 15 PV). 5
+Ele sócolocou 2 Templos (0 PV). 8 8 ! 5 +2
+ 1 + Ele sótem um espaçode Terreno com peças de Poluição (7 PV). + 2 3
+ 
+ + 2
+Ele concluiu oobjetivo listado na sua primeria carta de VIla 3
+(8 PV), e oobjetivo listado na sua segunda carta de Vila (10 PV).
+Mas, nãoconcluiu seu terceiro objetivo (0 PV). + +
+1 = 1
+1
+2 6 + 1 +
+? 1
+3 6 5
+5 5 4 4 4 2 5 6 2 2
+1 4 3
+Sua pontuaçãofinal é de 43 PV. 5 3 3 4/3 7 / 3 9 + / / 3 0/1/2 / /
+PARTIDA COM DOIS JOGADORES NÃO SE ESQUEÇA
+Todas as regras continuam as mesmas, exceto pelos requisitos Nãomisture os ícones no verso das cartas
+da carta de Elemento. Trate odisplay de Elementos + overso com os ícones que se referem àspeças do jogo.
+da pilha de compra de Elemento (um total de 5 versos de carta) Os requisitos da carta sempre se refere aos versos da carta, enquanto
+como seu segundo vizinho. os efeitos da carta sempre se referem àspeças ou fichas do jogo.
+1 vizinho Sóleve em consideraçãosuas próprias cartas eas cartas de seus vizinhos
+(à esquerda e à direita). Se houver mais do que 3 jogadores, nãoleve em
+consideraçãoas cartas dos jogadores que nãoestão sentados perto de você.
+2 vizinho Acarta que vocêjoga sempre conta para opróprio requisito da carta.
+Confira toda sua mão ANTES de jogar acarta para ver se vocêalcançou
+orequisito.
+Os Templos permitem que vocêevite ser bloquado. Se os requisitos das
+suas cartas nãocombinam, um Templo permitiráque vocêresete parte da
+sua mãopara ter um novo começo.
+Ojogo é uma corrida: oprimeiro jogador aconstruir sua 5 vila
+ganha um bônus etermina ojogo! Vigie seus adversários, fique de
+olho em suas vilas, ecertifique-se de construir suas próprias vilas!
+Apartida pode terminar mais cedo do que vocêpensa.
+2 4 x
+x x 2 4 1 + 6 x 3 1 + 5 3 6
+Agradecimentos
+Joachim Thôme agradece calorosamente sua equipe de Cavaleiros Odesigner tambémgostaria de agradecer a La Boîte de Jeu
+do Vento que tornaram esse jogo possível: Yann, Jérôme, Marie, por sua confiança etrabalho excepcional.
+Charlot, Pieter, Luc, Arthur, Xavier, Elisa, Benoit, bem como Aline
+e Achille. Tradução: Antoine Prono
+12 12

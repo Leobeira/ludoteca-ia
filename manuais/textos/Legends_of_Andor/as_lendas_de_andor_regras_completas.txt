@@ -1,16 +1,489 @@
-1 Feitiço de cura   Você gasta   1 hora para   aprender   isso.     Feitiço de luz    Você gasta   1 hora para   aprender   isso.    . Feitiço de portal    Você gasta   1 hora para   aprender   isso.         22 fichas de névoa 3 x cartas de  evento 1 x -3 pontos  de vontade 1 x +1 ponto  de força 2 x wargors 2 x +2 pontos  de vontade 2 x skrals das  montanhas 1 x +3 pontos  de vontade 4 x verdores 4 x nozes 1 x dente - -de-leão 1 x odre Quel - le Ein  Held, der    auf  diesem  Feld    steht ,  kann die    Quel - le aktivieren    und  erhält    2 Willenspunkte.   Das Plättchen wird    anschließend umgedreht.  Höhle Ein Held,  der    auf  die - sem  Feld    steht ,  muss  die    Höh - le  aktivie - ren.    Im Vorbei - gehen    geht das nicht.    Das Plättchen wird umgedreht.  Nebel Ein Held,  der    auf diesem  Feld    steht ,  muss das    Nebelplätt - chen    aktivieren.    Im Vorbeigehen    geht das nicht.    Das Plättchen wird umgedreht.  Cada esqueleto   que está sozinho   se move 2 casas.  Gonhar (vermelho)   e Undavahr (amarelo)   se movem 1 casa.   Cada guardião   se move 1 casa Névoa Se um herói  termina seu  movimento  nesta casa, deve  ativar a ficha de  névoa (não basta  só passar). Vire a ficha e siga   as instruções.  Suplemento de regras Componentes   1   tabuleiro de jogo impresso dos dois lados   46   bases de plástico para as figuras de jogo (26 vermelhas,       6 pretas, 2 cinzas, 7 brancas, 2 azuis, 2 verdes, 2 violetas       e 2 amarelas)   1   tabuleiro de equipamento (com a sequência de combate       no verso)   4   tabuleiros de herói (cada tabuleiro tem um herói de um lado        e uma heroína do outro)   142   cartas grandes de lenda   1   carta grande “Lista de teste para as Montanhas Cinzentas”   1   carta grande “Os Escudos Dourados”   33   cartas de evento (incluindo uma carta de evento inicial       para a lenda 11)   22   dados (4 azuis, 5 verdes, 1 violeta, 3 amarelos, 3 vermelhos,       2 brancos e 4 cinzas)   6   discos de madeira (2 azuis, 2 verdes, 2 violetas, 2 amarelos       e 1 vermelho)   6   cubos de madeira (1 azul, 1 verde, 1 violeta, 1 amarelo,       1 branco e 1 vermelho)   15   sacos para guardar os componentes   1   conjunto de regras para começar a jogar rapidamente 8 heróis Guerreiro Guerreira Arqueiro Arqueira Mago Maga Anão Anã 23 criaturas 6 wargors 8 skrals das  montanhas 4 trolls 1 ponte 2 fichas   de Escudo   das Estrelas 3 fichas de fonte 3 cartas de feitiços 6 fichas de camponês 8 fichas de  movimento 4 pedras  preciosas 4 fichas grandes 12 fichas de covil 6 estrelas 8 12 figuras   adicionais O Rei  Pálido Nomion O troll  primitivo Radan A   Sombra Undavahr  (amarelo) Tuavahr  (azul) Gonhar  (vermelho) Corion  (verde) Carroça Acampamento Narrador 4 escudos  mágicos Escudo  das  Estrelas Escudo   das   Tempestades Escudo   da   Irmandade  Escudo   do   Fogo 24 peças de equipamento 3 odres 1 luneta 3 poções   da bruxa 2 capacetes 1 falcão 7 nozes 6 dentes-de-leão 1 capuz 2 cavernas 4 pedras preciosas 2 verdores 1 noz 1 odre 4 fichas de tronco 2 fichas   de fogo 1 coroa  espigada Peça “-4” (verso “-1”) 1 disco indicador 4 brasões de herói 5 armas antigas Manopla   de ferro Faca Cutelo Lâmina  da espada Punho da  espada 5 trolls   guardiões 3 cruzes  vermelhas 1 caldeirão 6 esqueletos 1 vontade  -3 1 vontade  +2 
+Suplemento de regras
+Componentes
+1 tabuleiro de jogo impresso dos dois lados
+46 bases de plástico para as figuras de jogo (26 vermelhas, 8 heróis
+6 pretas, 2 cinzas, 7 brancas, 2 azuis, 2 verdes, 2 violetas
+e 2 amarelas)
+1 tabuleiro de equipamento (com asequência de combate
+no verso)
+4 tabuleiros de herói (cada tabuleiro tem um heróide um lado
+euma heroína do outro)
+142 cartas grandes de lenda
+1 carta grande Lista de teste para as Montanhas Cinzentas Guerreiro Guerreira Arqueiro Arqueira Mago Maga Anão Anã
+1 carta grande Os Escudos Dourados 
+33 cartas de evento (incluindo uma carta de evento inicial
+para alenda 11) 23 criaturas 1 disco indicador
+22 dados (4 azuis, 5 verdes, 1 violeta, 3 amarelos, 3 vermelhos, 6 esqueletos
+2 brancos e 4 cinzas)
+6 discos de madeira (2 azuis, 2 verdes, 2 violetas, 2 amarelos
+e 1 vermelho)
+6 cubos de madeira (1 azul, 1 verde, 1 violeta, 1 amarelo, 6 estrelas
+1 branco e 1 vermelho)
+15 sacos para guardar os componentes
+1 conjunto de regras para começar ajogar rapidamente 6 wargors 8 skrals das 4 trolls 5 trolls
+montanhas guardiões
+12 figuras
+adicionais Acampamento
+Carroça
+O Rei Nomion Otroll Radan A Undavahr Tuavahr Gonhar Corion
+Pálido primitivo Sombra (amarelo) (azul) (vermelho) (verde) Narrador
+3 cartas de feitiços 6 fichas de camponês 3 fichas de fonte 4 fichas de tronco 4 brasões de herói
+1 ponte
+Feitiçode luz isso. aprender
+1 hora para Vocêgasta
+Feitiçode cura
+Vocêgasta Feitiçode portal Vocêgasta
+1 hora para 1 hora para aprender isso. aprender
+isso. .
+4 escudos
+24 peças de equipamento 12 fichas de covil mágicos
+6 dentes-de-leão 7 nozes 2 cavernas 4 pedras preciosas
+1 capuz
+Escudo Escudo Escudo Escudo
+1 falcão 2 capacetes 3 odres 3 poções 1 luneta 2 verdores 1 noz 1 odre 1 vontade 1 vontade das das da do
+da bruxa -3 +2 Estrelas Tempestades Irmandade Fogo
+4 pedras
+Peça -4 (verso -1 ) 1 coroa 2 fichas preciosas 2 fichas 5 armas antigas
+espigada de Escudo de fogo
+das Estrelas
+Manopla Faca Cutelo Lâmina Punho da
+22 fichas de névoa de ferro da espada espada
+1 caldeirão
+4 fichas grandes
+3 xcartas de 1 x +1 ponto 2 x +2 pontos 1 x +3 pontos 1 x -3 pontos 2 xwargors 8 fichas de Höhle
+evento de forçade vontade de vontade de vontade movimento Névoa Ein Held,
+Nebel
+Se um heróitermina seu
+movimento
+3 cruzes steht
+Feld auf diesem
+der
+nesta casa, deve die
+steht sem
+auf Ein Held, Ein Quel - der le auf die
+, Held, der
+-
+muss
+ativar aficha de steht
+Feld diesem
+Feld
+névoa (nãobasta Nebelplätt muss das aktivie
+Höh , -
+und Quel - kann die
+,
+vermelhas se move 2 casas. sópassar). Vire aficha esiga aktivieren. Im Vorbei 2 Willenspunkte. -
+-
+erhält chen gehen le aktivieren
+ren. le que estásozinho Cada esqueleto
+as instruções. Im Vorbeigehen geht das nicht.
+-
+e Undavahr (amarelo) Gonhar (vermelho) geht das nicht.
+Das Plättchen wird umgedreht. anschließend umgedreht. Das Plättchen wird
+2 xskrals das 4 xverdores 4 xnozes 1 xdente - 1 xodre se movem 1 casa. Das Plättchen wird umgedreht. Cada guardiãomontanhas -de-leãose move 1 casa
+8 1
 
-•   Cada jogador escolhe um  tabuleiro  de herói e pega  a  figura  de herói correspondente, e mais   2 discos, 1 cubo , os  dados  e o  brasão  da cor do  herói escolhido. •   Cada jogador coloca um de seus  discos na casa do  amanhecer. •   Cada jogador marca no seu tabuleiro de herói seus  valores iniciais:   1.o  cubo  indicando  1 ponto de força.   2.o  segundo  disco indicando  7 pontos de   vontade. •   O  guerreiro  também recebe o  cubo branco  e o  coloca no seu tabuleiro indicando  3 pontos de  força. •   O  arqueiro  também recebe o  caldeirão . •   O  mago  também recebe os  3 livros de feitiços  e os  deixa com  a capa fechada nos espaços especiais do  seu tabuleiro. •   Deixe, virados para baixo, os  brasões  correspon - dentes às cores dos heróis que participam   da partida. •   Ordene  todas as criaturas e esqueletos  perto do  tabuleiro . Lista de teste para   as Montanhas Cinzentas   (lendas 12-17) Os escudos dourados Objetivo do jogo Os heróis tentarão proteger o acampamento ou a carroça das criaturas  malignas que os espreitam e deverão realizar as missões extras que lhes  venham a ser atribuídas. O jogo inclui 7 lendas diferentes, cada uma das  quais tem várias cartas de lenda. Na primeira vez que for jogar, comece pela  lenda 11  e use as  regras  para começar a jogar rapidamente;  deste modo, você poderá  começar a jogar de um modo fácil e rápido. Durante o transcorrer  da partida serão adicionadas novas regras. Para a lenda 11 não é necessário saber mais nada, por isso você  deve colocar este livro de regras na caixa e começar na página 1 das  regras para começar a jogar rapidamente. Aventuras emocionantes o aguardam! O que vem depois da lenda 11? Se você terminou com êxito a primeira lenda e quer passar para a  segunda (ou, mais tarde, para outra posterior), precisará das cartas  correspondente a essa lenda. Além disso, precisará também das cartas de  “Lista de teste para as  Montanhas Cinzentas”  e “Os escudos dourados”.   Na lista de teste estão especificados os preparativos que devem ser  realizados antes de cada partida. Depois, você terá de ler a carta de lenda A1 da nova lenda. Se você precisar de algum outro componente para esta lenda, esse fato  virá indicado na própria carta. Do mesmo modo, se forem introduzidas  novas regras, estas estarão especificadas nas cartas de lenda. Se aparecer  qualquer dúvida durante a partida, você encontrará uma explicação mais  detalhada procurando a palavra-chave neste suplemento de regras. Resumo do jogo •   As partidas transcorrem em dias. Cada dia tem 7 horas normais  às quais podem se somar até 3 horas extras adicionais. •   Durante seu turno, um herói (ou heroína) pode realizar a ação  “Mover-se” ou a ação “Combater”. Ao mover-se,  cada casa custa  1 hora e, ao combater, cada rodada de combate custa 1 hora. Estas  horas são marcadas avançando a ficha de tempo no marcador do  dia. Um herói pode usar tantas horas quantas ele quiser em seu  turno. Se, por exemplo, decidir mover-se quatro casas, gastará 4  horas. Se travou um combate contra uma criatura que durou 3  rodadas, ele gastou 3 horas. •   Quando um herói completa sua ação, ele passa o turno para o  próximo jogador no sentido horário que, por sua vez, escolherá  uma das ações na qual poderá empregar várias horas. •   Quando todos os heróis tiverem completado seu turno e for no - vamente a vez do herói inicial, este poderá voltar a escolher uma  das ações e gastar tantas horas quantas desejar. Cada herói voltará  a realizar seu turno até ter esgotado todas suas horas (e as horas  extras, se for o caso) ou até decidir passar e/ou terminar seu dia. •   Um herói pode fazer até 3 horas extras. Cada hora extra custa 2  pontos de vontade.  •   É normal um herói terminar seu dia enquanto os outros conti - nuam jogando porque eles ainda têm horas disponíveis. Se um  herói deseja terminar seu dia durante seu turno, ele deverá colo - car sua ficha de tempo na casa do amanhecer. Se for a primeira  ficha desse dia, ele deverá colocá-la no quadrado que tem um galo  para indicar que ele será o primeiro a jogar no dia seguinte. •   Se todos os heróis tiverem terminado seu dia, os jogadores deve - rão resolver os símbolos que aparecem na casa do amanhecer na  ordem indicada (ver o parágrafo “A casa do amanhecer”, na pági - na 5). O décimo primeiro símbolo mostra a figura do narrador, o  que indica que o narrador deve avançar o marcador de lenda um  espaço para a frente. •   Os jogadores devem ter sempre em mente que, se o narrador al - cançar uma carta de lenda, eles terão de lê-la em voz alta e seguir  suas instruções. •   Ao começar um novo dia, cada herói voltará a dispor de 7 horas e  3 horas extras. •   Importante:  além de mover-se ao final de cada amanhecer, o  narrador também avança toda vez que uma criatura é derrotada. •   Se uma criatura entra na casa que tem o acampamento ou a  carroça, ela deve ser colocada em um dos escudos que aparecem  na carta “Os escudos dourados”. A lenda termina de imediato se  uma criatura entrar na casa do acampamento ou da carroça e não  houver nenhum escudo em que ela possa ser colocada. Como  se mostra na própria ilustração, o número de escudos dourados  disponíveis varia em função do número de jogadores (por exem - plo, no caso de quatro jogadores, os heróis só podem deixar uma  criatura entrar na carroça ou no acampamento). •   Os heróis deverão alcançar o objetivo específico de cada lenda  antes do narrador chegar à casa “N” do marcador. Caso contrário,  eles terão perdido. 2 Introdução 
+Introdução
+Objetivo do jogo Resumo do jogo
+Os heróis tentarãoproteger oacampamento ou acarroça das criaturas As partidas transcorrem em dias. Cada dia tem 7 horas normais
+malignas que os espreitam edeverão realizar as missões extras que lhes àsquais podem se somar até 3 horas extras adicionais.
+venham aser atribuídas. Ojogo inclui 7 lendas diferentes, cada uma das Durante seu turno, um herói (ou heroína) pode realizar aação
+quais tem várias cartas de lenda. Mover-se ou aação Combater . Ao mover-se, cada casa custa
+1 hora e, ao combater, cada rodada de combate custa 1 hora. Estas
+Na primeira vez que for jogar, comece pela lenda 11 euse as regras horas sãomarcadas avançando aficha de tempo no marcador do
+para começar ajogar rapidamente; deste modo, vocêpoderádia. Um heróipode usar tantas horas quantas ele quiser em seu
+começar ajogar de um modo fácil erápido. Durante otranscorrer turno. Se, por exemplo, decidir mover-se quatro casas, gastará 4
+da partida serãoadicionadas novas regras. horas. Se travou um combate contra uma criatura que durou 3
+rodadas, ele gastou 3 horas.
+Para alenda 11 não é necessário saber mais nada, por isso você Quando um heróicompleta sua ação, ele passa oturno para odeve colocar este livro de regras na caixa ecomeçar na página 1 das próximo jogador no sentido horário que, por sua vez, escolheráregras para começar ajogar rapidamente. uma das ações na qual poderáempregar várias horas.
+Aventuras emocionantes oaguardam! Quando todos os heróis tiverem completado seu turno efor no -
+vamente avez do heróiinicial, este poderávoltar aescolher uma
+das ações egastar tantas horas quantas desejar. Cada heróivoltará
+Oque vem depois da lenda 11? arealizar seu turno atéter esgotado todas suas horas (eas horas
+Se vocêterminou com êxito aprimeira lenda equer passar para aextras, se for ocaso) ou atédecidir passar e/ou terminar seu dia.
+segunda (ou, mais tarde, para outra posterior), precisarádas cartas Um heróipode fazer até 3 horas extras. Cada hora extra custa 2
+correspondente aessa lenda. pontos de vontade.
+Alémdisso, precisarátambém das cartas de Lista de teste para as É normal um heróiterminar seu dia enquanto os outros conti -
+Montanhas Cinzentas e Os escudos dourados . nuam jogando porque eles ainda têmhoras disponíveis. Se um
+heróideseja terminar seu dia durante seu turno, ele deverácolo -
+car sua ficha de tempo na casa do amanhecer. Se for aprimeira
+ficha desse dia, ele deverácolocá-la no quadrado que tem um galo
+Lista de teste para Os escudos dourados
+as Montanhas Cinzentas para indicar que ele será oprimeiro ajogar no dia seguinte.
+(lendas 12-17)
+ Cada jogador escolhe um a
+2 discos, 1 cubo figura de heróicorrespondente, emais
+tabuleiro de herói epega Se todos os heróis tiverem terminado seu dia, os jogadores deve -
+heróiescolhido. , os dados e obrasão da cor do
+rãoresolver os símbolos que aparecem na casa do amanhecer na
+ Cada jogador coloca um de seus amanhecer. discos na casa do ordem indicada (ver oparágrafo Acasa do amanhecer , na pági -
+ Cada jogador marca no seu tabuleiro de heróiseus na 5). Odécimo primeiro símbolo mostra afigura do narrador, ovalores iniciais:
+1.ocubo indicando 1 ponto de força. que indica que onarrador deve avançar omarcador de lenda um
+2.ovontade. segundo disco indicando 7 pontos de espaçopara afrente.
+ Ocoloca no seu tabuleiro indicando guerreiro tambémrecebe ocubo branco
+força. 3 pontos de
+e o Os jogadores devem ter sempre em mente que, se onarrador al -
+ Oarqueiro tambémrecebe ocaldeirão . cançar uma carta de lenda, eles terãode lê-la em voz alta eseguir
+ Odeixa com acapa fechada nos espaços especiais do mago tambémrecebe os 3 livros de feitiços eos
+seu tabuleiro. suas instruções.
+ Deixe, virados para baixo, os dentes àscores dos heróis que participam brasões correspon - Ao começar um novo dia, cada heróivoltará adispor de 7 horas eda partida.
+ Ordene todas as criaturas eesqueletos perto do 3 horas extras.
+tabuleiro . Importante: alémde mover-se ao final de cada amanhecer, onarrador tambémavança toda vez que uma criatura é derrotada.
+ Se uma criatura entra na casa que tem oacampamento ou a
+Na lista de teste estãoespecificados os preparativos que devem ser carroça, ela deve ser colocada em um dos escudos que aparecem
+realizados antes de cada partida. na carta Os escudos dourados . Alenda termina de imediato se
+Depois, vocêteráde ler acarta de lenda A1 da nova lenda. uma criatura entrar na casa do acampamento ou da carroça enão
+Se vocêprecisar de algum outro componente para esta lenda, esse fato houver nenhum escudo em que ela possa ser colocada. Como
+viráindicado na própria carta. Do mesmo modo, se forem introduzidas se mostra na própria ilustração, onúmero de escudos dourados
+novas regras, estas estarãoespecificadas nas cartas de lenda. Se aparecer disponíveis varia em funçãodo número de jogadores (por exem -
+qualquer dúvida durante apartida, vocêencontraráuma explicaçãomais plo, no caso de quatro jogadores, os heróis sópodem deixar uma
+detalhada procurando apalavra-chave neste suplemento de regras. criatura entrar na carroçaou no acampamento).
+ Os heróis deverãoalcançar oobjetivo específico de cada lenda
+antes do narrador chegar à casa N do marcador. Caso contrário,
+eles terãoperdido.
+2
 
-Os tabuleiros de herói No início da partida, cada jogador escolhe seu herói e pega os componentes  da cor correspondente (dados, discos, cubos e escudos). O número de  dados não é igual para todos os heróis.  Com o cubo de madeira, cada herói marca a quantidade de pontos que  ele somará cada vez que lutar. Com um de seus discos de madeira, o herói  assinala com quantos dados ele realizará os combates (à esquerda dos  pontos de vontade indica-se o número de dados). O anão, por exemplo,  com 7 pontos de vontade disporá de 2 dados para combater, mas se perder  um ponto de vontade e, por causa disso, descer da primeira fileira, só  contará com 2 dados. Na parte superior direita se indica o nível do herói. O arqueiro tem o nível  mais alto (82), enquanto que o guerreiro tem o nível mais baixo (14). As habilidades especiais Cada herói conta com uma habilidade especial, que é indicada na parte  superior direita do seu tabuleiro. A partir da lenda 12, cada herói terá uma  segunda habilidade especial  desde o início da partida: Guerreiro –  No começo de cada lenda, o jogador colocará no seu  marcador de força o  cubo branco,  posicionando-o  2 casas acima  do seu  valor de pontos de força atual. Trata-se da força que ele recebe de Ambra.  Por exemplo, se o guerreiro tiver 4 pontos de força, o cubo branco de  Ambra   ficaria no 6. Toda vez que o guerreiro perder ou adquirir pontos de  força, ele também deve mover o cubo branco de modo que os pontos de  força de Ambra sempre fiquem 2 casas acima. Daí em diante,  na primeira  rodada de cada combate, o valor de pontos de força será o indicado no  cubo branco.  Nas rodadas posteriores de um mesmo combate, contar- se-á o valor do cubo azul. Anão –  Quando o anão lutar nas  casas de covil,  ele terá  5 pontos de força  adicionais  e  sempre jogará 3 dados  (independentemente do número de  pontos de vontade que tiver). Mago  – No começo de cada lenda, o jogador terá os  3 livros de feitiços  com a capa fechada em seu tabuleiro de herói. O mago é o único  personagem que poderá realizar a nova  ação “Estudar um feitiço”.  Para  fazer isso, ele deverá gastar 1 hora de tempo, mas, em compensação,  poderá virar um dos livros de feitiço para que se mostre o livro aberto.  Pode-se “estudar” vários feitiços de cada vez; cada livro virado custará 1  hora. Os feitiços estudados só poderão ser usados uma vez durante toda a  lenda, de imediato ou posteriormente. Feitiço de luz:  o mago poderá mover uma criatura que esteja na sua  casa para outra adjacente que não tenha nenhuma outra criatura. Pode- se também usar para os esqueletos e os krahders. Se houver vários  esqueletos na sua casa, com o feitiço de luz será possível mover todos eles  para uma casa adjacente (não é permitido dividi-los entre várias casas).  Você também não pode afastar nenhuma criatura (esqueleto ou krahder),  levando-a para o outro lado de uma casa em um salto. O feitiço de luz não  pode ser usado contra um inimigo final. Feitiço de cura:  o mago poderá repartir entre todo o grupo um número  de pontos de vontade igual ao dígito correspondente às unidades da casa  em que ele se encontra. Exemplo: se o mago estiver na casa 228, poderá repartir 8 pontos de vontade  entre todo o grupo. Não é necessário que os outros heróis estejam na mesma casa que o mago. Não faz diferença se a ficha de tempo dos outros heróis já estiver na casa  do amanhecer. Feitiço de portal:  o mago poderá se teleportar de qualquer casa até a  casa que tiver o acampamento ou a carroça. Quando o fizer, poderá levar  consigo outro herói. Para isso, o outro herói precisa estar na mesma casa  que o mago e não pode ter encerrado seu dia. O feitiço também funciona  mesmo que estiver sendo constrangido por uma caverna, um esqueleto  ou um krahder. Arqueiro –  No começo da cada lenda, o arqueiro recebe o  caldeirão.  O arqueiro é o único que pode realizar a nova ação  “Preparar uma  poção”.  Enquanto tiver um caldeirão no seu tabuleiro, gastando 1 hora,  ele pode  oferecer 2 dentes-de-leão e trocá-los por 1 poção da bruxa.  Se tiver somente 1 dente-de-leão, pode-se preparar uma poção que está  meio cheia. De qualquer modo, a ação sempre lhe custará 1 hora de  tempo, independentemente da quantidade de dentes-de-leão que usar  para transformá-los em poção. Em determinados casos, pode ser útil  trocar 2 dentes-de-leão por 2 poções cheias pela metade. No tabuleiro de  equipamento, se explica detalhadamente como se usa a poção da bruxa. As ações dos heróis Um herói em seu turno pode escolher entre 2 opções: Mover-se ou Combater Cada uma destas ações consome tempo no marcador do dia. Quando o  herói luta, cada rodada de combate custa 1 hora e ao mover-se cada casa  do tabuleiro custa 1 hora. A ação “Mover-se” Em seu turno, um herói pode deslocar-se tantas casas quantas ele queira,  desde que disponha de horas suficientes no marcador do dia.  Cada casa  em que o herói entra custa  1 hora no marcador do dia.  Para cada hora  gasta, a ficha de tempo do herói deverá avançar 1 casa no marcador do  dia. As flechas que aparecem nas casas do tabuleiro não têm nenhum  efeito sobre o movimento dos heróis. Se o movimento de um herói termina  em uma casa que contém uma  ficha de névoa,  a ficha de névoa é virada e seus efeitos são avaliados. Em uma única casa pode haver vários heróis. A ação “Combater” Desenvolvimento de um combate Um herói que se encontra na mesma casa que uma criatura pode atacar  essa criatura. O arqueiro também pode atacar uma criatura que se  encontra em uma casa adjacente à sua. Se entrou na casa naquele turno,  o herói terá de esperar seu próximo turno para começar a combater (ou  seja, o resto dos heróis irá realizar primeiro seu turno antes de voltar a ser  a vez dele). O ataque do herói 1.   A cada rodada de combate a ficha de tempo do herói avança 1 casa  no marcador do dia. 2.   O herói é sempre o primeiro a jogar todos os dados de que dispõe  (indicados em seu tabuleiro de herói, à esquerda de seu número de  pontos de vontade atual). 3.   Em seguida, ele soma o número de pontos de força atual ao resultado  mais alto dos dados. O resultado da soma é seu valor de combate. 4.   Se dispõe de uma poção da bruxa ou uma arma antiga e deseja  utilizá-la, o herói deverá fazê-lo logo após sua jogada, e não poderá  esperar para ver qual é a reação da criatura. Exemplo de determinação do valor de combate:  o guerreiro tem 9 pontos  de vontade e joga 3 dados, cujos resultados são 4, 3 e 3. Ao resultado mais  alto ele soma o número de pontos de força atual (5), o que dá um valor de  combate igual a 9. A reação da criatura 1.   Antes de começar o combate é preciso anotar o número de pontos  de força e de vontade da criatura no quadro de criatura que aparece  no tabuleiro. Em seguida, o jogador sentado à esquerda do herói  que está combatendo jogará os dados disponíveis para essa criatura  (conforme indicado no quadro da criatura, junto ao número de  pontos de vontade). A cor da base da peça da criatura indica a cor  dos dados que devem ser usados. 3 2 Os heróis 
+Os heróis
+Os tabuleiros de herói Arqueiro No começoda cada lenda, oarqueiro recebe ocaldeirão.
+No início da partida, cada jogador escolhe seu herói epega os componentes Oarqueiro é oúnico que pode realizar anova ação Preparar uma
+da cor correspondente (dados, discos, cubos eescudos). Onúmero de poção . Enquanto tiver um caldeirãono seu tabuleiro, gastando 1 hora,
+dados não é igual para todos os heróis. ele pode oferecer 2 dentes-de-leão etrocá-los por 1 poçãoda bruxa.
+Com ocubo de madeira, cada heróimarca aquantidade de pontos que Se tiver somente 1 dente-de-leão, pode-se preparar uma poçãoque estáele somarácada vez que lutar. Com um de seus discos de madeira, oherói meio cheia. De qualquer modo, aação sempre lhe custará 1 hora de
+assinala com quantos dados ele realizaráos combates (à esquerda dos tempo, independentemente da quantidade de dentes-de-leãoque usar
+pontos de vontade indica-se onúmero de dados). Oanão, por exemplo, para transformá-los em poção. Em determinados casos, pode ser útil
+com 7 pontos de vontade disporáde 2 dados para combater, mas se perder trocar 2 dentes-de-leãopor 2 poções cheias pela metade. No tabuleiro de
+um ponto de vontade e, por causa disso, descer da primeira fileira, sóequipamento, se explica detalhadamente como se usa apoção da bruxa.
+contarácom 2 dados. As ações dos heróis
+Na parte superior direita se indica onível do herói. Oarqueiro tem onível Um heróiem seu turno pode escolher entre 2 opções:
+mais alto (82), enquanto que oguerreiro tem onível mais baixo (14). Mover-se ou Combater
+As habilidades especiais Cada uma destas ações consome tempo no marcador do dia. Quando o
+Cada heróiconta com uma habilidade especial, que é indicada na parte heróiluta, cada rodada de combate custa 1 hora eao mover-se cada casa
+superior direita do seu tabuleiro. Apartir da lenda 12, cada heróiteráuma do tabuleiro custa 1 hora.
+segunda habilidade especial desde oinício da partida: Aação Mover-se 
+Guerreiro No começode cada lenda, ojogador colocaráno seu Em seu turno, um heróipode deslocar-se tantas casas quantas ele queira,
+marcador de força ocubo branco, posicionando-o 2 casas acima do seu desde que disponha de horas suficientes no marcador do dia. Cada casa
+valor de pontos de forçaatual. Trata-se da forçaque ele recebe de Ambra. em que oherói entra custa 1 hora no marcador do dia. Para cada hora
+Por exemplo, se oguerreiro tiver 4 pontos de força, ocubo branco de gasta, aficha de tempo do heróideveráavançar 1 casa no marcador do
+Ambra ficaria no 6. Toda vez que oguerreiro perder ou adquirir pontos de dia. As flechas que aparecem nas casas do tabuleiro nãotêm nenhum
+força, ele tambémdeve mover ocubo branco de modo que os pontos de efeito sobre omovimento dos heróis.
+forçade Ambra sempre fiquem 2 casas acima. Daíem diante, na primeira
+rodada de cada combate, ovalor de pontos de forçaserá oindicado no Se omovimento de um heróitermina em uma casa que contémuma
+cubo branco. Nas rodadas posteriores de um mesmo combate, contar- ficha de névoa, aficha de névoa é virada eseus efeitos sãoavaliados.
+se-á ovalor do cubo azul. Em uma única casa pode haver vários heróis.
+Anão Quando oanão lutar nas casas de covil, ele terá 5 pontos de força Aação Combater 
+adicionais esempre jogará 3 dados (independentemente do número de Desenvolvimento de um combate
+pontos de vontade que tiver).
+Um heróique se encontra na mesma casa que uma criatura pode atacar
+Mago No começode cada lenda, ojogador teráos 3 livros de feitiços essa criatura. Oarqueiro tambémpode atacar uma criatura que se
+com acapa fechada em seu tabuleiro de herói. Omago é oúnico encontra em uma casa adjacente à sua. Se entrou na casa naquele turno,
+personagem que poderárealizar anova ação Estudar um feitiço . Para oherói teráde esperar seu próximo turno para começar acombater (ou
+fazer isso, ele deverágastar 1 hora de tempo, mas, em compensação, seja, oresto dos heróis irárealizar primeiro seu turno antes de voltar aser
+poderávirar um dos livros de feitiçopara que se mostre olivro aberto. avez dele).
+Pode-se estudar vários feitiços de cada vez; cada livro virado custará 1
+hora. Os feitiços estudados sópoderão ser usados uma vez durante toda a Oataque do heróilenda, de imediato ou posteriormente. 1. Acada rodada de combate aficha de tempo do heróiavança 1 casa
+Feitiçode luz: omago poderámover uma criatura que esteja na sua no marcador do dia.
+casa para outra adjacente que nãotenha nenhuma outra criatura. Pode- 2. Oherói é sempre oprimeiro ajogar todos os dados de que dispõese tambémusar para os esqueletos eos krahders. Se houver vários (indicados em seu tabuleiro de herói, à esquerda de seu número de
+esqueletos na sua casa, com ofeitiço de luz serápossível mover todos eles pontos de vontade atual).
+para uma casa adjacente (não é permitido dividi-los entre várias casas). 3. Em seguida, ele soma onúmero de pontos de forçaatual ao resultado
+Vocêtambém nãopode afastar nenhuma criatura (esqueleto ou krahder), mais alto dos dados. Oresultado da soma é seu valor de combate.
+levando-apara ooutro lado de uma casa em um salto. Ofeitiço de luz não 4. Se dispõede uma poçãoda bruxa ou uma arma antiga edeseja
+pode ser usado contra um inimigo final. utilizá-la, oherói deveráfazê-lo logo apóssua jogada, enão poderá
+Feitiçode cura: omago poderárepartir entre todo ogrupo um número esperar para ver qual é areação da criatura.
+de pontos de vontade igual ao dígito correspondente àsunidades da casa Exemplo de determinaçãodo valor de combate: oguerreiro tem 9 pontos
+em que ele se encontra. de vontade ejoga 3 dados, cujos resultados são 4, 3 e 3. Ao resultado mais
+Exemplo: se omago estiver na casa 228, poderárepartir 8 pontos de vontade alto ele soma onúmero de pontos de forçaatual (5), oque dáum valor de
+entre todo ogrupo. combate igual a 9.
+Não é necessário que os outros heróis estejam na mesma casa que omago. Areação da criatura
+Nãofaz diferençase aficha de tempo dos outros heróis jáestiver na casa 1. Antes de começar ocombate é preciso anotar onúmero de pontos
+do amanhecer. de força ede vontade da criatura no quadro de criatura que aparece
+Feitiçode portal: omago poderáse teleportar de qualquer casa até ano tabuleiro. Em seguida, ojogador sentado à esquerda do heróicasa que tiver oacampamento ou acarroça. Quando ofizer, poderálevar que estácombatendo jogaráos dados disponíveis para essa criatura
+consigo outro herói. Para isso, ooutro heróiprecisa estar na mesma casa (conforme indicado no quadro da criatura, junto ao número de
+que omago enão pode ter encerrado seu dia. Ofeitiço tambémfunciona pontos de vontade). Acor da base da peçada criatura indica acor
+mesmo que estiver sendo constrangido por uma caverna, um esqueleto dos dados que devem ser usados.
+ou um krahder.
+2 3
 
-4 2.   Para as criaturas também se usa o valor mais alto. Além disso, no  caso das criaturas, os valores iguais sempre se somam (desde que se  obtenha um valor maior do que com apenas um dado, já que ao jogar  3 dados poderia ocorrer o caso de que a soma de dois resultados  iguais fosse inferior ao valor do terceiro dado).   Exemplo: se um troll tirar dois 2 (que somariam 4) e um 6, a criatura  ficaria com o 6. 3.   Em seguida, somamos o número de pontos de força da criatura ao  resultado da jogada de dados. Com isso, se obtém o valor de combate  da criatura. A  diferença  entre os dois valores de combate indica o  número de  pontos de vontade que perde aquele que obteve o resultado inferior.  O  arqueiro, apesar de estar atacando de uma casa adjacente, também pode  perder pontos de vontade. Em caso de empate, não acontece nada. Se tanto a criatura quanto o herói ainda tiverem pontos de vontade, a luta  continua com a próxima rodada de combate. O combate é interrompido  se o herói não dispuser de mais horas no marcador do dia ou se ele decidir  abandonar o combate por vontade própria. Fim do combate Se a criatura ficar sem pontos de vontade, o herói terá ganho o combate  e receberá imediatamente uma recompensa. A quantidade e o tipo de  recompensa está indicado no quadro de criaturas, debaixo do número  de pontos de força da criatura derrotada. Se houver uma linha diagonal  que separa duas recompensas, pode-se escolher entre a recompensa  que aparece à esquerda da linha ou a recompensa à direita.  A criatura  derrotada é colocada na casa 200 do tabuleiro e o narrador avança  imediatamente 1 casa.  Se ficar sem pontos de vontade, o herói terá  perdido o combate. Nesse caso, ele perde 1 ponto de força (sempre que  tiver mais de 1) e, em seguida, recebe 3 pontos de vontade. Depois, passa  o turno para o jogador seguinte. Se o combate terminar sem vencedor, a criatura se recupera por completo,  de modo que, se ela voltar a lutar, começará com seus valores iniciais que  estão indicados no quadro da criatura. Combate em grupo •   Se houver mais de um herói na mesma casa que uma criatura (o  arqueiro também pode estar em uma casa adjacente), eles poderão  combater em grupo. •   O herói que está realizando seu turno convida os outros heróis a  participarem do combate. A ficha de tempo de todos os heróis partici - pantes deverá avançar 1 hora. •   O valor de combate total é determinado calculando primeiro o  número de pontos de força de todos   os heróis que intervierem no  combate. Depois, começando pelo herói que convidou os demais e  continuando com o resto dos heróis na ordem estabelecida, cada herói  jogará os dados e determinará qual é seu resultado mais alto. Todos  estes resultados serão somados ao total de pontos de força que foi  calculado no princípio para determinar o valor de combate dos heróis  em conjunto. •   Se o  valor de combate dos heróis em conjunto  for menor do que o  valor de combate da criatura,  cada um dos heróis  perderá a diferença  em pontos de vontade. No caso de os heróis derrotarem a criatura, eles  deverão decidir como vão repartir a recompensa correspondente. •   Quando o combate terminar, começará o turno do jogador seguinte,  que está à esquerda do jogador que iniciou o combate.  •   Importante:  se o mago, com sua habilidade especial, não desejar  modificar o resultado de seu dado para a face oposta e sim o de outro  herói que participa do combate, ele deverá fazê-lo imediatamente  depois da jogada correspondente; ele não poderá esperar que todos os  heróis tenham feito suas jogadas para se decidir.  •   Importante:  objetos como as armas antigas ou a poção da bruxa  não podem ser passados para outro herói na metade de uma rodada  de combate em conjunto (por exemplo, se um herói bebe a metade  da poção, ele não pode entregar o resto a outro herói com quem ele  está lutando). É permitido entregar um objeto a um companheiro de  luta  no final de uma rodada de combate  (sempre que os heróis da  companhia estiverem na mesma casa ou um dos dois usar um falcão).  •   Ao término de uma rodada de combate, um ou mais heróis podem  decidir retirar-se da luta (o que os impede de continuar participando  do combate, mas eles não consumirão horas). O herói que convidou os  outros também pode fazê-lo. Enquanto houver um herói que prossegue  lutando, o combate continua. Neste caso, a próxima rodada de combate  começaria com o herói à esquerda do herói que iniciou a luta.  •   Se um herói se retira do grupo de combate porque já não dispõe de  pontos de vontade suficientes ou de horas no marcador do dia, o resto  dos heróis poderá continuar combatendo. Se um herói se retirou do  combate por ter 0 pontos de vontade, ele perderá 1 ponto de força e  receberá 3 pontos de vontade imediatamente. Ele não poderá voltar a  se envolver no combate do qual está se afastando. •   Importante:  a recompensa por ter vencido um combate só poderá ser  repartida entre os heróis que estavam presentes na última rodada do  combate. Passar Se um herói não quer combater nem se mover, ele pode “Passar”. Isto  também custa 1 hora no marcador do dia.  Ações opcionais  As seguintes ações não custam  nenhuma  hora no marcador do dia. Elas  podem ser realizadas a qualquer momento, inclusive quando não é o  turno do herói. Elas não podem ser realizadas se sua ficha de tempo já se  encontrar na casa do amanhecer.  As ações opcionais são: •   Ativar uma ficha de névoa. •   Ativar uma ficha de covil. •   Secar uma fonte. •   Recolher ou deixar para trás nozes, dentes-de-leão, pedras preciosas  ou outros objetos em uma casa. •   Trocar/oferecer nozes, dentes-de-leão, pedras preciosas ou outros  objetos com/para outros heróis que se encontram na mesma casa. •   Colher dentes-de-leão. •   Utilizar um objeto. As criaturas As criaturas não ativam nenhuma ficha (fontes, fichas de névoa etc.)  nem tampouco desencadeiam qualquer combate. Normalmente pode-se  entrar nas casas ocupadas por elas ou passar por estas mesmas casas sem  ter que se deter para combatê-las (a menos que haja alguma indicação em  contrário em uma lenda concreta).  A movimentação das criaturas   Todo amanhecer as criaturas avançam em direção ao acampamento  ou à carroça. Se conseguirem chegar até a estrada dos anões (as casas  cujo número está em destaque), elas sempre se moverão em direção ao  acampamento ou à carroça. As criaturas nunca usam as casas de salto.  O wargor posicionado na casa de número inferior sempre se moverá  primeiro. A criatura avança até a casa adjacente seguindo a flecha. Em  cada casa só pode haver uma criatura. Se a casa para a qual uma criatura  deveria se mover já estiver ocupada por outra criatura, a criatura avançará  da casa ocupada para a casa seguinte seguindo a rota marcada pela flecha.  Depois que os wargors tiverem se movido, será a vez de todos os skrals das  montanhas e depois o resto das criaturas, obedecendo as mesmas regras  (de acordo com a ordem indicada na casa do amanhecer). Do mesmo  modo, se uma criatura nova entrar no tabuleiro e sua casa já estiver  ocupada, ela deverá ser colocada na próxima casa, seguindo a flecha. Os Heróis e as Criaturas 
+Os Heróis eas Criaturas
+2. Para as criaturas tambémse usa ovalor mais alto. Alémdisso, no Importante: objetos como as armas antigas ou apoção da bruxa
+caso das criaturas, os valores iguais sempre se somam (desde que se nãopodem ser passados para outro heróina metade de uma rodada
+obtenha um valor maior do que com apenas um dado, jáque ao jogar de combate em conjunto (por exemplo, se um heróibebe ametade
+3 dados poderia ocorrer ocaso de que asoma de dois resultados da poção, ele nãopode entregar oresto aoutro heróicom quem ele
+iguais fosse inferior ao valor do terceiro dado). estálutando). É permitido entregar um objeto aum companheiro de
+Exemplo: se um troll tirar dois 2 (que somariam 4) eum 6, acriatura luta no final de uma rodada de combate (sempre que os heróis da
+ficaria com o 6. companhia estiverem na mesma casa ou um dos dois usar um falcão).
+3. Em seguida, somamos onúmero de pontos de forçada criatura ao Ao término de uma rodada de combate, um ou mais heróis podem
+resultado da jogada de dados. Com isso, se obtém ovalor de combate decidir retirar-se da luta (oque os impede de continuar participando
+da criatura. do combate, mas eles nãoconsumirão horas). Oherói que convidou os
+outros tambémpode fazê-lo. Enquanto houver um heróique prossegue
+Adiferença entre os dois valores de combate indica onúmero de lutando, ocombate continua. Neste caso, apróxima rodada de combate
+pontos de vontade que perde aquele que obteve oresultado inferior. Ocomeçaria com oherói à esquerda do heróique iniciou aluta.
+arqueiro, apesar de estar atacando de uma casa adjacente, tambémpode Se um heróise retira do grupo de combate porque jánão dispõede
+perder pontos de vontade. pontos de vontade suficientes ou de horas no marcador do dia, oresto
+Em caso de empate, nãoacontece nada. dos heróis poderácontinuar combatendo. Se um heróise retirou do
+Se tanto acriatura quanto oherói ainda tiverem pontos de vontade, aluta combate por ter 0 pontos de vontade, ele perderá 1 ponto de força econtinua com apróxima rodada de combate. Ocombate é interrompido receberá 3 pontos de vontade imediatamente. Ele nãopoderávoltar ase oherói nãodispuser de mais horas no marcador do dia ou se ele decidir se envolver no combate do qual estáse afastando.
+abandonar ocombate por vontade própria. Importante: arecompensa por ter vencido um combate sópoderáser
+repartida entre os heróis que estavam presentes na última rodada do
+Fim do combate combate.
+Se acriatura ficar sem pontos de vontade, oherói teráganho ocombate
+ereceberáimediatamente uma recompensa. Aquantidade e otipo de Passar
+recompensa estáindicado no quadro de criaturas, debaixo do número Se um heróinão quer combater nem se mover, ele pode Passar . Isto
+de pontos de forçada criatura derrotada. Se houver uma linha diagonal tambémcusta 1 hora no marcador do dia.
+que separa duas recompensas, pode-se escolher entre arecompensa Ações opcionais
+que aparece à esquerda da linha ou arecompensa à direita. Acriatura As seguintes ações nãocustam nenhuma hora no marcador do dia. Elas
+derrotada é colocada na casa 200 do tabuleiro e onarrador avançapodem ser realizadas aqualquer momento, inclusive quando não é oimediatamente 1 casa. Se ficar sem pontos de vontade, oherói teráturno do herói. Elas nãopodem ser realizadas se sua ficha de tempo jáse
+perdido ocombate. Nesse caso, ele perde 1 ponto de força (sempre que encontrar na casa do amanhecer.
+tiver mais de 1) e, em seguida, recebe 3 pontos de vontade. Depois, passa
+oturno para ojogador seguinte. As ações opcionais são:
+Se ocombate terminar sem vencedor, acriatura se recupera por completo, Ativar uma ficha de névoa.
+de modo que, se ela voltar alutar, começarácom seus valores iniciais que Ativar uma ficha de covil.
+estãoindicados no quadro da criatura. Secar uma fonte.
+Combate em grupo Recolher ou deixar para trásnozes, dentes-de-leão, pedras preciosas
+ou outros objetos em uma casa.
+ Se houver mais de um heróina mesma casa que uma criatura (o Trocar/oferecer nozes, dentes-de-leão, pedras preciosas ou outros
+arqueiro tambémpode estar em uma casa adjacente), eles poderãoobjetos com/para outros heróis que se encontram na mesma casa.
+combater em grupo. Colher dentes-de-leão.
+ Oherói que estárealizando seu turno convida os outros heróis a Utilizar um objeto.
+participarem do combate. Aficha de tempo de todos os heróis partici -
+pantes deveráavançar 1 hora. As criaturas
+As criaturas nãoativam nenhuma ficha (fontes, fichas de névoa etc.)
+ Ovalor de combate total é determinado calculando primeiro onem tampouco desencadeiam qualquer combate. Normalmente pode-se
+número de pontos de forçade todos os heróis que intervierem no entrar nas casas ocupadas por elas ou passar por estas mesmas casas sem
+combate. Depois, começando pelo heróique convidou os demais eter que se deter para combatê-las (amenos que haja alguma indicaçãoem
+continuando com oresto dos heróis na ordem estabelecida, cada heróicontrário em uma lenda concreta).
+jogaráos dados edeterminaráqual é seu resultado mais alto. Todos
+estes resultados serãosomados ao total de pontos de forçaque foi Amovimentação das criaturas
+calculado no princípio para determinar ovalor de combate dos heróis Todo amanhecer as criaturas avançam em direçãoao acampamento
+em conjunto. ou à carroça. Se conseguirem chegar até aestrada dos anões (as casas
+ Se ovalor de combate dos heróis em conjunto for menor do que ocujo número estáem destaque), elas sempre se moverãoem direçãoao
+valor de combate da criatura, cada um dos heróis perderá adiferença acampamento ou à carroça. As criaturas nunca usam as casas de salto.
+em pontos de vontade. No caso de os heróis derrotarem acriatura, eles Owargor posicionado na casa de número inferior sempre se moverádeverão decidir como vãorepartir arecompensa correspondente. primeiro. Acriatura avançaaté acasa adjacente seguindo aflecha. Em
+cada casa sópode haver uma criatura. Se acasa para aqual uma criatura
+ Quando ocombate terminar, começará oturno do jogador seguinte, deveria se mover jáestiver ocupada por outra criatura, acriatura avançaráque está à esquerda do jogador que iniciou ocombate. da casa ocupada para acasa seguinte seguindo arota marcada pela flecha.
+ Importante: se omago, com sua habilidade especial, nãodesejar Depois que os wargors tiverem se movido, será avez de todos os skrals das
+modificar oresultado de seu dado para aface oposta esim ode outro montanhas edepois oresto das criaturas, obedecendo as mesmas regras
+heróique participa do combate, ele deveráfazê-lo imediatamente (de acordo com aordem indicada na casa do amanhecer). Do mesmo
+depois da jogada correspondente; ele nãopoderáesperar que todos os modo, se uma criatura nova entrar no tabuleiro esua casa jáestiver
+heróis tenham feito suas jogadas para se decidir. ocupada, ela deveráser colocada na próxima casa, seguindo aflecha.
+4
 
-5 4 A força das criaturas Nos quadrados das criaturas que se encontram no tabuleiro estão  indicados os pontos de vontade e de força que cada tipo de criatura  tem. Se um skral das montanhas ou um troll têm menos de 7 pontos de  vontade, só irão usar 2 dados vermelhos. A cor da base da peça de cada  criatura indica qual é a cor dos dados que a dita criatura deve usar. O marcador de dia “Mover-se”, “Combater” ou “Passar” custam aos heróis horas no marcador  do dia, que são indicadas com as fichas de tempo (os discos de madeira  de cada uma das cores).  Para cada hora usada a ficha de tempo do herói avança uma casa no  marcador do dia. Cada herói dispõe de 7 horas por dia (a menos que faça “horas extras”).  Se um herói já utilizou todas suas horas, ele deverá esperar que todos  os outros heróis terminem seu turno até que eles tenham finalmente  esgotado suas horas. Se em seu turno, um herói deseja terminar seu dia,  ele deverá colocar sua ficha no espaço do galo para indicar que no dia  seguinte, ele será o primeiro jogador. Antes de começar o novo dia, o  resto dos heróis tem de ter terminado seu dia e sua ficha de tempo deve  encontrar-se na casa do amanhecer. Em seguida, se resolvem todos os  símbolos da casa do amanhecer, seguindo a ordem em que eles aparecem.  Finalmente o jogador cuja ficha de tempo se encontra no espaço do galo  começa o novo dia. As horas extras Um jogador pode decidir utilizar mais do que as 7 horas de que dispõe  durante um dia, pois ele conta com até 3 “horas extras” adicionais. Cada  hora extra custa 2 pontos de vontade ao herói, de modo que ele terá de  diminuir o número correspondente de casas do número de pontos de  vontade em seu tabuleiro de herói. Um herói não pode ficar com 0 pontos  de vontade por ter feito horas extras. As casas de salto Em determinados pontos, os heróis podem atravessar as ravinas (no lugar  onde aparece uma linha curva e um valor em pontos de vontade). O salto  faz parte da ação de movimento. Para saltar, os heróis precisam ter, no  mínimo, um número de pontos de vontade igual ao indicado. Só é preciso  que o herói disponha desses pontos; não que ele os gaste. Se, para realizar  o salto, ele tiver de recorrer a horas extras, serão contados os pontos de  vontade que existiam antes de mover sua ficha de tempo. Se o  guerreiro  levar consigo um outro herói ao atravessar uma casa com  um salto, basta que este guerreiro tenha o valor indicado. Importante:  as criaturas não podem usar as casas de salto. São os  esqueletos e os krahder que usam as casas de salto. O  arqueiro  também pode atacar as criaturas, os esqueletos ou os krahder  que se encontram do outro lado de uma casa de salto. Um herói que tenha a luneta pode descobrir uma ficha situada do outro  lado de uma casa de salto. A velha estrada anã No tabuleiro da Montanha Cinzenta existem casas cujo número aparece  em destaque. Estas casas pertencem à velha estrada anã. A carroça  só pode se movimentar por estas casas. As criaturas que chegarem até  uma destas casas, continuarão avançando, daí em diante, em direção ao  acampamento ou à carroça. A Casa do Amanhecer 1.   Revelar a carta de cima do maço de eventos e seguir suas  instruções 2-5.   Mover todas as criaturas seguindo a ordem indicada   Os wargors sempre vão primeiro, seguidos dos skrals das  montanhas, os trolls e, de novo, os wargors. Dentro de cada tipo  de criatura, começa sempre a criatura que se encontra na casa  com o menor número.   Importante : em cada casa  só pode haver uma criatura . Se na  casa para a qual uma criatura deve se deslocar já houver outra  criatura, a criatura move-se de imediato para a casa adjacente  seguinte assinalada pela flecha. 6.   Repor todos os covis   Coloca-se uma ficha de covil da reserva em cada covil, a menos  que um herói já se encontre ali. 7.   Jogar os dados para os esqueletos e levantá-los   Joga-se um dado vermelho para cada esqueleto que se encontra  na casa do amanhecer e este é logo colocado na casa que mostra o  resultado indicado. Além disso, todos os esqueletos que estiverem  deitados voltam a ficar em pé. 8.   Consumir comida   Nesse momento, cada herói deve entregar uma ficha de comida,  quer seja uma noz ou um dente-de-leão. Se isso não for possível,  o herói perderá 8 pontos de vontade. No caso de chegar a 0  pontos de vontade, receberá imediatamente 3 pontos de vontade,  mas, em troca, perderá um 1 ponto de força.   Importante:  os heróis que estão na mesma casa que o  acampamento ou a carroça não precisam consumir comida. 9.   Reproduzir os dentes-de-leão   Em cada casa do tabuleiro em que houver uma ficha de dente- de-leão que não foi colhida, coloca-se uma nova ficha. Os heróis  poderão recolhê-las sem que seja necessário pegar todas de uma  vez. 10.   Preencher as fontes   As fichas de fonte são viradas de modo a mostrarem seu verso  colorido, a menos que um herói já esteja na mesma casa. 11.   O narrador avança uma casa   O narrador avança uma casa no marcador de lenda. Além de  avançar toda vez que uma criatura é derrotada, o narrador avança  todo amanhecer. Se o narrador chegar a uma casa do marcador  em que há uma estrela, a carta de lenda correspondente deverá  ser lida. Se o narrador chegar à casa “N” do marcador de lenda, a  partida termina. Não há comida suficiente? Se durante o amanhecer um herói chegar a 0 pontos de vontade devido à  falta de víveres, este voltará a ter imediatamente 3 pontos de vontade, mas,  em troca, perderá 1 ponto de força. Caso não seja possível perder nenhum ponto de força porque só tem um,  o herói, mesmo assim, receberá 3 pontos de vontade. Entretanto, ele terá  de descansar durante o resto do dia que está começando. Ou seja, não  poderá realizar nenhuma ação, nem sequer as opcionais. A partir do dia  seguinte poderá voltar a jogar normalmente. Os verdores e o tabuleiro de equipamento No começo de cada lenda, vários objetos são disponibilizados sobre o  tabuleiro de equipamento. A partir da lenda 12, se um herói ativar um  verdor (homenzinhos esverdeados das montanhas) por intermédio de  uma ficha de névoa ou de covil, ou também se derrotar um esqueleto,  poderá pegar um desses objetos (menos a poção da bruxa e o dente-de- leão). Outros elementos do jogo 
+Outros elementos do jogo
+Aforça das criaturas A Casa do Amanhecer
+Nos quadrados das criaturas que se encontram no tabuleiro estão 1. Revelar acarta de cima do maçode eventos eseguir suas
+indicados os pontos de vontade ede forçaque cada tipo de criatura instruções
+tem. Se um skral das montanhas ou um troll têmmenos de 7 pontos de 2-5. Mover todas as criaturas seguindo aordem indicada
+vontade, sóirão usar 2 dados vermelhos. Acor da base da peçade cada Os wargors sempre vãoprimeiro, seguidos dos skrals das
+criatura indica qual é acor dos dados que adita criatura deve usar. montanhas, os trolls e, de novo, os wargors. Dentro de cada tipo
+Omarcador de dia de criatura, começasempre acriatura que se encontra na casa com omenor número.
+ Mover-se , Combater ou Passar custam aos heróis horas no marcador
+do dia, que sãoindicadas com as fichas de tempo (os discos de madeira Importante : em cada casa sópode haver uma criatura . Se na
+de cada uma das cores). casa para aqual uma criatura deve se deslocar jáhouver outra
+criatura, acriatura move-se de imediato para acasa adjacente
+Para cada hora usada aficha de tempo do heróiavança uma casa no seguinte assinalada pela flecha.
+marcador do dia. 6. Repor todos os covis
+Cada heróidispõe de 7 horas por dia (amenos que faça horas extras ). Coloca-se uma ficha de covil da reserva em cada covil, amenos
+Se um herói jáutilizou todas suas horas, ele deveráesperar que todos que um herói jáse encontre ali.
+os outros heróis terminem seu turno atéque eles tenham finalmente 7. Jogar os dados para os esqueletos elevantá-los
+esgotado suas horas. Se em seu turno, um heróideseja terminar seu dia, Joga-se um dado vermelho para cada esqueleto que se encontra
+ele deverácolocar sua ficha no espaçodo galo para indicar que no dia na casa do amanhecer eeste é logo colocado na casa que mostra oseguinte, ele será oprimeiro jogador. Antes de começar onovo dia, oresultado indicado. Alémdisso, todos os esqueletos que estiverem
+resto dos heróis tem de ter terminado seu dia esua ficha de tempo deve deitados voltam aficar em pé.
+encontrar-se na casa do amanhecer. Em seguida, se resolvem todos os 8. Consumir comida
+símbolos da casa do amanhecer, seguindo aordem em que eles aparecem. Nesse momento, cada heróideve entregar uma ficha de comida,
+Finalmente ojogador cuja ficha de tempo se encontra no espaçodo galo quer seja uma noz ou um dente-de-leão. Se isso nãofor possível,
+começa onovo dia. oherói perderá 8 pontos de vontade. No caso de chegar a 0
+As horas extras pontos de vontade, receberáimediatamente 3 pontos de vontade,
+Um jogador pode decidir utilizar mais do que as 7 horas de que dispõemas, em troca, perderáum 1 ponto de força.
+durante um dia, pois ele conta com até 3 horas extras adicionais. Cada Importante: os heróis que estãona mesma casa que ohora extra custa 2 pontos de vontade ao herói, de modo que ele teráde acampamento ou acarroça nãoprecisam consumir comida.
+diminuir onúmero correspondente de casas do número de pontos de 9. Reproduzir os dentes-de-leãovontade em seu tabuleiro de herói. Um heróinão pode ficar com 0 pontos Em cada casa do tabuleiro em que houver uma ficha de dentede vontade por ter feito horas extras. de-leãoque nãofoi colhida, coloca-se uma nova ficha. Os heróis
+poderãorecolhê-las sem que seja necessário pegar todas de uma
+As casas de salto vez.
+Em determinados pontos, os heróis podem atravessar as ravinas (no lugar 10. Preencher as fontes
+onde aparece uma linha curva eum valor em pontos de vontade). Osalto As fichas de fonte sãoviradas de modo amostrarem seu verso
+faz parte da açãode movimento. Para saltar, os heróis precisam ter, no colorido, amenos que um herói jáesteja na mesma casa.
+mínimo, um número de pontos de vontade igual ao indicado. Só é preciso 11. Onarrador avançauma casa
+que oherói disponha desses pontos; nãoque ele os gaste. Se, para realizar Onarrador avançauma casa no marcador de lenda. Alémde
+osalto, ele tiver de recorrer ahoras extras, serãocontados os pontos de avançar toda vez que uma criatura é derrotada, onarrador avançavontade que existiam antes de mover sua ficha de tempo. todo amanhecer. Se onarrador chegar auma casa do marcador
+Se oguerreiro levar consigo um outro heróiao atravessar uma casa com em que háuma estrela, acarta de lenda correspondente deveráum salto, basta que este guerreiro tenha ovalor indicado. ser lida. Se onarrador chegar à casa N do marcador de lenda, a
+Importante: as criaturas nãopodem usar as casas de salto. Sãoos partida termina.
+esqueletos eos krahder que usam as casas de salto.
+Oarqueiro tambémpode atacar as criaturas, os esqueletos ou os krahder Não hácomida suficiente?
+que se encontram do outro lado de uma casa de salto. Se durante oamanhecer um heróichegar a 0 pontos de vontade devido à
+Um heróique tenha aluneta pode descobrir uma ficha situada do outro falta de víveres, este voltará ater imediatamente 3 pontos de vontade, mas,
+lado de uma casa de salto. em troca, perderá 1 ponto de força.
+Avelha estrada anã Caso nãoseja possível perder nenhum ponto de forçaporque sótem um,
+No tabuleiro da Montanha Cinzenta existem casas cujo número aparece oherói, mesmo assim, receberá 3 pontos de vontade. Entretanto, ele teráem destaque. Estas casas pertencem à velha estrada anã. Acarroça de descansar durante oresto do dia que estácomeçando. Ou seja, não
+sópode se movimentar por estas casas. As criaturas que chegarem atépoderárealizar nenhuma ação, nem sequer as opcionais. Apartir do dia
+uma destas casas, continuarãoavançando, daíem diante, em direçãoao seguinte poderávoltar ajogar normalmente.
+acampamento ou à carroça. Os verdores e otabuleiro de equipamento
+No começode cada lenda, vários objetos sãodisponibilizados sobre otabuleiro de equipamento. Apartir da lenda 12, se um heróiativar um
+verdor (homenzinhos esverdeados das montanhas) por intermédio de
+uma ficha de névoa ou de covil, ou tambémse derrotar um esqueleto,
+poderápegar um desses objetos (menos apoção da bruxa e odente-deleão).
+4 5
 
-6 Os objetos Utilizar um objeto é uma das ações opcionais dos heróis pelas quais eles  não têm de pagar nenhuma hora no marcador do dia. No tabuleiro de  equipamento explica-se com mais detalhes a maioria dos objetos. O Escudo das Tempestades e o Escudo do Fogo Cada lado do  Escudo das Tempestades  só pode ser usado uma vez, quer  seja para: a)   Evitar que o grupo receba uma carta de evento negativo na qual  apareça o símbolo do Escudo das Tempestades, ou para: b)   Impedir que o portador do escudo perca pontos de vontade depois  de uma rodada de combate. Com cada lado do  Escudo do Fogo,  o portador pode colocar uma ficha  do fogo na mesma casa na qual ele se encontre (não basta só passar por  ela). Essa ficha ficará ali até o término da lenda. Se um herói ficar em  uma casa que tenha uma ficha do fogo (cruzá-la não constitui qualquer  problema), perderá pontos de vontade até ficar com 3 e durante o  resto da lenda não poderá chegar a ter mais de 3 pontos de vontade.  As criaturas que se encontram em uma casa com uma ficha do fogo  também ficam com 3 pontos de vontade, mas voltam a recuperar seus  pontos de vontade normais assim que saírem da casa. Se um herói tiver  um dos Escudos de Poder (por exemplo, o Escudo das Tempestades), ele  pode usar uma das faces desse escudo para evitar perder os pontos de  vontade. Isso também pode ser feito pelo próprio portador do Escudo  do Fogo utilizando a outra face do escudo. O Escudo do Fogo não afeta  os inimigos finais. O Escudo do Fogo também pode ser usado para  evitar que seu portador perca pontos de vontade depois de uma rodada  de combate. Nozes e dentes-de-leão Tanto as nozes como os dentes-de-leão podem ser consumidos como  alimento durante o amanhecer. O arqueiro também pode preparar  poções da bruxa com o dente-de-leão. Os dentes-de-leão que não foram  colhidos, se reproduzem ao amanhecer. Ou seja, em todas as casas onde  já existe, pelo menos uma ficha de dente-de-leão, será colocada outra  ficha. Portanto, ainda que em uma casa haja várias fichas de dente-de- leão, só uma nova planta irá crescer. Não é necessário que um herói  colha todos os dentes-de-leão de uma vez. Se não houver fichas de  dente-de-leão suficientes no tabuleiro de equipamento, deve-se começar  colocando primeiro os dentes-de-leão nas casas de número inferior. A luneta A luneta só pode ser usada quando seu portador está parado em uma  casa; não é possível usá-la enquanto o herói está se movendo. Um herói  pode virar todas as fichas adjacentes ao lugar em que ele se encontra. Estas fichas não são ativadas pelo mero fato de serem viradas. As pedras preciosas Um herói pode deixar uma pedra preciosa na casa onde terminar seu  movimento. Se uma pedra preciosa ficar adjacente a uma criatura,  durante o amanhecer essa criatura não se moverá seguindo a flecha, mas  avançará até onde se encontra a pedra preciosa. Depois, a pedra preciosa  será removida da partida. Se houver duas pedras preciosas adjacentes, a  criatura se dirigirá até a pedra de maior valor. No amanhecer seguinte, a  criatura se moverá seguindo a direção da flecha (a menos que haja outra  pedra preciosa adjacente). Deste modo, é possível desviar as criaturas de  sua rota prevista. Importante:  é preciso levar em conta a ordem em que as criaturas se  movem ao amanhecer. As pedras preciosas situadas em uma casa na qual  apareça uma nova criatura, são removidas imediatamente da partida. As armas antigas Cada uma destas armas só pode ser usada uma vez; depois disso, o  objeto em questão é removido da partida. Se um herói quiser usar uma  arma antiga, deverá decidir isso logo depois de jogar o dado. Manopla de ferro –  Em uma rodada de combate, o herói pode adicionar  dois dados a qualquer resultado. O arqueiro não pode usá-la e também  não pode ser combinada com a poção da bruxa. Faca –  Em uma rodada de combate, o herói pode voltar a jogar um dado  qualquer. O arqueiro só pode voltar a usar o último dado que ele já jogou  (e esse é que conta).  Cutelo –  Em uma rodada de combate, o herói obtém 2 pontos de força  a mais. Punho da espada –  Não serve para nada sozinho, mas caso se junte à  lâmina da espada em uma rodada de combate, acrescenta 5 pontos de  força. Lâmina da espada –  Não serve para nada sozinha, mas caso se junte  ao cabo da espada em uma rodada de combate, acrescenta 5 pontos de  força. Atenção:  o arqueiro também pode usar a faca, o cutelo e a espada  atacando de uma casa adjacente. As fontes Se um herói se encontra em uma casa com uma fonte (não basta passar  por essa casa), ele pode esvazia-la e receber, em troca, pontos de vontade.  Todas as fontes voltam a ser enchidas ao amanhecer, a menos que na  casa da fonte haja um herói. As fichas de névoa Se um herói apenas cruza uma casa com uma ficha de névoa, não  acontece nada. Se, por outro lado, seu movimento  termina  em uma casa  com uma ficha de névoa, o herói tem de virar a ficha e ativá-la. Os covis Se um herói apenas cruza uma casa com uma ficha de covil, não  acontece nada. Se, por outro lado, seu movimento  termina  em uma casa  com uma ficha de covil, o herói tem de virar a ficha e ativá-la. Os covis  não podem ser descobertas com a luneta. As cavernas Se um herói ativar uma caverna, deverá deixar a ficha de covil nesta  casa. Para poder se livrar, durante uma rodada de combate, terá que  ultrapassar o valor indicado na ficha. No caso de conseguir um valor  igual ou inferior, não acontece nada. Enquanto não tiver vencido a  caverna,  não poderá se mover.  Os outros heróis podem ajudar este herói  e lutar ao seu lado para libertá-lo. Neste caso, o herói enclausurado é  obrigado a lutar em grupo. A caverna só prende este herói. Se a caverna  for vencida, não se ganha nenhuma recompensa e o narrador não avança  nenhuma casa. A ficha da caverna derrotada é removida do jogo e  imediatamente ativa-se uma nova ficha de covil. Os troncos Se um herói se encontra em uma casa que tem um tronco, poderá  recolhê-lo. Os troncos devem ser colocados no marcador de pontos de  força do herói, de modo que sempre fiquem à esquerda do cubo que  destaca os pontos de força do herói (por exemplo: para poder levar um  tronco de valor 2, o herói deve ter, pelo menos, 3 pontos de força). Um  herói pode carregar vários troncos de uma vez, sempre e quando todos  os troncos puderem ser colocados à esquerda de seu cubo de pontos de  força, sem os sobrepor.  Os objetos 
+Os objetos
+Os objetos As armas antigas
+Utilizar um objeto é uma das ações opcionais dos heróis pelas quais eles Cada uma destas armas sópode ser usada uma vez; depois disso, onão têmde pagar nenhuma hora no marcador do dia. No tabuleiro de objeto em questão é removido da partida. Se um heróiquiser usar uma
+equipamento explica-se com mais detalhes amaioria dos objetos. arma antiga, deverádecidir isso logo depois de jogar odado.
+O Escudo das Tempestades e o Escudo do Fogo Manopla de ferro Em uma rodada de combate, oherói pode adicionar
+Cada lado do Escudo das Tempestades sópode ser usado uma vez, quer dois dados aqualquer resultado. Oarqueiro nãopode usá-la etambém
+seja para: nãopode ser combinada com apoção da bruxa.
+a) Evitar que ogrupo receba uma carta de evento negativo na qual Faca Em uma rodada de combate, oherói pode voltar ajogar um dado
+apareça osímbolo do Escudo das Tempestades, ou para: qualquer. Oarqueiro sópode voltar ausar oúltimo dado que ele jájogou
+b) Impedir que oportador do escudo perca pontos de vontade depois (eesse é que conta).
+de uma rodada de combate. Cutelo Em uma rodada de combate, oherói obtém 2 pontos de força
+Com cada lado do Escudo do Fogo, oportador pode colocar uma ficha amais.
+do fogo na mesma casa na qual ele se encontre (nãobasta sópassar por Punho da espada Nãoserve para nada sozinho, mas caso se junte à
+ela). Essa ficha ficaráali até otérmino da lenda. Se um heróificar em lâmina da espada em uma rodada de combate, acrescenta 5 pontos de
+uma casa que tenha uma ficha do fogo (cruzá-la nãoconstitui qualquer força.
+problema), perderápontos de vontade atéficar com 3 edurante o Lâmina da espada Nãoserve para nada sozinha, mas caso se junte
+resto da lenda nãopoderáchegar ater mais de 3 pontos de vontade. ao cabo da espada em uma rodada de combate, acrescenta 5 pontos de
+As criaturas que se encontram em uma casa com uma ficha do fogo força.
+tambémficam com 3 pontos de vontade, mas voltam arecuperar seus Atenção: oarqueiro tambémpode usar afaca, ocutelo e aespada
+pontos de vontade normais assim que saírem da casa. Se um heróitiver atacando de uma casa adjacente.
+um dos Escudos de Poder (por exemplo, o Escudo das Tempestades), ele
+pode usar uma das faces desse escudo para evitar perder os pontos de As fontes
+vontade. Isso tambémpode ser feito pelo próprio portador do Escudo Se um heróise encontra em uma casa com uma fonte (nãobasta passar
+do Fogo utilizando aoutra face do escudo. O Escudo do Fogo nãoafeta por essa casa), ele pode esvazia-la ereceber, em troca, pontos de vontade.
+os inimigos finais. O Escudo do Fogo tambémpode ser usado para Todas as fontes voltam aser enchidas ao amanhecer, amenos que na
+evitar que seu portador perca pontos de vontade depois de uma rodada casa da fonte haja um herói.
+de combate.
+As fichas de névoa
+Nozes edentes-de-leão
+Tanto as nozes como os dentes-de-leãopodem ser consumidos como Se um heróiapenas cruza uma casa com uma ficha de névoa, nãoalimento durante oamanhecer. Oarqueiro tambémpode preparar acontece nada. Se, por outro lado, seu movimento termina em uma casa
+poções da bruxa com odente-de-leão. Os dentes-de-leãoque nãoforam com uma ficha de névoa, oherói tem de virar aficha eativá-la.
+colhidos, se reproduzem ao amanhecer. Ou seja, em todas as casas onde Os covis
+jáexiste, pelo menos uma ficha de dente-de-leão, serácolocada outra Se um heróiapenas cruza uma casa com uma ficha de covil, nãoficha. Portanto, ainda que em uma casa haja várias fichas de dente-de- acontece nada. Se, por outro lado, seu movimento termina em uma casa
+leão, sóuma nova planta irácrescer. Não é necessário que um heróicom uma ficha de covil, oherói tem de virar aficha eativá-la. Os covis
+colha todos os dentes-de-leãode uma vez. Se nãohouver fichas de nãopodem ser descobertas com aluneta.
+dente-de-leãosuficientes no tabuleiro de equipamento, deve-se começar
+colocando primeiro os dentes-de-leãonas casas de número inferior. As cavernas
+Aluneta Se um heróiativar uma caverna, deverádeixar aficha de covil nesta
+Aluneta sópode ser usada quando seu portador estáparado em uma casa. Para poder se livrar, durante uma rodada de combate, teráque
+casa; não é possível usá-la enquanto oherói estáse movendo. Um heróiultrapassar ovalor indicado na ficha. No caso de conseguir um valor
+pode virar todas as fichas adjacentes ao lugar em que ele se encontra. igual ou inferior, nãoacontece nada. Enquanto nãotiver vencido acaverna, nãopoderáse mover. Os outros heróis podem ajudar este herói
+Estas fichas nãosão ativadas pelo mero fato de serem viradas. elutar ao seu lado para libertá-lo. Neste caso, oherói enclausurado é
+As pedras preciosas obrigado alutar em grupo. Acaverna sóprende este herói. Se acaverna
+Um heróipode deixar uma pedra preciosa na casa onde terminar seu for vencida, nãose ganha nenhuma recompensa e onarrador nãoavança
+movimento. Se uma pedra preciosa ficar adjacente auma criatura, nenhuma casa. Aficha da caverna derrotada é removida do jogo edurante oamanhecer essa criatura nãose moveráseguindo aflecha, mas imediatamente ativa-se uma nova ficha de covil.
+avançaráatéonde se encontra apedra preciosa. Depois, apedra preciosa
+seráremovida da partida. Se houver duas pedras preciosas adjacentes, a Os troncos
+criatura se dirigiráaté apedra de maior valor. No amanhecer seguinte, a Se um heróise encontra em uma casa que tem um tronco, poderácriatura se moveráseguindo adireção da flecha (amenos que haja outra recolhê-lo. Os troncos devem ser colocados no marcador de pontos de
+pedra preciosa adjacente). Deste modo, é possível desviar as criaturas de forçado herói, de modo que sempre fiquem à esquerda do cubo que
+sua rota prevista. destaca os pontos de forçado herói (por exemplo: para poder levar um
+tronco de valor 2, oherói deve ter, pelo menos, 3 pontos de força). Um
+Importante: é preciso levar em conta aordem em que as criaturas se heróipode carregar vários troncos de uma vez, sempre equando todos
+movem ao amanhecer. As pedras preciosas situadas em uma casa na qual os troncos puderem ser colocados à esquerda de seu cubo de pontos de
+apareçauma nova criatura, sãoremovidas imediatamente da partida. força, sem os sobrepor.
+6
 
-7 6 Os esqueletos Se em uma mesma casa houver vários esqueletos, considera-se isso uma  “horda”. Movimento dos esqueletos Cada vez que uma ficha de tempo ultrapassa a quarta hora, o herói  correspondente deve pegar a ficha de movimento superior. Ele pode  completar primeiro a ação que estava realizando (por exemplo, mover-se  até uma casa ou promover uma rodada de combate), mas depois deve  ler em voz alta o texto que há na ficha e mover os esqueletos e a horda da  forma adequada. Em seguida, pode prosseguir com sua ação (continuar  se movendo ou combatendo). Se acabarem as fichas de movimento para  os esqueletos, estas terão de ser misturadas novamente e formar uma  nova pilha, que ficará sobre a quarta hora. Atenção:  as indicações que aparecem debaixo de uma linha nas fichas de  movimento começarão a serem aplicadas a partir da lenda 17. •   Os esqueletos não se movem seguindo as flechas, mas sim em di - reção a um herói que não esteja a mais de  três casas de distância. •   Se um esqueleto não tiver nenhum herói “visível” em um raio de 3  casas de distância, ele não se moverá. •   Os esqueletos usam as casas de salto. Por isso, se um herói estiver  a 3 casas de distância, ou menos, através de uma casa de salto, será  considerado “visível”. •   Os primeiros esqueletos a se mover são os que estão na casa com  o menor número. •   Se houver vários heróis situados à mesma distância, os esqueletos  irão se dirigir até aquele que estiver na casa com o menor número. •   Se os esqueletos não podem chegar até um herói e precisam parar  no meio do caminho, no caso de haver várias rotas possíveis que  os deixem à mesma distância do herói, os esqueletos sempre se - guem pela rota que os deixe na casa com um número inferior. •   Se um herói estiver na mesma casa que um esqueleto, não poderá  se mover. •   Se um herói entrar em uma casa que tenha um esqueleto, não  poderá continuar a se mover. •   Os esqueletos ignoram as pedras preciosas. Os esqueletos e o acampamento/a carroça Os esqueletos não avançam em direção ao acampamento ou à carroça, e  sim em direção aos heróis. Mesmo assim, se entrarem na casa que onde  se encontra o acampamento ou a carroça, eles serão colocados em cima  dos escudos dourados (um esqueleto por escudo). Os valores de combate dos esqueletos Os esqueletos combatem com 2 dados brancos. Os resultados iguais se  somam. Eles têm 9 pontos de vontade e 3 pontos de força. No caso de ter  menos de 7 pontos de vontade, combaterão com apenas 1 dado branco. •   Um herói só pode lutar contra um esqueleto de cada vez. Quando  terminar o combate, começa o turno do próximo herói em sentido  horário. •   O combate contra os esqueletos funciona basicamente como o  combate contra as criaturas: se o esqueleto conseguir um valor  de combate maior (pontos de força + resultado do dado), o herói  perderá a diferença em pontos de vontade. Em caso de empate,  não acontece nada. Os esqueletos podem ser derrotados ou subjugados, dependendo da  diferença que se consiga sobre eles quando estes são combatidos. Subjugar um esqueleto (sem recompensa) Se um herói ou um grupo de heróis em uma rodada de combate alcançar  um valor de combate superior ao do esqueleto, ele terá sido “subjugado”.  Neste caso, o esqueleto fica deitado na casa atual. •   Se for subjugado por um esqueleto, o narrador não avança. •   Um esqueleto subjugado não dá nenhuma recompensa. •   Ao amanhecer, todos os esqueletos subjugados voltarão a se levan - tar (sétimo símbolo). •   Enquanto estiver deitado, um esqueleto subjugado não se moverá  como resultado de uma ficha de movimento. Derrotar um esqueleto (com recompensa) Se um herói ou um grupo de heróis na primeira rodada de combate  conseguir reduzir o número de pontos de vontade do esqueleto a 0, ele  terá sido derrotado. Neste caso, o herói que derrotou o esqueleto deve  decidir se: 1.   Deixa o esqueleto na casa 200 ou;  2.   Deixa o esqueleto na casa do amanhecer. •   Se o deixar na casa 200, o narrador avançará 1 casa no marcador  de lenda. •   Se o deixar na casa do amanhecer, o narrador não avançará. Mas,  no próximo amanhecer (sétimo símbolo) deve ser jogado um  dado vermelho para determinar em qual casa o esqueleto voltará  a aparecer. Nos dois casos, o herói receberá uma recompensa: o objeto que deseja  do tabuleiro de equipamento (menos um dente-de-leão e a poção da  bruxa). Caso especial 1 Se um herói cuja ficha de tempo se encontra na quarta hora decidir  terminar seu dia em vez de realizar uma ação, ele não ativará a ficha de  movimento superior. Em determinados casos, pode fazer sentido perder  o resto de horas de um dia. Caso especial 2 Um herói cuja ficha de tempo ultrapasse a quarta hora deve interromper  seu deslocamento e ativar uma ficha de movimento. Se, ao fazer isso, ele  “parar temporariamente” em uma casa com uma ficha de névoa ou de  covil, a dita ficha não é ativada, pois seu movimento ainda não terminou.  Se o herói continuar se movendo depois de aplicar a ficha de movimento,  a ficha de névoa ou de covil, fica no seu lugar, sem ser ativada. Caso Especial 3 Se houver mais de um herói visível em um raio de 3 casas a partir do  esqueleto, o esqueleto irá se dirigir até o herói que estiver mais perto (e  não até o que estiver na casa com o número inferior). Os esqueletos 
+Os esqueletos
+Os esqueletos Subjugar um esqueleto (sem recompensa)
+Se em uma mesma casa houver vários esqueletos, considera-se isso uma Se um heróiou um grupo de heróis em uma rodada de combate alcançar
+ horda . um valor de combate superior ao do esqueleto, ele terásido subjugado .
+Movimento dos esqueletos Neste caso, oesqueleto fica deitado na casa atual.
+Cada vez que uma ficha de tempo ultrapassa aquarta hora, oherói Se for subjugado por um esqueleto, onarrador nãoavança.
+correspondente deve pegar aficha de movimento superior. Ele pode Um esqueleto subjugado não dánenhuma recompensa.
+completar primeiro aação que estava realizando (por exemplo, mover-se Ao amanhecer, todos os esqueletos subjugados voltarão ase levan -
+atéuma casa ou promover uma rodada de combate), mas depois deve tar (sétimo símbolo).
+ler em voz alta otexto que hána ficha emover os esqueletos e ahorda da Enquanto estiver deitado, um esqueleto subjugado nãose moveráforma adequada. Em seguida, pode prosseguir com sua ação (continuar como resultado de uma ficha de movimento.
+se movendo ou combatendo). Se acabarem as fichas de movimento para
+os esqueletos, estas terãode ser misturadas novamente eformar uma Derrotar um esqueleto (com recompensa)
+nova pilha, que ficarásobre aquarta hora. Se um heróiou um grupo de heróis na primeira rodada de combate
+conseguir reduzir onúmero de pontos de vontade do esqueleto a 0, ele
+Atenção: as indicações que aparecem debaixo de uma linha nas fichas de terásido derrotado. Neste caso, oherói que derrotou oesqueleto deve
+movimento começarão aserem aplicadas apartir da lenda 17. decidir se:
+ Os esqueletos nãose movem seguindo as flechas, mas sim em di - 1. Deixa oesqueleto na casa 200 ou;
+reção aum heróique nãoesteja amais de trêscasas de distância. 2. Deixa oesqueleto na casa do amanhecer.
+ Se um esqueleto nãotiver nenhum herói visível em um raio de 3 Se odeixar na casa 200, onarrador avançará 1 casa no marcador
+casas de distância, ele nãose moverá. de lenda.
+ Os esqueletos usam as casas de salto. Por isso, se um heróiestiver Se odeixar na casa do amanhecer, onarrador nãoavançará. Mas,
+a 3 casas de distância, ou menos, atravésde uma casa de salto, seráno próximo amanhecer (sétimo símbolo) deve ser jogado um
+considerado visível . dado vermelho para determinar em qual casa oesqueleto voltará
+ Os primeiros esqueletos ase mover sãoos que estãona casa com aaparecer.
+omenor número. Nos dois casos, oherói receberáuma recompensa: oobjeto que deseja
+ Se houver vários heróis situados à mesma distância, os esqueletos do tabuleiro de equipamento (menos um dente-de-leão e apoção da
+irãose dirigir atéaquele que estiver na casa com omenor número. bruxa).
+ Se os esqueletos nãopodem chegar atéum herói eprecisam parar Caso especial 1
+no meio do caminho, no caso de haver várias rotas possíveis que Se um heróicuja ficha de tempo se encontra na quarta hora decidir
+os deixem à mesma distância do herói, os esqueletos sempre se - terminar seu dia em vez de realizar uma ação, ele nãoativará aficha de
+guem pela rota que os deixe na casa com um número inferior. movimento superior. Em determinados casos, pode fazer sentido perder
+ Se um heróiestiver na mesma casa que um esqueleto, nãopoderá oresto de horas de um dia.
+se mover.
+Caso especial 2
+ Se um heróientrar em uma casa que tenha um esqueleto, não Um heróicuja ficha de tempo ultrapasse aquarta hora deve interromper
+poderácontinuar ase mover. seu deslocamento eativar uma ficha de movimento. Se, ao fazer isso, ele
+ Os esqueletos ignoram as pedras preciosas. parar temporariamente em uma casa com uma ficha de névoa ou de
+Os esqueletos e oacampamento/acarroça covil, adita ficha não é ativada, pois seu movimento ainda nãoterminou.
+Os esqueletos nãoavançam em direçãoao acampamento ou à carroça, e Se oherói continuar se movendo depois de aplicar aficha de movimento,
+sim em direçãoaos heróis. Mesmo assim, se entrarem na casa que onde aficha de névoa ou de covil, fica no seu lugar, sem ser ativada.
+se encontra oacampamento ou acarroça, eles serãocolocados em cima Caso Especial 3
+dos escudos dourados (um esqueleto por escudo). Se houver mais de um heróivisível em um raio de 3 casas apartir do
+Os valores de combate dos esqueletos esqueleto, oesqueleto iráse dirigir até oherói que estiver mais perto (e
+Os esqueletos combatem com 2 dados brancos. Os resultados iguais se nãoaté oque estiver na casa com onúmero inferior).
+somam. Eles têm 9 pontos de vontade e 3 pontos de força. No caso de ter
+menos de 7 pontos de vontade, combaterãocom apenas 1 dado branco.
+ Um herói sópode lutar contra um esqueleto de cada vez. Quando
+terminar ocombate, começa oturno do próximo heróiem sentido
+horário.
+ Ocombate contra os esqueletos funciona basicamente como ocombate contra as criaturas: se oesqueleto conseguir um valor
+de combate maior (pontos de força + resultado do dado), oherói
+perderá adiferença em pontos de vontade. Em caso de empate,
+nãoacontece nada.
+Os esqueletos podem ser derrotados ou subjugados, dependendo da
+diferençaque se consiga sobre eles quando estes sãocombatidos.
+6 7
 
-8 Você quer criar as suas próprias lendas? Então é só usar as cartas em branco que você  pode baixar gratuitamente da nossa página na  Internet. Lá, você   também encontrará   outras soluções que   podem ser úteis para   você elaborar suas   próprias aventuras. Na nossa página na Internet  andor.devir.com.br   há muitas outras   lendas que você   pode baixar e   imprimir para   jogar! O autor e ilustrador  Michael Menzel nasceu em 1975 e hoje  vive junto com sua família na região da  Renânia. Sua grande paixão pela ilustração  nasceu na infância. Seu primeiro trabalho  ilustrando jogos foi no ano de 2004  para a Kosmos. Desde então, já ilustrou  jogos para várias editoras, tantos infantis  quanto familiares.  As Lendas de Andor,   seu primeiro jogo como autor, já lhe valeu  diversos prêmios no mundo inteiro e, em  2013, recebeu o prêmio de melhor jogo  do ano para jogadores na Alemanha.  Depois das expansões  O Escudo das Estrelas, Novos Heróis  (a publicar) e  Jornada  para o Norte,  sendo este último episódio da trilogia que leva os aventureiros aos  territórios desconhecidos ao sul de Andor. Redação das regras:  Wolfgang Lüdtke   Projeto gráfico:  Michaela Kienle / Fine Tuning O autor e o editor gostariam de expressar seu agradecimento a todos os jogadores  que leram as regras e testaram o jogo. O autor gostaria de agradecer em especial a “Meu filho Johannes e meu sobrinho  Joel que jogaram as primeiras horas de Andor. Um agradecimento também a  todos os incansáveis testadores, como Inka e Marcus Brand, Ela e Stefan Hein,  Steffen Müller, Hannah Staats, Mario Coopmann, Devin Brunk-Cardosa, Karina,  Max, Graham e Jakob (“posso comer meu cavalo?”) Murphy, Christof (Senhor  dos Esqueletos) Tisch, Arnd Fischer, Bärbel Schmidts, Ralph Querfurth e Sandra  Dochtermann, Malte Mertens, Christoph Berner, Stefan Vogt, Joshua Pieniak e  Jost Schwider. Meus sinceros agradecimentos a Wolfgang Lüdtke, Michaela Kienle e Peter  Neugebauer, e à Kosmos por seu envolvimento em todos e cada um dos aspectos  do jogo. Também quero aproveitar a ocasião para agradecer a todos os fãs de Andor.   Seu apoio, seu envolvimento e sua paixão por Andor foram muito importantes  para transformar esta série de jogos em realidade. Nos vemos na taberna   do troll beberrão! Por último, quero agradecer a Steffi, minha esposa, por seu apoio e sua paciência  durante estes últimos 6 anos, sem os quais não teria sido possível concluir a  trilogia de Andor. Art.-Nr: 692803        Todos os direitos reservados FABRICADO NA ALEMANHA Com as seguintes modificações nas regras, é possível diminuir um pouco a dificuldade das lendas 12-17. Com o nível 1 os heróis podem  resistir mais, enquanto que com o nível 2 eles têm habilidades especiais mais poderosas. Mesmo aplicando estas modificações, as lendas  continuam sendo divertidas e desafiadoras.  Nível 1 As armas antigas podem ser usadas durante um combate inteiro, e  não apenas em uma rodada de combate. Coloque também a peça  “-4” das horas extras com o lado “-1” à mostra; dessa maneira, cada  hora extra custará só 1 ponto de vontade. Exceção para a lenda 17:  na lenda 17, a peça “-4” deve mostrar o  lado “-4”, e só será virada para o lado “-1” quando não houver um  guardião vigiando a forja. Nível 2 Guerreiro – A fúria de Ambra   O cubo branco de Ambra que é usado no marcador de pontos de  força, irá se mover uma casa à direita depois de cada rodada de  combate e será considerado em todas as rodadas de combate. Em  outras palavras, Ambra ficará 1 ponto mais forte a cada rodada. Ao  terminar o combate, o cubo branco voltará ao seu lugar de origem,  ficando novamente duas casas acima do cubo azul. Anão – A sombra dos covis   O anão também pode jogar 3 dados e somar 5 pontos de força nas  casas com uma flecha que venha de um covil. Mago – A lembrança dos feitiços   Se o mago aprender um feitiço e ativá-lo posteriormente, o livro de  feitiços não será removido do jogo. Em vez disso, o mago jogará seu  dado e colocará o livro recém usado na casa do marcador de lenda  que mostra o resultado da jogada. Quando o narrador chegar à dita  casa, o mago recuperará o livro com as páginas abertas. O mago  pode voltar a usá-lo, depois do que deverá jogar o dado novamente.  Assim, um feitiço pode ser conjurado várias vezes durante uma  partida. Se, como resultado da jogada, o livro tiver que ser colocado  em uma casa de lenda pela qual o narrador já passou ou na casa  onde se encontra neste momento, o livro de feitiços será removido  definitivamente da partida. Arqueiro – A utilização das ervas   O arqueiro pode preparar 1 poção da bruxa inteira com apenas um   dente-de-leão. Se as poções acabarem (há 3 disponíveis para toda a  partida), não será possível preparar mais nenhuma enquanto estas  não forem utilizadas e devolvidas ao tabuleiro de equipamento. Você pode encontrar mais  informações sobre o mundo  de Andor em   www.devir.com.br © 2016 Franckh-Kosmos Verlags GmbH & Co. KG   Pfizerstrase 5–7 • D-70184 Stuttgart   Tel.: +49 711 2191-0   Fax: +49 711 2191-199   info@kosmos.de   kosmos.de Tradutor:  Marquito Maia   Diagramação:  Bascu 
-
+Com as seguintes modificações nas regras, é possível diminuir um pouco adificuldade das lendas 12-17. Com onível 1 os heróis podem
+resistir mais, enquanto que com onível 2 eles têmhabilidades especiais mais poderosas. Mesmo aplicando estas modificações, as lendas
+continuam sendo divertidas edesafiadoras.
+Nível 1 Mago Alembrança dos feitiços
+As armas antigas podem ser usadas durante um combate inteiro, e Se omago aprender um feitiço eativá-lo posteriormente, olivro de
+nãoapenas em uma rodada de combate. Coloque também apeça feitiços nãoseráremovido do jogo. Em vez disso, omago jogaráseu
+ -4 das horas extras com olado -1 à mostra; dessa maneira, cada dado ecolocará olivro recémusado na casa do marcador de lenda
+hora extra custará só 1 ponto de vontade. que mostra oresultado da jogada. Quando onarrador chegar à dita
+Exceçãopara alenda 17: na lenda 17, apeça -4 deve mostrar ocasa, omago recuperará olivro com as páginas abertas. Omago
+lado -4 , e sóserávirada para olado -1 quando nãohouver um pode voltar ausá-lo, depois do que deverájogar odado novamente.
+guardiãovigiando aforja. Assim, um feitiçopode ser conjurado várias vezes durante uma
+partida. Se, como resultado da jogada, olivro tiver que ser colocado
+em uma casa de lenda pela qual onarrador jápassou ou na casa
+Nível 2 onde se encontra neste momento, olivro de feitiços seráremovido
+Guerreiro Afúria de Ambra definitivamente da partida.
+Ocubo branco de Ambra que é usado no marcador de pontos de Arqueiro Autilização das ervas
+força, iráse mover uma casa à direita depois de cada rodada de Oarqueiro pode preparar 1 poçãoda bruxa inteira com apenas um
+combate eseráconsiderado em todas as rodadas de combate. Em dente-de-leão. Se as poções acabarem (há 3 disponíveis para toda aoutras palavras, Ambra ficará 1 ponto mais forte acada rodada. Ao partida), nãoserápossível preparar mais nenhuma enquanto estas
+terminar ocombate, ocubo branco voltaráao seu lugar de origem, nãoforem utilizadas edevolvidas ao tabuleiro de equipamento.
+ficando novamente duas casas acima do cubo azul.
+Anão Asombra dos covis
+Oanão tambémpode jogar 3 dados esomar 5 pontos de forçanas
+casas com uma flecha que venha de um covil.
+Vocêquer criar as suas próprias lendas? Na nossa página na Internet
+Então é sóusar as cartas em branco que vocêandor.devir.com.br
+pode baixar gratuitamente da nossa página na
+Internet. Lá, você hámuitas outras
+tambémencontrarálendas que vocêoutras soluções que pode baixar epodem ser úteis para
+vocêelaborar suas imprimir para
+próprias aventuras. jogar!
+Oautor eilustrador Oautor e oeditor gostariam de expressar seu agradecimento atodos os jogadores
+Michael Menzel nasceu em 1975 ehoje que leram as regras etestaram ojogo.
+vive junto com sua família na regiãoda Oautor gostaria de agradecer em especial a Meu filho Johannes emeu sobrinho
+Renânia. Sua grande paixãopela ilustração Joel que jogaram as primeiras horas de Andor. Um agradecimento também anasceu na infância. Seu primeiro trabalho todos os incansáveis testadores, como Inka e Marcus Brand, Ela e Stefan Hein,
+ilustrando jogos foi no ano de 2004 Steffen Müller, Hannah Staats, Mario Coopmann, Devin Brunk-Cardosa, Karina,
+para a Kosmos. Desde então, jáilustrou Max, Graham e Jakob ( posso comer meu cavalo? ) Murphy, Christof (Senhor
+jogos para várias editoras, tantos infantis dos Esqueletos) Tisch, Arnd Fischer, Bärbel Schmidts, Ralph Querfurth e Sandra
+quanto familiares. As Lendas de Andor, Dochtermann, Malte Mertens, Christoph Berner, Stefan Vogt, Joshua Pieniak eseu primeiro jogo como autor, jálhe valeu Jost Schwider.
+diversos prêmios no mundo inteiro e, em Meus sinceros agradecimentos a Wolfgang Lüdtke, Michaela Kienle e Peter
+2013, recebeu oprêmio de melhor jogo Neugebauer, e à Kosmos por seu envolvimento em todos ecada um dos aspectos
+do ano para jogadores na Alemanha. do jogo.
+Depois das expansões O Escudo das Estrelas, Novos Heróis (apublicar) e Jornada Tambémquero aproveitar aocasião para agradecer atodos os fãsde Andor.
+para o Norte, sendo este último episódio da trilogia que leva os aventureiros aos Seu apoio, seu envolvimento esua paixãopor Andor foram muito importantes
+territórios desconhecidos ao sul de Andor. para transformar esta série de jogos em realidade. Nos vemos na taberna do troll beberrão!
+Redaçãodas regras: Wolfgang Lüdtke Por último, quero agradecer a Steffi, minha esposa, por seu apoio esua paciência
+Projeto gráfico: Michaela Kienle / Fine Tuning durante estes últimos 6 anos, sem os quais nãoteria sido possível concluir atrilogia de Andor.
+Art.-Nr: 692803 Todos os direitos reservados
+FABRICADO NA ALEMANHA
+ 2016 Franckh-Kosmos Verlags GmbH & Co. KG
+Pfizerstrase 5 7 D-70184 Stuttgart Vocêpode encontrar mais
+Tel.: +49 711 2191-0 informações sobre omundo
+Fax: +49 711 2191-199
+Tradutor: Marquito Maia de Andor em info@kosmos.de
+Diagramação: Bascu www.devir.com.br kosmos.de
+8

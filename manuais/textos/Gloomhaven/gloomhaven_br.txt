@@ -1,0 +1,2682 @@
+Gloomhaven é um jogo cooperativo em que os jogadores enfrentam monstros eavançam seus próprios objetivos
+individuais. Ojogo foi criado para ser jogado como parte de uma campanha, em que um grupo de jogadores usa o
+Livro de Cenários que acompanha ojogo para criar uma série de aventuras, desbloqueando novos conteúdos conforme
+avançam. Entretanto, todos os cenários revelados podem funcionar tambémcomo uma experiência autônoma
+altamente variável.
+Este Livro de Regras é dividido em duas partes: Aprimeira parte lhe ensinará ajogar usando um cenário individual ecomo
+interagir com monstros ecom oambiente usando cartas de habilidade de personagem. Asegunda parte lhe ensinará ausar o Livro de Cenários para encadear uma série de aventuras de modo acriar uma história escolhida por você, avançar as
+habilidades do seu personagem ecomo desbloquear novos conteúdos para melhorar ainda mais sua experiência.
+Componentes
+1 Livro de Regras 18 Miniaturas de Personagem 47 Folhas de Atributos do Monstro 24 Cartas de Objetivo de Batalha 50 Fichas de Dinheiro
+1 Escudo Alvos 2 Ossos Vivos 1 5 3 6 4 Alvos 3 Escudo 1 2 1 Comandante Bandido 1 1: 2: Mova para apróxima porta erevele asala 2
+Alvos 2 - -
+2 - Escudo 1 Alvos 2 10 x P - 2 Ossos Vivos 3 3 - Invocar Ossos Vivos - 3 4 12 P x Comandante Bandido
+6 4 2 2 3 3 5 Simplificador 1 4 7 Mova para apróxima 1: porta erevele asala Invocar 2: Ossos Vivos Ossos Vivos 2: Invocar porta erevele asala 1: Mova para apróxima Ossos Vivos 5 - - Alvos 3
+Alvos 2 Escudo 1 - 3 -
+Escudo 1
+4 3 Comandante Bandido -
+total em sua mão Tenha cinco ou mais cartas no eno descarte ao fim do cenário.
+0 Alvos 3 10
+2 7
+Ossos Vivos Alvos 2 Escudo 1
+x P 8 3 3
+3 Ossos Vivos Invocar
+-
+0 porta erevele asala Mova para apróxima 2: 1:
+4 4 P x
+Comandante Bandido 13 3 458
+10x 40x
+Padrão Chefe 24 Cartas de Missão Pessoal
+46 Fichas de Dano
+ . . / - - , : PARE! S 17 Tabuleiros de Personagem 34x 13x
+Ativa Perdida 6 Luvas de Atributos de Monstro Pesquisador de Xorn
+1 Livro de Cenários Descarte 10 Mesmo quando criança, vocêpodia sentir ochamado de Xorn. Outrora venerado como um deus, seu rebanho hámuito jáfoi
+Descarte Começoda Rodada: destruído edesintegrado. Mas Iniciativa [ ]: Escolha um caminho Aou B A Ativa A Revelar ações dos monstros, agir na ordem de iniciativa [ ]. Jogar 2 cartas B Descanso longo vocêpode ouvir oseu chamado. Vocêviajarápara Gloomhaven como ele manda. Vocêencontraráde uma carta e ahabilidade Fazer ahabilidade de cima Começoda Rodada: Escolha um caminho seus restos mortais e olibertará.
+de baixo da outra carta Primeira carta jogada A 99 Revelar ações dos monstros, agir na ordem de iniciativa [ ]. Jogar 2 cartas
+B B Descanso longo 9 Perdida No turno: Apestilência retornará.
+Ações dos monstros: Fim da 1
+Complete trêscenários de Cripta . Em seguida, desbloqueie o Porão Nocivo (Cenário 52) e oconclua.
+rodada: Reduzir aforça dos elementos.
+Primeiro os elites, depois os normais em ordem numérica ascendente. Focar no mais próximo, menor iniciativa. No turno: Iniciativa [ ]: em qualquer ordem. Aou B A erenovar itens gastos. resto, Curar (próprio) descarte erecuperar o
+Perder uma carta do 2
+B
+ Descanso curto opcional: perder uma carta aleatória do descarte erecuperar oresto. Depois mover para maximizar oataque no foco. 1 2 Embaralhar os baralhos de ataque emonstro quando aplicável. de uma carta e ahabilidade Fazer ahabilidade de cima
+Condições rodada: Fim da monstros:
+Ações dos Focar no mais próximo, menor iniciativa. Primeiro os elites, depois os normais em ordem numérica ascendente. de baixo da outra carta
+Primeira carta jogada descarte erecuperar o Perder uma carta do Escudo Alvos 2 Ossos Vivos 1 5 3 6
+1 4
+Alvos 3 Escudo 1 Abra a Caixa 510 28x 12x 6x
+- 2
+Escudo 1
+- Alvos 2
+2
+Alvos 2 - 5
+Ossos Vivos
+10 1 12 2 14 3 16 4 erecuperar oresto.
+Depois mover para maximizar oataque no foco. em qualquer ordem. 1 2 erenovar itens gastos. resto, Curar (próprio)
+99 2
+ Embaralhar os baralhos de ataque emonstro quando aplicável. Descanso curto opcional: perder uma carta aleatória do descarte Reduzir aforça dos elementos. Condições 18 5 20 6 22 7 24 8 26 9 6 4 2 - 2 3 - 3 7 9 Cartas de Cenário Aleatórias 10 Fichas de Auxílio de Cenário
+8 1 9 2 11 3 12 4 14 5 15 6 17 7 18 8 20 9 Ossos Vivos 5 2 1 -
+4
+Alvos 2 - 3
+- Escudo 1
+Alvos 3
+0 Escudo 1 4
+2
+Alvos 3 10 3 7 Ossos Vivos Alvos 2 Escudo 1 3
+504 Cartas de Habilidade 63 do Personagem
+150 Cartas de Evento 482 M-1
+4 Mostradores de PV/EXP
+1 Livro de Registros da Cidade 40 Cartas de Masmorra Aleatória resposta eseguem seu caminho pelo portãoaberto.
+ Ninguémvai procurar seus corpos se vocêsnão voltarem! oguarda grita enquanto se afastam cada Leãovez mais. passivamente para vocês. Vocêsresmungam em não é mesmo? Oguarda na muralha olha Estãosaindo um pouco tarde,
+Vocêsaceleram ecorrem omáximo que podem pela vegetaçãorasteira para longe dos sons ameaçadores. Eles parecem car mais distantes quando vocêstropeçam ecaem em uma espécie
+Um Inox enorme vem pra cima dele. Oque espalhando as bebidas pelo chão. um homem musculoso cai na sua mesa, em
+Vocêsque Adormecido, estãodecidem começando descansar mas na a Nada como rachar uns crânios bêbados para aliviar oespírito de alguém. Essa é uma das melhores formas de descansar. Infelizmente, oproprietário do Leão Adormecido nãoconcorda necessariamente com isso, epede relaxar, no hora
+Vocêspegaram aestrada muito mais tarde do que carrancudo que vocês ocompensem pelas pretendiam coisas quebradas. na cidade mas, conforme anoite vai caindo, começam qualquer perigo que possa aparecer. Cada personagem ganha 10 de experiência.
+Eentão vocêscomeçam aouvir os uivos de lobos estãochegando cada vez mais perto. a feras cruéis, vorazes e, ajulgar pelos sons, eles se sentir
+tinha muita con antes coisa
+de moita cheia de espinhos grudentos. Vocêsse levantam evão embora, mas nãoantes de terem asua pele perfurada ein amada em vários pontos. Seria melhor evitar esta planta no futuro.
+Todos os personagens começam ocenário ENVENENADOS . para acontecendo enfrentar vocêfalou dos meus chifres? grita o Inox. da túnica. Eu disse que olhar para eles me dá Ohomem se levanta eremove os cacos de vidro vontade de vomitar! O Inox urra evai pra cima do homem, dando cabeçadas, processo. Nessa hora, ataverna inteira entra na Esgoto briga. A nal, quando um homem estábebendo, aúltima coisa que vocêquer é derrubar essa bebida. derrubando ainda mais
+Cada personagem perde 5 moedas de ouro, ou percam 1 de reputação.
+Opção A: lugar seguro. Opção B: fujam dos uivos procurando um Con antes de que os lobos nãorepresentam Apósconterem o Inox enraivecido ese
+mesas no
+que venham os lobos. uma ameaçamuito grande, vocêsse posicionam ese preparam para lutar. Aalcateia chega Opção A: vão car sem resposta! Opção B: estabelecimento respeitável. entrem na briga! Estes insultos nãooferecerem para repor abebida de alguns clientes mais agressivos, vocêsacalmam 01 faminta eraivosa, surgindo lentamente da escuridão ecerca oseu grupo. Hámuito mais lobos do que vocêsesperavam,
+12
+mas não osu ciente para derrubá-los. Vocêssofrem uma ou outra mordida, tentem parar abriga. Este é um 01 olugar. Alguns dos clientes nãohumanos mas conseguem espantá-los. estãocompreensivelmente irritados, mas oproprietário agradece pelos esforços de 11
+7 1 Sarnento(a) 2 10
+2 8 1
+A
+3 9 4 5 6 3
+4
+5 6
+457 Cartas de Modificador Todos os personagens começam
+vocês eos reembolsam pelas bebidas.
+ocenário com 3 de dano. Ganhem 1 de reputação.
+de Ataque Menor: A
+7 8 9 10
+Estrada Cidade Maior: permanentemente.
+CONFUNDIR todos os personagens.
+Peça: H1b CONFUNDIR todos os personagens A A 534 11 554 12 : 10 ouro de 12 Fichas de Objetivo
+69x 81x Masmorra Monstro
+253 Cartas de Item 20x 20x
+4 Cartas de Referência 1
+1 Tabuleiro Mapa Botas de Caminhada Armadura de Peles Botas da Levitação Espada Gélida do Jogador
+Conquistas Escudo - Reduz dano de ataque. Globais: 001 1 / 2 1 / 2 Nas próximas duas fontes de dano vindas de ataques 20 10 072 50 para 30 Durante seu movimento, Retaliar - Atacantes sofrem dano. 17 Blocos de Personagem 236 Fichas de Monstro EMPURRAR - Força oalvo ase mover VENENO - Dano extra quando atacado epra longe. impede cura. Remover quando for curado. PUXAR - Força oalvo ase mover pra perto. FERIMENTO - Sofre dano no começode cada turno. Remover quando for curado.
+do Norte Quartel A Un iv ers adicione +2 de Mover
+visando você, ganhe Escudo 1. 1 / 2 Ganhe Voo . 1 / 2
+A 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+aum único movimento. adicionar +2 ao Ataque corpo acorpo, Durante seu ataque
+Escamas Ala das Distri ida Misto de to
+O Va zio
+Gloom Pra Distrito dos çade Viajan
+16 17 18
+hav en tes Velhas Mercado Docas Novo da Dis Moeda
+Floresta Cadavérica trit
+Novas Docas odo Leste Quarte l x2
+748 752 em um único ataque. B Montanhas Pescoço 491 497
+de Cobre Nome: Nível: EXP
+Bruto Inox Vantagens
+Cdo Oeste Qua D Caldeira is D Trombetas is trito da trito da s
+PERFURAR - Ignora oescudo do alvo. IMOBILIZAR - Nãopode se mover.
+O Mercado INVISÍVEL - Nãopode ser atacado.
+Remover ao mdo próximo turno.
+Alagado Remover ao nal do próximo turno.
+DESARMAR - Nãopode atacar. Remover Remova duas cartas Substitua uma carta
+FORTALECER - Vantagem em ataques. ao mdo próximo turno. Remover ao nal do próximo turno. ATORDOAR - Nãopode fazer nada, BÊNÇÃO - Ganha carta modi cadora de sódescansar. Remover ao mdo ataque BÊNÇÃO. próximo turno. Anotações de EXP EXP Nível: Nome: : Engenhoqueiro Quatryl
+por uma carta Adicione uma carta
+Carta de Referência CONFUNDIR - Desvantagem em ataques. Remover ao mdo próximo turno. MALDIÇÃO - Ganha carta modi cadora :
+Adicione duas cartas PERFURAR 3 Adicione duas cartas Adicione trêscartas
+Floresta da Adaga Rio Parado
+rt el Costa do Gancho Anotações de EXP
+:
+D : E o Baíados Mercadores
+Estrada de Pedra G l o m Anotações de Ouro:
+Adicione uma carta
+G Adicione uma carta
+ATORDOAR
+F H Itens: Escudo 1, Próprio
+I Capital Gloomhaven Floresta Cadavérica
+h a v e n Padrão Aleatório Adicione uma carta DESARMAR
+EMPURRAR 1
+de ataque MALDIÇÃO. 575 euma carta CONFUNDIR Carta de Referência ADICIONAR ALVO Adicione uma carta
+Adicione duas cartas Adicione uma carta por uma carta Substitua uma carta
+Remova duas cartas
+1 Ignore efeitos negativos de itens eadicione uma carta CONFUNDIR Adicione trêscartas Adicione duas cartas
+Vantagens
+Itens: Anotações de Ouro: : Adicione uma carta Curar 2 IMOBILIZAR Adicione uma carta FERIMENTO
+Adicione uma carta
+228x 25x : Anotações : J : Ignore efeitos negativos do cenário ADICIONAR ALVO Adicione uma carta : K Estrada Leste Baíados Mercadores
+L M Rio do Beijo da Serpente N Pântano Duradouro Mar da Névoa 1
+: :
+: Anotações
+: : : : 1
+32 Fichas de Invocação
+O Montanhas Vigilantes N 6 Discos Elementais de Madeira
+Prosperidade: 2 3 4 5 6 7 8 9
+2 1 1 Bloco do Grup o 232 Cartas de Habilidade 3
+30 Peças de Mapa Frente e Vers odo Monstr o 3 2 Nome:
+Folha do Grupo Reputação Modi Preçoda Loja cador de
+Local: Anotações:
+16 Arqueiro(a) 54 Dragão Lacerante Mover -2
+Ataque Mover + 1 - 1 Ataque Alcance 3 - 1 Conquistas:
+Nenhum
+Invocações Marcadores
+532 552 64 VENENO - Alvos 2 Ossos Vivos 16x 16x
+Ataque Mover + 1 - 1 Ossos Vivos
+516 1 Tabuleiro de Infusão Elemental 60 Fichas de Statu s 3 Envelopes Selados
+35 Caixas de Personage m
+155 Peças Sobrepostas Frente e Verso
+85 Fichas de Personagem 4 Folhas de Adesivo s
+24 Bases Plástica s
+1 Marcador de Rodad a
+8x 16x
+2
+
+Índice
+Visãogeral do jogo 4 12 d. Ataques dos monstros 31
+1. Tabuleiros de personagem 6 e. Outras habilidades dos monstros 31 32
+2. Cartas de habilidade do personagem 7 f. Ambiguidade 32
+3. Cartas de item 8 g. Chefes 32
+4. Cartas de atributos dos monstros 9 5. Fim da rodada 32
+5. Cartas de habilidade dos monstros 10 a. Marcador de rodada 33
+6. Cartas de objetivos de batalha 10 Concluindo um cenário 33
+7. Cartas de modificador de ataque 11 Regras especiais de cenário 34
+Preparaçãodo cenário 12 16 Visãogeral da campanha 34 40
+1. Página de cenário 12 13 1. Tabuleiro da campanha 35
+2. Peças sobrepostas 14 15 2. Folha do grupo 36
+3. Nível do cenário 15 3. Folha do personagem 37
+4. Cartas de missãopessoal 38
+4. Variante do jogo: informações abertas 5. Cartas de tipo de item aleatório 38
+ejogo solo 16 6. Cartas de cenário secundário aleatório 38
+Visãogeral da rodada 16 31 7. Cartas de evento de cidade eestrada 39
+1. Seleçãodas cartas 16 17 8. Caixas eenvelopes selados 40
+a. Descansando 17 9. Registros da cidade 40
+2. Determinando ainiciativa 18 10. Conquistas 40
+3. Turno dos personagens 18 28
+Jogando uma campanha 41 47
+a. Mover 19
+1. Viagem eeventos de estrada 41 42
+i. Revelando uma sala 19
+a. Completando eventos de estrada 41 42
+b. Ataque 19 22
+b. Reputação 42
+i. Vantagens e
+2. Visitando Gloomhaven 42 48
+desvantagens 20 21
+a. Criando novos personagens 42
+ii. Efeitos de área 21
+b. Completando eventos de cidade 43
+iii. Efeitos de ataque 22
+c. Comprando evendendo itens 43
+c. Condições 22 23
+d. Subindo de nível 44 45
+d. Infusões elementais 23 24
+i. Vantagens adicionais 44
+e. Bônus ativos 25 26
+ii. Construindo uma mão
+i. Escudo 25
+de cartas 45
+ii. Retaliar 26
+iii. Escalonando cenários 45
+f. Curar 26
+e. Doando para osantuário 45
+g. Invocar 26
+f. Melhorando cartas de habilidade 45 47
+h. Recuperar erenovar 27
+g. Anunciando aaposentadoria 48
+i. Saquear 27
+h. Prosperidade de Gloomhaven 48
+i. Saque do fim do turno 27
+3. Conclusãodo cenário 49
+j. Ganhando experiência 27 28
+k. Dano ao personagem 28 Condições especiais para abertura de envelopes 49
+l. Exaustão 28 Variante do jogo: aleatoriedade reduzida 49
+m. Itens 28 Variante do jogo: morte permanente 50
+4. Turno dos monstros 29 32 Variante do jogo: baralho de masmorra aleatória 50 51
+a. Ordem das ações 29 Créditos 51
+b. Foco do monstro 29 30 Guia rápido 5 2
+c. Movimento dos monstros 30 31
+i. Interaçãodos monstros com
+Armadilhas eterreno perigoso 31
+3
+
+Visão Geral do Jogo
+Aseção aseguir ensinaráas mecânicas para jogar um cenário individual, usando oprimeiro cenário do Livro de Cenários,
+Colina Negra , como exemplo.
+h
+Descarte l a
+aum único movimento. adicione +2 de Mover Durante seu movimento, 1 / 2 Botas de Caminhada
+748 20
+Condições
+i Curar 3, Próprio . Durante seu turno, 2 / 4 Poçãode Cura Menor façauma açãode
+771 10
+rodada: Fim da monstros: Ações dos No turno: Iniciativa [ ]: Escolha um caminho
+B A
+Começoda Rodada:
+ou
+10 1 Ativa
+12 2 Embaralhar os baralhos de ataque emonstro quando aplicável. erecuperar oresto. Descanso curto opcional: perder uma carta aleatória do descarte Reduzir aforça dos elementos. Depois mover para maximizar oataque no foco. Focar no mais próximo, menor iniciativa. Primeiro os elites, depois os normais em ordem numérica ascendente. em qualquer ordem. de baixo da outra carta de uma carta e ahabilidade Fazer ahabilidade de cima Primeira carta jogada A Revelar ações dos monstros, agir na ordem de iniciativa [ ]. A
+14 3 1 Jogar 2 cartas b
+16 4
+18 5
+20 6 2
+22 7 erenovar itens gastos. resto, Curar (próprio) descarte erecuperar o Perder uma carta do B B
+f 24 8 Descanso longo
+26 9 2 99 d
+10
+Perdida
+g
+b
+e o
+k
+Arqueiro(a) Arqueiro(a)
+Arqueiro(a)
+1 Guarda Bandido j
+6 3 9 Escudo 1 2
+2 2 - 3 -
+h 9 2 3 - - 3 3 6 Guarda Bandido
+c
+Descarte l
+5 2 2 - - 4 2 10 Guarda Bandido Escudo 1
+ganha Desvantagem Ao ser atacado, oatacante 1 / 2 Armadura de Couro - neste ataque.
+3 4
+- 3
+0 Escudo 2 10 9 3
+Guarda Bandido 3
+754 20 Condições
+i Curar 3, Próprio . Durante seu turno, 4 / 4 Poçãode Cura Menor façauma açãode
+10 rodada: Fim da monstros: Ações dos No turno: Iniciativa [ ]:
+B A
+Escolha um caminho Começoda Rodada:
+773 ou k
+8 1
+9 2 Embaralhar os baralhos de ataque emonstro quando aplicável. erecuperar oresto. Descanso curto opcional: perder uma carta aleatória do descarte 
+Ativa
+Reduzir aforça dos elementos. Depois mover para maximizar oataque no foco. Focar no mais próximo, menor iniciativa. Primeiro os elites, depois os normais em ordem numérica ascendente. em qualquer ordem. de baixo da outra carta de uma carta e ahabilidade Fazer ahabilidade de cima A A
+11 Primeira carta jogada
+Revelar ações dos monstros, agir na ordem de iniciativa [ ]. Ossos Vivos Ossos Vivos
+3 1 Jogar 2 cartas Ossos Vivos
+12 4
+14 5 1 Ossos Vivos j
+15 6 2 Escudo Alvos 2 1 5 3 6 Escudo 1
+1 4
+Alvos 3
+f 17 7 erenovar itens gastos. resto, Curar (próprio) descarte erecuperar o Perder uma carta do
+B B Escudo 1 2
+18 8 Descanso longo - 2 - Alvos 2
+20 9 2 99 d Alvos 2
+6 4 2 - - 2 3 5 Ossos Vivos q 9 m
+Perdida n Ossos Vivos 5 2 1 -
+- 3 4 Escudo 1 7 Alvos 3
+Alvos 2 - - 4 3 2
+0 Escudo 1 Alvos 3 10 7 3 Alvos 2 Escudo 1 g
+Ossos Vivos 3
+e
+j
+p 1 Arqueira Bandida 5
+2 7 2 2 2
+4 3 5 Arqueira Bandida
+6 2 3 3 4 2 3 6
+4 2 2 3 5 3 3 9
+Arqueira Bandida
+4 5 3 3 4
+k
+0 10 6 3 Dragão Lacerante
+Arqueira Bandida 3 Ossos Vivos Ossos Vivos
+4
+
+6x 5x 5x 1x 1x 1x 1x
+Baralho de Modificadores de Ataque Padrão
+e
+g
+A ÁREA DE JOGO INCLUI:
+Perdida Um tabuleiro modular de peças de mapa aconstruído
+8
+99 2 em uma configuraçãoespecífica, usando o Livro de d 9 14
+Descanso longo
+B B Perder uma carta do descarte erecuperar o
+8
+resto, Curar (próprio) 13 erenovar itens gastos. 7 12 f Cenários como referência (consulte Preparaçãodo Cenário
+2 6 11
+5 10 nas páginas 12 13 para mais detalhes). As peças do mapa
+4
+Jogar 2 cartas 1
+9
+3 devem ser colocadas com portas bconectando-as.
+Revelar ações dos monstros, agir na ordem de iniciativa [ ]. Primeira carta jogada Fazer ahabilidade de cima de uma carta e ahabilidade de baixo da outra carta em qualquer ordem.
+8
+A A Primeiro os elites, depois os normais em ordem numérica ascendente. Focar no mais próximo, menor iniciativa. Depois mover para maximizar oataque no foco.
+Ativa 
+Reduzir aforça dos elementos. Descanso curto opcional: perder uma carta aleatória do descarte erecuperar oresto. Embaralhar os baralhos de ataque emonstro quando aplicável. 2 7 Acolocação das peças sobrepostas edos monstros na
+ou B
+1 6
+Começoda Rodada: Escolha um caminho A Iniciativa [ ]: No turno: Ações dos monstros: Fim da rodada: 10
+779
+primeira sala cdeve ser feita junto da colocaçãodas
+lde Ataque.
+Poçãode Força Menor 2 /4 Durante seu ataque,
+atoda sua açãoadicione +1 ao Ataque figuras dos personagens.
+20 756 i Condições
+ Um tabuleiro de personagem para cada jogador d e a
+Descarte Manto da Invisibilidade 1 /
+2 Durante oseu turno, que INVISÍVEL . mãocorrespondente de cartas de habilidade para aclasse
+desse personagem e , marcadores de vida eexperiência
+f , fichas de personagem g , uma carta de objetivo de
+hbatalha virada para baixo h equaisquer cartas de item
+equipadas i .
+ Todas as cartas de atributos dos monstros j , com suas
+efichas de inimigo correspondentes ecartas de habilidade
+gdos monstros kagrupadas em baralhos eembaralhadas
+individualmente.
+Perdida Baralhos de cartas de modificador de ataque para
+12 cada jogador
+99 2 9 l
+eum para os monstros m , todos
+d 20 Descanso longo Perder uma carta do descarte erecuperar o 8
+resto, Curar (próprio) 18 erenovar itens gastos. 7 17 embaralhados. Um baralho padrãode cartas de B B
+2 6
+f
+15
+5 14 modificador de ataque é formado por vinte cartas,
+4
+Jogar 2 cartas 1
+12
+3 como mostrado no topo da página , nãodas cartas de
+A Revelar ações dos monstros, agir na ordem de iniciativa [ ]. A Primeira carta jogada Fazer ahabilidade de cima de uma carta e ahabilidade de baixo da outra carta em qualquer ordem.
+11
+Primeiro os elites, depois os normais em ordem numérica ascendente. Focar no mais próximo, menor iniciativa. Depois mover para maximizar oataque no foco.
+Ativa 
+Reduzir aforça dos elementos. Descanso curto opcional: perder uma carta aleatória do descarte erecuperar oresto. Embaralhar os baralhos de ataque emonstro quando aplicável. 2 9 1 8 modificador específicas de personagem encontradas nas
+ou B
+Começoda Rodada: Escolha um caminho A Iniciativa [ ]: No turno: Ações dos monstros: Fim da rodada: caixas dos personagens. Entretanto, um baralho pode
+lser modificado por bônus de mudançade nível, itens,
+30 758 efeitos de cenário eos efeitos das condições MALDIÇÃO
+Condições i
+Binóculos de Águia 1 / 2 1 / 2 Durante seu ataque, ganhe Vantagem para toda aação de Ataque. e BÊNÇÃO.
+Descarte
+ Pilhas de fichas de dano n , fichas de dinheiro o efichas de condição p .
+h
+ Atabela de infusões elementais qcom todos os seis
+elementos na coluna "Inerte".
+5
+
+Tabuleiros de Personagem
+Quando um jogador começasua jornada no jogo, ele escolhe uma das classes de personagem disponíveis para jogar.
+Apenas uma cópia de cada classe de personagem pode ser jogada em um dado cenário. Cada classe tem um conjunto único
+de habilidades, entãoessa é uma decisãoimportante. Quando acaixa é aberta pela primeira vez, estãodisponíveis:
+Bruto , Engenhoqueiro , Tecelã Arcana , Malandra , Coraçãode Pedra e Ladra de Mentes .
+Quando uma classe de personagem é escolhida, ojogador pega otabuleiro de personagem correspondente, as fichas do
+personagem e obaralho inicial de cartas de habilidade de nível 1 da caixa maior que contém osímbolo do personagem,
+alémda miniatura contida na caixa menor do personagem.
+UM TABULEIRO DE PERSONAGEM INCLUI:
+j
+ Um retrato a , oícone b e Ativa
+onome cda classe. b h
+Perdida
+j a c 9 j
+Descarte
+ Indicadores dos pontos de vida i
+Começoda Rodada:
+máximos de cada nível dda Escolha um caminho
+A Jogar 2 cartas B Descanso longo
+Aou B Revelar ações dos monstros, agir na ordem de iniciativa [ ].
+classe. Os jogadores devem usar Iniciativa [ ]: A Primeira carta jogada B
+99
+os discos mostradores epara No turno: Fazer ahabilidade de cima Perder uma carta do
+controlar seus pontos de vida fde uma carta e ahabilidade descarte erecuperar ode baixo da outra carta resto, Curar (próprio)
+eexperiência gdurante em qualquer ordem.
+erenovar itens gastos. 2
+Ações dos Primeiro os elites, depois os normais em ordem numérica ascendente.
+um cenário. monstros: Focar no mais próximo, menor iniciativa. Depois mover para maximizar oataque no foco. 1 2
+ Reduzir aforça dos elementos.
+ Onúmero máximo de cartas de Fim da rodada: Descanso curto opcional: perder uma carta aleatória do descarte
+erecuperar oresto.
+habilidade que aclasse pode levar Embaralhar os baralhos de ataque emonstro quando aplicável.
+para as batalhas h . f
+Condições d
+ Uma referência rápida i 1 2 3 4 5 6 7 8 9
+da estrutura da rodada. 8 9 11 12 14 15 17 18 20
+ Indicações ao longo da borda
+jsobre onde colocar cartas
+descartadas , perdidas eativas .
+Humanos sãode longe amais dominante das raças, erguendo cidades extravagantes eincomodando forças espalhando-se pelo continente como gafanhotos,
+ Onúmero de referência das dormentes que eles jamais conseguirãoentender. Asociedade humana é cheia de leis eregulamentos,
+mas tambémtem muita diversidade. Devido à sua
+cartas de evento kadicionadas enorme curiosidade enatureza implacável, os humanos podem ser encontrados trilhando qualquer caminho
+imaginável desde onobre obscenamente rico até o
+acada baralho quando aclasse cozinheiro esquecido da taverna; do ferreiro que forja armamentos resistentes até ocorrompido buscador das
+magias negras.
+de personagem é desbloqueada É natural, então, que enquanto muitos humanos
+trabalham para construir sociedades complexas
+(nãopresente nas seis classes eburocráticas, existam outros que rejeitam tais sociedades ou atémesmo trabalhem para as derrubar.
+As Malandras estãono segundo grupo, completamente
+iniciais) edas cartas de evento inescrupulosas eegoístas. Malandras agem acreditando que tudo no mundo é delas eelas vãofazer oque for
+necessário para pegar. Tal atitude se manifesta no
+ladicionadas na primeira vez combate atravésde um oportunismo perverso nunca visto em nenhuma outra cultura.
+que aclasse de personagem se k / 45 l k laposenta (consulte Anunciando a
+Aposentadoria na página 48 para
+mais detalhes). Esses números
+de referência se aplicam aos
+baralhos de eventos de cidade
+ede estrada.
+f g
+e
+6
+
+Cartas de Habilidade do Personagem
+Jogar cartas de habilidade é oque permite que um personagem realize ações em um cenário. Em cada rodada, os
+jogadores escolhem duas cartas de habilidade eusam aação de cima de uma carta e aação de baixo da outra carta,
+resultando em duas ações para cada jogador em seu turno. Todas as cartas de habilidade sãoespecíficas para uma
+classe de personagem esão adquiridas quando se começa ausar um novo personagem ou se sobe de nível.
+UMA CARTA DE HABILIDADE INCLUI:
+a Atropelar
+ Onome da habilidade a . c 1
+ Um número de iniciativa b . Onúmero de iniciativa
+da primeira carta jogada determina aordem do jogador dna iniciativa de uma rodada (consulte Determinando Ataque 3 f
+a Iniciativa na página 18 para mais detalhes). PERFURAR 2
+ Onível da carta de classe c . Um personagem que
+começano Nível 1 sópode usar suas cartas de Nível 1
+(ou, como alternativa, cartas X ), mas ganha cartas 2
+bmais poderosas para adicionar à sua reserva de cartas 2 72
+de habilidade disponíveis conforme sobe de nível. Mover 4 f
+e Salto
+ Uma açãode cima d euma açãode baixo e . Quando as
+duas cartas de habilidade sãojogadas no turno do jogador, Ataque 2 fuma é usada para executar aação de cima eoutra para Vise todos os inimigos atravessados
+aação de baixo. Note que uma única açãopode conter 2
+diversas habilidades fseparadas. (Consulte Turno dos
+001
+Personagens nas páginas 18 28 para mais detalhes sobre
+as ações dos personagens).
+7
+
+Cartas de Item
+Cartas de item sãoadquiridas gastando ouro entre um cenário eoutro ou saqueando peças de tesouro específicas. Todas as
+cartas de item que um personagem equipa sãocolocadas sob oseu tabuleiro de personagem epodem ser usadas durante
+batalhas para aumentar suas habilidades. Cartas de item nãosão específicas por classe, entãoqualquer personagem pode
+usá-las. Entretanto, existe um limite para onúmero de itens que os personagens podem equipar (trazer para um cenário).
+Cada personagem pode equipar apenas um item , um item , um item , atédois itens OU um item eum
+número de igual aatémetade do seu nível, arredondado para cima. Os personagens nãopodem ter mais de uma
+cópia de nenhuma carta de item.
+Cabeça Corpo Pernas Uma Mão Duas Mãos Item Pequeno
+UMA CARTA DE ITEM INCLUI:
+ Onome do item a e ovalor em ouro que opersonagem deve a Armadura de Peles
+pagar para comprar oitem da loja b .
+ Oque acontece com acarta depois que ela é usada c .
+o Este símbolo significa que oitem é gasto depois do
+uso, oque é indicado virando acarta de lado. Cartas gastas
+podem ser renovadas quando um personagem faz um
+descanso longo (consulte Descansando na página 17 para
+mais detalhes). Àsvezes um item é usado múltiplas vezes
+antes de ser gasto ou consumido. Isso é mostrado por bespaços de uso dna carta epode ser controlado usando
+uma ficha de personagem. i
+2 / 2 h 10
+o Este símbolo (nãomostrado) significa que oitem é e Nas próximas duas fontes
+consumido após ouso, oque é indicado virando acarta de dano vindas de ataques
+para baixo. Cartas consumidas sópodem ser renovadas visando você, ganhe Escudo 1.
+durante um cenário por habilidades específicas. Todos os d citens sãorenovados entre cenários . Nenhum item pode
+ser consumido permanentemente.
+o Se uma carta nãomostrar nenhum desses símbolos, não há g frestrições para onúmero de vezes que ela pode ser usada x2 753
+durante um cenário, alémdo que estiver escrito no texto
+da carta.
+ Quando oitem pode ser usado e obônus recebido pelo personagem
+quando acarta de item é usada e .
+ Oespaço de equipamento (Cabeça, Corpo, Pernas, Uma Mão, Duas
+Mãos, Item Pequeno) que oitem ocupa f .
+ Alguns itens equipados adicionam um número de cartas ao
+baralho de modificadores de ataque do respectivo personagem no j 003
+começode um cenário. Se esse for ocaso, onúmero de cartas de
+modificador é especificado no item g .
+ Onúmero de cópias desse item existentes no jogo h equal é
+aposição dessa carta nesse número i .
+ Número de referência do item j , no verso da carta.
+8
+
+1 Guarda Bandido
+Cartas de Atributos dos Monstros 6 9 Escudo 1 3 2 2
+2 3
+- -
+Cartas de atributos dos monstros proporcionam acesso fácil aos atributos base Guarda Bandido 9 2 3 - - 3 3 6
+de um certo tipo de monstro, tanto para sua variante normal quanto aelite.
+5 2 2 - - 4 2 10
+Os atributos base de um monstro variam dependendo do nível do cenário Guarda Bandido Escudo 1
+- -
+(consulte Nível do Cenário na página 15 para mais detalhes). Cada borda das 4 3
+cartas, dos dois lados, reflete os atributos de um dado nível de cenário. Gire ou 0 3 3 Escudo 2 10 9
+vire acarta para mostrar onível requerido. Guarda Bandido 3
+Monstro
+1 Guarda Bandido 2 Guarda Bandido
+6 9 Uma luva de atributos 3
+2 2
+Escudo 1 2 6 3 10 Escudo 1
+3 2
+3 1 Comandante Bandido
+- 3 - - 4 Guarda Bandido - do monstro deve ser usada 10 x P 1: Mova para apróxima
+9 2 3 - - 3 3 6 9 Escudo 1 2 3 - - 3 3 9
+Guarda Bandido 3 porta erevele asala
+2
+3 2: Invocar para registrar odano Ossos Vivos
+- 12 5 2 2 - - 4 2 10 6 3 2 - - 4 3 10 - 3 4 P x Comandante Bandido
+Guarda Bandido Escudo 1 Guarda Bandido Escudo 2 -
+3 4
+- 3 - 3 - efichas de condição e 2 Mova para apróxima
+1: porta erevele asala 2: Invocar Ossos Vivos Ossos Vivos Invocar 2: porta erevele asala 1: 0 para ocultar informações
+Escudo 2 10 9 3 1 9 2 5 2
+Mova para apróxima
+Guarda Bandido 3 Guarda Bandido 0 desnecessárias para outros
+Comandante Bandido x 8 P 3 3 -
+níveis nãousados. Invocar Ossos Vivos
+-
+Monstro Nível 1 Monstro Nível 2 2: 4
+0 porta erevele asala 4 Mova para apróxima 1: P x 13
+Comandante Bandido 3
+UMA CARTA DE ATRIBUTOS DO MONSTRO INCLUI: Chefe
+ Onome do monstro a enível do conjunto de atributos bcorrespondente ao nível do cenário.
+ Seções para as versões normal c eelite ddeste monstro.
+ Ovalor dos pontos de vida edo monstro, que é aquantidade de dano que deve ser causada ao monstro antes
+que ele morra.
+ Ovalor de movimento fdo monstro, onúmero base de hexágonos que omonstro pode se deslocar com uma
+ação Mover .
+ Ovalor de ataque gdo monstro, aquantidade base de dano que omonstro causa com uma ação Ataque .
+ Ovalor de alcance do monstro h , que é onúmero base que indica adistância em hexágonos, relativa ao
+hexágono em que omonstro está, que ele pode alcançar com um ataque ou cura. Um " " no valor do alcance
+significa que aação Ataque normal do monstro sópode atingir hexágonos adjacentes (ou seja, é um ataque
+corpo acorpo ).
+ Quaisquer características especiais que esse tipo de monstro possua i . Essas características sãopermanentes epersistem de uma rodada para outra. Essas características podem incluir Voo, simbolizado por jao lado do
+nome do monstro (Consulte Mover na página 19 para mais detalhes).
+b
+1 a Espírito Vivo j
+i Escudo 2 2 e 3 Escudo 3 i
+2
+c 2 f 3 d
+Escudo 2
+2 g 3
+2 h 3
+Escudo 2 Espírito Vivo 9
+3 2 3 2
+3 3 3 3
+4 3 4 3
+2 2 2 2
+Espírito Vivo Escudo 3
+4 3
+4 3
+Escudo 1
+4 3
+0
+Escudo 3 4 3 Escudo 2
+Espírito Vivo 3
+
+Cartas de Habilidade dos Monstros
+Acada rodada, depois que os jogadores selecionaram suas próprias cartas de habilidade, uma carta é jogada para cada
+tipo de monstro atualmente no tabuleiro de seus respectivos baralhos de cartas de habilidade de monstro. Essas cartas
+determinam quais habilidades cada monstro daquele tipo normais eelite usarãodurante sua rodada nesse turno.
+UMA CARTA DE HABILIDADE DE MONSTRO INCLUI:
+a Ossos Vivos
+b
+ Onome do tipo de monstro a . Àsvezes, múltiplos
+25 ctipos de monstro usam um mesmo baralho genérico de
+Mover + 1 habilidades. Por exemplo, Guardas Bandidos, Guardas
+da Cidade e Guardas Inox usam todos omesmo
+Ataque - 1 baralho "Guarda".
+ Um número de iniciativa b . Esse número determina
+518 quando cada monstro desse tipo agiráem uma dada drodada (consulte Determinando a Iniciativa na página
+18 para mais detalhes).
+ Uma lista de habilidades c . Um monstro usarácada
+uma dessas habilidades na ordem listada (se possível)
+edepois terminaráseu turno (consulte Turno dos
+Monstros nas páginas 29 32 para mais detalhes).
+a Ossos Vivos Um símbolo de embaralhar d . Se esse símbolo
+aparecer em uma carta, junte eembaralhe obaralho
+de habilidades do monstro e apilha de descarte
+correspondente no final da rodada.
+Cartas de Objetivo de Batalha
+No começode cada cenário, cada personagem
+recebe duas cartas de objetivo de batalha em
+segredo eescolhe uma para manter, descartando
+aoutra . Se ocenário for concluído com sucesso e opersonagem atender aos critérios da carta escolhida
+a , ele ou ela receberáum número de marcas de
+verificaçãoconforme especificado na parte de baixo Simplificador
+da carta b . As marcas de verificaçãosão usadas a
+Tenha cinco ou
+para melhorar obaralho de modificadores de ataque
+mais cartas no
+do jogador (consulte Vantagens Adicionais na página
+total em sua mão
+44 para mais detalhes). Se oresultado do cenário foi
+eno descarte ao
+um fracasso, opersonagem nãorecebe nada da sua
+fim do cenário.
+carta de objetivo de batalha, independentemente de
+oobjetivo ter sido alcançado ou não. Os jogadores bpodem controlar oprogresso do seu objetivo de
+batalha fazendo anotações, se necessário. Os
+jogadores devem manter seus objetivos de batalha 458
+em segredo uns dos outros até ofinal do cenário.
+10
+
+Cartas de Modificador de Ataque
+Sempre que uma habilidade Ataque é usada, uma carta de modificador de ataque separada
+é comprada para cada alvo individual do ataque. Os jogadores compram do baralho pessoal
+de modificadores de ataque do personagem que escolheram eos monstros compram de um
+baralho coletivo dos monstros. Omodificador listado na carta é entãoaplicado ao ataque,
+podendo aumentar ou reduzir seu valor numérico.
+UMA CARTA DE MODIFICADOR DE ATAQUE INCLUI:
+Ovalor do modificador do ataque a . Um símbolo "nulo" bsignifica que oataque nãocausa nenhum dano.
+Um símbolo "2x" csignifica que ovalor do ataque é dobrado.
+Condições, infusões elementais ou outros efeitos especiais do ataque d . Se omodificador de ataque da carta for
++0, oefeito especial é mostrado no círculo no centro da carta e . Caso contrário, ele é mostrado à esquerda do valor
+do modificador f . Quando esses efeitos especiais sãoativados, eles funcionam exatamente como se tivessem sido
+escritos na carta de açãosendo usada para oataque.
+d
+a b c a
+f
+k k k k k k e e
+Um símbolo de modificador adicional gindica que mais uma carta de modificador deve ser
+comprada. Cartas de modificador sãocompradas atéque um modificador adicional nãoseja grevelado, enesse momento os modificadores comprados sãosomados.
+Adiciona os efeitos "EMPURRAR 2" e oelemento terra ao
+=
+seu ataque, entãoaumenta ovalor do seu ataque em 2.
+Uma borda BÊNÇÃO hou MALDIÇÃO iespecial. Se uma carta de h i
+BÊNÇÃOou MALDIÇÃOfor comprada, ela deve ser removida do baralho
+do jogador em vez de ser colocada na pilha de descarte. Cartas de maldiçãotambém podem ter um ou um para indicar se podem ser colocadas
+no baralho de modificadores de ataque dos monstros , ou no baralho de
+modificadores de ataque de um personagem .
+Um símbolo de embaralhar j . No fim da rodada em que uma carta "nulo" ou "2x" for
+comprada de um baralho, os jogadores devem embaralhar todas as cartas de modificador de volta nesse jbaralho de compra em particular. Obaralho tambémdeve ser embaralhado se uma carta de modificador
+tiver que ser comprada enão houver nenhuma na pilha de compra.
+Um ícone de tipo k . Todos os baralhos de modificadores de ataque têmum ícone l 1, 2, 3, 4 ou para facilitar
+aorganização, de modo que todas as cartas com um determinado ícone formam obaralho padrãode 20 cartas.
+Todas as cartas que uma classe de personagem adiciona ao seu baralho de modificadores por meio de vantagens
+(consulte Subindo de Nível nas páginas 44 45 para mais detalhes) têm osímbolo dessa classe de personagem m .
+Cartas adicionadas aum baralho de modificadores por um efeito de cenário ou item têmum ícone n .
+Essas cartas devem ser removidas ao final do cenário.
+k
+m
+l n
+11
+
+Preparaçãodo Cenário
+Oprimeiro passo da preparaçãode um cenário é olhar o Livro de Cenários para preparar as peças do mapa etodos os
+tipos de monstro que vocêsvão enfrentar. Em seguida, leiam otexto introdutório eapliquem quaisquer efeitos de cenário
+negativos da seção "Regras Especiais". Aseguir, dois objetivos de batalha devem ser entregues acada jogador, um dos
+quais serádescartado. Os jogadores podem entãodecidir quais itens da sua coleçãoquerem equipar (adicionando cartas
+-1 aos seus baralhos de modificadores de ataque quando aplicável). Depois, os jogadores devem decidir quais cartas de
+habilidade querem colocar em suas mãos, escolhendo dentre aquelas que estãodisponíveis. Um jogador deve selecionar
+um número de cartas igual ao tamanho da mãodo seu personagem. Quando ojogo é iniciado pela primeira vez, amão
+dos jogadores deve consistir apenas de cartas de habilidade de Nível 1 1 para aclasse do personagem. Quando um
+jogador estiver familiarizado com aclasse, ele pode começar asubstituir cartas de Nível 1 pelas cartas mais complexas
+com Xcomo nível. Quando opersonagem começar asubir de nível, ele ou ela tambémpoderáacessar cartas de nível
+mais alto para adicionar à sua mão, retirando outras. Depois que os jogadores selecionarem suas mãos, quaisquer efeitos
+de um evento de estrada ou efeito de cidade precedentes sãoaplicados (consulte Viagem e Eventos de Estrada na página
+41 para mais detalhes).
+Página de Cenário
+UMA PÁGINA DE CENÁRIO INCLUI: b c a
+#
+ Onome a , número de referência 1 G-10 Colina Negra l Vínculos: Covil na Colina 2
+b elocalização na grade cdo d Requisitos: Nenhum
+cenário, com caixas de verificação Objetivo: Matem todos os inimigos ede conclusão. f Introdução: i Conclusão: Novo local: É bem fácil encontrar acolina uma Com oúltimo bandido morto, vocêsparam jviagem rápida alémdo Portãodo Mercado para respirar por um momento epara se Covil na Colina 2 (G-11)
+ Quaisquer conquistas d Novo evocês aveem destacada contra aprepararem para as visões de cadáveres borda da Floresta Cadavérica, parecendo um vivos rasgando sua carne. Seu alvo nãoestárato sob um tapete. Quando se aproximam, entre os mortos, evocês tremem ao pensar k Conquista de Grupo:
+necessárias para jogar ocenário vocêspodem ver que omonte é feito de terra nos horrores que esperam por vocêsnas Primeiros Passos
+negra. Aentrada pequena erecoberta de catacumbas abaixo. 2
+em uma campanha. mato tem uma escadaria de pedra que leva para aescuridão abaixo.
+ As condições de vitória e . Conforme descem, vocêsnotam com gratidãouma luz emanando do fundo.
+Infelizmente, aluz é acompanhada pelo fedor
+inconfundível da morte. Quando chegam ao
+ Quando ocenário for jogado como mdas escadas, vocês cam imaginando que u
+mtipo de ladrões acamparia em um lugar tãoparte de uma campanha, apágina horrível. Vocêsencontram aresposta um bando de cortadores de gargantas que nãofornece um texto introdutório f , parece ter gostado da sua apariçãosúbita. Um dos bandidos no fundo corresponde à
+pontos adicionais sobre ahistória descriçãoda sua presa. h
+gque sãolidos quando se entra Cuidem desses infelizes. ele diz, saindo da p 1 sala. Vocêsmal conseguem ver asilhueta dele
+no hexágono correspondente enquanto ele recua por um corredor epor uma porta à esquerda.
+do tabuleiro h eum texto de Bem, não é todo dia que temos gente
+estúpida obastante para vir entregar suas
+conclusão ipara ser lido quando riquezas pra gente, ri um dos bandidos 07 vmaiores, desembainhando uma espada t
+acondição de vitória é atendida. enferrujada. Vamos matar vocêsagora . n
+Vocês é que acham graça. Se tivessem alguma
+ Onome, número de referência coisa de valor, provavelmente nãoestariam aqui embaixo para começar. o Mapas:
+elocalização na grade de g 1 L1a
+quaisquer novos locais do cenário G1b Abrindo aporta com um chute, vocêsse I1b
+jdesbloqueados quando oveem face aface com oporquêdesses bandidos terem escolhido esse buraco em
+cenário é concluído dentro de particular para fazer seu ninho: ossadas animadas abominações profanas de poder rnecromântico.
+uma campanha.
+Não hánada mais afazer alémde colocá-los
+para descansar junto com oresto dessa
+ Quaisquer outras recompensas raléincômoda.
+krecebidas por completar o scenário em uma campanha.
+Guarda Arqueira Ossos Peçade Armadilha Mesa (x2)
+Bandido Bandida Vivos Tesouro (x1) de Dano (x2)
+3
+12
+
+ Quaisquer locais aque ocenário se liga ( l , consulte Viagem e Eventos de Estrada nas páginas 41 42 para
+mais detalhes).
+ Aconfiguração das peças do mapa m epeças de porta nque devem ser colocadas durante apreparação.
+As peças do mapa específicas, necessárias para cada cenário, tambémsão listadas o . Cada mapa de cenário é
+dividido em salas separadas por peças sobrepostas de porta. Uma sala pode conter mais de uma peçado mapa se
+essas peças estiverem conectadas por outras peças sobrepostas.
+ Indicações usadas para povoar omapa q Tipo de monstro Tipo de monstro
+do cenário pcom base na legenda dos
+monstros q . Essas indicações podem Dois Três
+Dois Trêspersonagens personagens personagens personagens
+estar em uma de duas orientações
+diferentes, dependendo da orientaçãogeral do mapa. Oposicionamento dos
+monstros é indicado no lado superior
+esquerdo do símbolo para dois
+personagens, superior direito para três Quatro Quatro
+personagens eembaixo para quatro personagens personagens
+personagens. PRETO significa que omonstro nãoestápresente, BRANCO
+significa que um monstro normal está Nenhum Monstro Monstro Normal Monstro Elite
+presente e DOURADO significa que um
+monstro elite estápresente. Monstros Exemplo: / indica que tipo de monstro é
+normais devem ser colocados no mapa colocado neste hexágono. Nesse caso nenhum monstro
+com suas bases brancas correspondentes é colocado para dois personagens, um monstro normal
+emonstros elite devem ser colocados em é colocado para trêspersonagens eum monstro elite é
+bases douradas. colocado para quatro personagens.
+Note que apenas os monstros na sala inicial sãocolocados no começode um cenário. As fichas dos monstros
+têmum número para determinar aordem em que eles agem durante oturno (consulte Ordem das Ações na
+página 29 para mais detalhes). Os números nas fichas devem ser randomizados quando estas sãocolocadas.
+ As posições iniciais dos personagens, indicadas por r . Os jogadores podem escolher colocar suas figuras
+em qualquer hexágono vazio no começodo cenário.
+ Otipo de armadilhas usadas nesse cenário s e arecompensa por saquear quaisquer peças de tesouro no
+tabuleiro t . Os números dos tesouros sãoreferenciados no verso do Livro de Cenários, de modo que as
+recompensas sejam secretas.
+ As localizações de fichas de dinheiro u epeças sobrepostas vque devem ser colocadas no mapa quando
+apeça da sala é revelada.
+13
+
+Peças Sobrepostas
+Um cenário é construído com um conjunto de peças do mapa, conforme instruído no Livro de Cenários. Alémdisso,
+haverápeças sobrepostas especiais para completar oencontro.
+TIPOS DE PEÇAS SOBREPOSTAS:
+ Portas . Uma porta age como separaçãoentre duas salas. Quando um personagem
+se move para uma peçade porta fechada, ele imediatamente vira apeça para olado de
+porta aberta, revelando apeça da sala adjacente. Coloquem imediatamente as peças
+sobrepostas, monstros efichas de dinheiro conforme indicado na descriçãodo cenário para
+asala revelada. Embora portas fechadas nãoimpeçam de forma alguma omovimentos dos
+personagens, elas agem como parede para quaisquer monstros ou figuras invocadas pelos
+personagens, eas figuras nãopodem ser forçadas apassar atravésde uma porta fechada.
+Portas abertas nãoimpedem nenhum movimento enão podem ser fechadas. Aarte das
+portas varia de acordo com otipo de ambiente, mas todas funcionam exatamente da
+mesma forma.
+ Corredores . Um corredor é colocado na conexãoentre duas peças do mapa para cobrir
+as paredes ecriar uma única sala com múltiplas peças do mapa. Os corredores agem como
+hexágonos vazios normais.
+ Armadilhas . Uma armadilha é disparada quando uma figura entra em seu hexágono
+com movimento normal ou forçado. Movimentos de Voo e Salto nãosão afetados
+por armadilhas. Quando uma armadilha é disparada, ela causa algum efeito negativo na
+figura que adisparou e é removida do tabuleiro aseguir. Uma armadilha tambémpode
+ser desarmada por meio de ações específicas para removê-la do tabuleiro sem sofrer seus
+efeitos negativos. Os efeitos das armadilhas sãovariados eestão especificados no Livro de
+Cenários. Se parte dos efeitos listados de uma armadilha for "dano", aarmadilha causará
+2+Nde dano à figura afetada, em que N é onível do cenário . Os personagens emonstros
+tambémpodem criar armadilhas no tabuleiro, com os efeitos especificados pela habilidade
+usada para criar aarmadilha. Sempre que uma armadilha é colocada no tabuleiro, fichas
+com odano eefeitos que aarmadilha aplica devem ser colocadas sobre apeça da armadilha
+para referência rápida.
+ Terreno perigoso . Se uma figura entrar em um hexágono com terreno perigoso via
+movimento normal ou forçado, cada hexágono causarámetade do dano de uma armadilha
+(arredondado para baixo). Movimentos de Voo e Salto nãosão afetados por terreno
+perigoso. Ao contrário das armadilhas, terreno perigoso não é removido depois que seu
+efeito é aplicado, epermanece no tabuleiro indefinidamente. Começar um turno em um
+desses hexágonos ou sair deles nãocausa dano adicional.
+ Terreno difícil . Uma figura precisa de dois pontos de movimento normal para entrar em
+um hexágono com terreno difícil. Movimentos de Voo , Salto eforçados nãosão
+afetados por terreno difícil.
+ Obstáculos . Aarte dos obstáculos varia, mas eles têmtodos amesma função: as figuras
+nãopodem se mover atravésdos obstáculos com um movimento normal, mas podem
+atravessá-los com um movimento de Voo ou Salto . Obstáculos nãoafetam ataques
+de longo alcance. Certas habilidades de personagem têm apossibilidade de criar ou mover
+obstáculos. Quando fizerem isso, os jogadores nunca podem isolar completamente uma
+área do mapa do cenário de outra, de modo que nãoseja possível entrar na área sem passar
+pelos obstáculos.
+14
+
+ Tesouro . Peças de tesouro podem ser saqueadas por um jogador (consulte Saquear na
+página 27 para mais detalhes) para gerar uma variedade de efeitos. Existem dois tipos de
+7 7 peças de tesouro: peças "de objetivo" epeças numeradas. Peças de objetivo sãoimportantes 6 9 18
+6 6 para aconclusão de um cenário, eas regras para saqueá-las estarãoespecificadas no cenário. 5 8 16
+Peças "de objetivo" sãoresetadas sempre que um cenário é jogado. Peças numeradas podem
+5 5 4 7 14
+proporcionar uma série de benefícios diferentes. Quando uma delas é saqueada, ojogador
+4 4 4 6 12
+que asaqueou deve consultar imediatamente onúmero da peçano índice de tesouros no
+3 3 3 5 10
+verso do Livro de Cenários para descobrir oque conseguiu. Se um nome de item específico
+2 2 3 4 8
+for listado, encontre esse item no baralho de itens únicos eadicione-oimediatamente à
+1 1 2 3 6
+sua reserva de itens. Se um tipo de item for listado, encontre todas as cópias desse item
+0 0 2 2 4
+ecoloque-as na reserva disponível da cidade. Peças de tesouro numeradas sópodem ser
+saqueadas uma vez . Depois de saqueadas, elas devem ser riscadas no Livro de Cenários
+como lembrete.
+Muito Difícil +2
+Nível do Cenário Difícil +1
+Normal +0
+Os atributos base dos monstros , odano das armadilhas Fácil , aquantidade de ouro recebida por fichas de dinheiro -1 e aquantidade de experiência bônus recebida por completar um cenário dependem do nível do cenário sendo jogado.
+Onível do cenário é escolhido pelos jogadores antes do começodo cenário, e é baseado no nível médio do grupo ena dificuldade que os jogadores querem que ocenário tenha.
+Onível de um cenário pode ser ajustado para qualquer valor
+entre 0 e 7, mas nãopode ser mudado depois que ocenário Dificuldade Modificaçãodo nível
+começar. Onível recomendado do cenário é igual ao nível médio
+dos personagens do grupo dividido por 2 earredondado para
+cima. Essa é considerada adificuldade "normal". Se os jogadores
+quiserem uma experiência "Fácil", eles podem reduzir onível
+recomendado do cenário em 1. Se os jogadores preferirem uma
+experiência mais difícil, onível do cenário pode ser aumentado
+em 1 para "Difícil" e 2 para "Muito Difícil".
+Nível do Nível dos Conversão Dano das Experiência
+cenário monstros em ouro armadilhas bônus
+Exemplo: se um grupo tem um personagem Nível 6, dois personagens Nível 4 eum personagem Nível 3, amédia será
+4,25. Dividido por 2 earredondado para cima, isso dá 3, então onível de dificuldade normal do cenário deve ser 3.
+Aescolha do nível do cenário fica totalmente acritério dos jogadores. Níveis de cenário mais altos resultarãoem
+monstros mais difíceis, mas tambémrenderão mais ouro eexperiência.
+15
+
+Variante do Jogo: Informações Abertas e Jogo Solo
+Um único jogador pode jogar como uma
+experiência solo, controlando dois ou mais Nível do Nível dos Conversão Dano das Experiência
+personagens ao mesmo tempo. Entretanto, cenário monstros em ouro armadilhas bônus
+parte da dificuldade do jogo estáem
+nãosaber exatamente oque os outros
+personagens farãonos seus turnos. Como
+um jogador solo tem informaçãoperfeita
+sobre oque cada personagem vai fazer epode coordená-los com mais eficácia, ojogo fica mais fácil. Para compensar isso,
+jogadores solo devem aumentar onível
+dos monstros edano das armadilhas em
+1 em qualquer cenário, sem aumentar aconversão de ouro eexperiência bônus .
+Alémdisso, se quiserem, um grupo de jogadores tambémpode jogar com informações totalmente abertas, aumentando
+adificuldade da mesma maneira que no jogo solo. Jogar com informações abertas significa que os jogadores podem
+compartilhar oconteúdo exato das suas mãos ediscutir detalhes específicos sobre oque planejam fazer. Essa não é
+aforma recomendada de jogar , mas pode ser desejável para certos grupos.
+6 7 5 9 16
+Visão Geral da Rodada 5 6 4 8 14
+4 5 4 7 12
+3 4 3 6 10
+Um cenário tem uma série de rodadas 2 que sãojogadas atéque os jogadores alcancem as condições de vitória do cenário 3 3 5 8
+ou fracassem. Uma rodada consiste nas seguintes etapas: 1 2 2 4 6
+1. Seleçãodas cartas: cada jogador seleciona duas cartas da sua mãopara jogar ou declara que vai realizar uma 0 1 2 3 4
+açãode descanso longo nessa rodada.
+2. Determinando ainiciativa: os jogadores revelam suas cartas para arodada, euma carta de habilidade para cada
+tipo de monstro atualmente em jogo também é revelada. Em seguida, aordem de iniciativa é determinada com
+base nos valores de iniciativa das cartas reveladas.
+3. Turnos de personagem emonstro: começando pela iniciativa mais baixa, os jogadores emonstros vãoatuar em suas jogadas, executando as ações em suas cartas, possivelmente modificadas por cartas de itens
+de personagem.
+4. Limpeza: pode ser necessário fazer uma limpeza no final da rodada (consulte Fim da Rodada na página 32 para
+mais detalhes).
+Seleçãodas Cartas
+No começode uma rodada, cada jogador seleciona em segredo duas cartas da sua mão eas coloca viradas para baixo à
+sua frente. Das duas cartas, uma deve ser selecionada como primeira carta, oque determinará aordem do jogador na
+iniciativa na rodada (consulte Determinando a Iniciativa na página 18 para mais detalhes).
+16
+
+Os jogadores nãodevem mostrar as cartas nas suas mãos para os outros jogadores nem dar informações específicas
+sobre qualquer valor numérico ou título de nenhuma das suas cartas. Entretanto, eles podem fazer declarações gerais
+sobre suas ações na rodada ediscutir estratégias.
+ Exemplos de comunicaçãoapropriada: "Vou atacar esse guarda perto do meio da rodada.", "Estou planejando
+me mover para cá ecurar vocêbem no começoda rodada; com sorte, antes que os monstros ataquem."
+ Exemplos de comunicaçãoinapropriada: "Vocêvai precisar de uma iniciativa menor que 17 para ir antes
+de mim.", "Eu devo causar 4 pontos de dano ao bandido, entãovocês nãoprecisam se preocupar com ele.",
+"Vou usar a Erupção Empaladora eacabar com todo mundo."
+Durante oturno de um jogador, as duas cartas jogadas serãousadas para realizar ações edepois
+sãodescartadas , perdidas , ou ativadas , dependendo das ações que foram executadas. Cartas
+jogadas normalmente sãocolocadas na pilha de descarte do jogador, amenos que instruído
+em contrário. Cartas descartadas podem ser devolvidas para amão de um jogador se ele Perdida
+descansar (veja abaixo). Se aação realizada por uma carta tiver um símbolo embaixo e à
+direita no campo da ação, acarta é colocada na pilha de cartas perdidas do jogador. Cartas
+perdidas sópodem ser devolvidas para amão do jogador durante um cenário usando aação
+especial recuperar . Seja acarta correspondente perdida ou descartada, algumas ações podem Recuperar
+ter um efeito ativo (denotado pelos símbolos à direita). Em vez de ser colocada na pilha de cartas
+descartadas ou perdidas, acarta é colocada na área ativa em frente ao jogador para rastrear oefeito. Quando oefeito terminar, acarta é transferida para apilha adequada (consulte Bônus
+Ativos nas páginas 25 26 para mais detalhes).
+Bônus
+Persistente
+Os jogadores devem jogar duas cartas da sua mãoou declarar uma açãode descanso longo no
+começode todas as rodadas. Se um jogador tiver apenas uma ou nenhuma carta na mão, aação
+de descanso longo é sua única opção. Se essa opçãotambém nãoestiver disponível no começode uma rodada porque um jogador tem apenas uma ou nenhuma carta na sua pilha de descarte
+esse jogador é considerado exausto enão pode mais participar no cenário (consulte Exaustãona Bônus de Rodada
+página 28 para mais detalhes). Efeitos Ativos
+DESCANSANDO
+Descansar é oúnico jeito para os jogadores devolverem cartas descartadas para sua mãode cartas disponíveis. Um
+jogador tem duas opções quando estiver descansando: um descanso curto ou um descanso longo . Nos dois casos, aação
+de descanso pode ser realizada apenas se um jogador tiver duas ou mais cartas na sua pilha de descarte, euma açãode
+descanso sempre resulta na perda de uma das cartas descartadas.
+ Descanso curto: durante aetapa de limpeza de uma rodada, ojogador pode fazer um descanso curto. Isso
+permite que ojogador embaralhe imediatamente sua pilha de descarte ecoloque aleatoriamente uma das
+cartas na pilha de cartas perdidas, eem seguida devolva oresto das cartas descartadas para sua mão. Se, em vez
+disso, ojogador quiser manter acarta que foi perdida aleatoriamente, ele ou ela pode escolher sofrer 1 de dano
+eperder uma carta descartada aleatória diferente , mas isso sópode ser feito uma vez por descanso.
+ Descanso longo : um descanso longo é declarado durante aetapa de seleçãode cartas da rodada econstitui
+todo oturno do jogador na rodada. Considera-se que os jogadores que estiverem descansando têmum valor de
+iniciativa de 99. No turno do jogador, no final da ordem de iniciativa, ele ou ela deve escolher perder uma das
+suas cartas descartadas eem seguida devolver orestante das cartas descartadas para sua mão. Opersonagem
+que estiver descansando tambémrealiza uma ação "Curar 2, Próprio" erenova todas as suas cartas de
+item gastas .
+17
+
+Determinando a Iniciativa
+Depois que os jogadores selecionarem suas duas cartas de açãoou que declararem um descanso longo, os jogadores
+revelam uma carta de habilidade de monstro para cada tipo de monstro que tiver pelo menos uma figura atualmente
+no mapa. Alémdisso, todos os jogadores que nãoestiverem fazendo um descanso longo revelam suas cartas
+selecionadas para arodada, colocando sua primeira carta no topo, de modo que seu valor de iniciativa esteja visível.
+Aordem de iniciativa é determinada comparando os valores de iniciativa de todas as cartas de habilidade de monstro
+eas primeiras cartas de todos os jogadores. Quem tiver omenor valor de iniciativa realiza seu turno primeiro,
+depois osegundo menor, eassim por diante atéque todas as figuras no tabuleiro tenham agido. Quando um tipo de
+monstro realiza uma ação, todos os monstros desse tipo realizarãoas ações listadas na sua carta de habilidade jogada,
+começado pelos elites e, em seguida, os monstros normais, em ordem crescente dos números nas fichas.
+Se houver um empate na iniciativa entre jogadores, consultem asegunda carta de cada jogador para desempatar.
+(Se oempate continuar, os jogadores devem decidir entre si quem vai primeiro.) Se houver um empate entre um
+jogador eum tipo de monstro, ojogador vai primeiro. Se houver um empate entre dois tipos de monstro, os jogadores
+decidem qual vai primeiro.
+Ataque Esmagador
+Exemplo: no começoda rodada, o Bruto decide que 1
+Ícone de Batida de Escudo
+quer jogar as duas cartas mostradas. Ele também 1
+Iniciativa Ataque 6
+decide que quer jogar no fim da rodada, entãoescolhe Ataque 4 ATORDOAR - 2
+a "61" como sua primeira carta. Se quisesse ir mais 2 Separar 2
+cedo, poderia ter escolhido a "15" como primeira 1 2 2 61
+carta. A Malandra revela uma primeira carta com
+Adicione +2 ao Ataque Ataque 3 Inversãoda Trapaceira
+2 15 Mover 3
+iniciativa de "86", eas cartas de habilidade de quando oalvo estiver adjacente eganhe -
+X Escudo 1
+aum dos seus aliados. 1 Próprio
+EMPURRAR 2
+Ataque 2 Vise um inimigo adjacente
+monstro Ossos Vivos e Bandida Arqueira, em jogo, 2 Adicione +Xao Ataque onde X é odobro do valor de Escudo do alvo. 008 005
+têminiciativa de "45" e "32", respectivamente. 2 2 inimigos que nãoestejam adjacentes anenhum Nos seus próximos quatro ataques visando 86
+dos aliados deles, adicione +2 ao Ataque
+As Arqueiras Bandidas sãoativadas primeiro, 2 2 . 09 Ossos Vivos
+1 45
+seguidas por todos os Ossos Vivos, depois pelo 1 Apróxima vez que vocêfor sofrer dano
+nesta rodada, nãosofra dano nenhum. Arqueiro(a) Mover + 0
+Bruto efinalmente a Malandra. 088 32 Ataque + 0
+098 Mover
++ 0
+Ataque + 1 519
+Alcance - 1
+534
+Turno dos Personagens
+No turno de um personagem, ele ou ela realizará aação de cima de uma das duas cartas de habilidade jogadas e aação
+de baixo da outra. Adesignação primeira carta usada para determinar ainiciativa não é mais importante . Qualquer uma
+das cartas pode ser jogada primeiro para executar sua açãode cima ou de baixo. Quando uma carta de ação é jogada,
+as habilidades da açãodevem ser realizadas na ordem descrita enão podem ser interrompidas pela açãoda outra carta.
+Assim que aação de uma carta é completada, ela é imediatamente colocada na área apropriada (pilha de descarte, pilha de Batida de Escudo
+cartas perdidas ou área ativa) antes que qualquer outra coisa aconteça. Os jogadores geralmente sãolivres para escolher Batida de Escudo 1
+nãorealizar qualquer parte da açãona sua carta, mas devem realizar qualquer parte que cause um efeito negativo (por ex.,
+reduzir pontos de vida, perder cartas ou causar uma condiçãonegativa) em si mesmos 1
+ou seus aliados. Um aliado é qualquer figura que lute junto com um personagem. Esse Ataque 4 Batida de Escudo
+termo inclui figuras invocadas, mas não opróprio personagem. Habilidades nãoafetam ATORDOAR - 1
+Ataque 4
+aliados, amenos que acarta ou as regras especifiquem ocontrário.
+ATORDOAR - 2 Ataque 4
+Os jogadores tambémpodem usar qualquer carta que jogarem como ATORDOAR -
+uma ação "Ataque 2" na metade de cima ou uma ação "Mover 2" na 2 2
+metade de baixo. Sempre que uma carta é usada assim ela é descartada, 2
+independentemente do que estáescrito na carta. No seu turno, antes, 2
+durante ou depois de realizar suas duas ações, os jogadores podem usar 2
+15
+2 2 15
+qualquer número de itens que tenham equipado. 2 15
+Escudo 1 Escudo 1 Próprio
+18 Próprio
+Escudo 1
+Próprio
+008
+008
+008
+
+MOVER
+Uma habilidade "Mover X" permite que opersonagem se mova até Xhexágonos no mapa. Figuras
+(personagens emonstros) podem se mover atravésde aliados, mas nãoatravés de inimigos ou
+obstáculos. Armadilhas eoutros efeitos de terreno dos hexágonos devem ser resolvidas quando uma
+figura entra neles com movimento normal. Uma figura nãopode terminar seu movimento no mesmo
+hexágono que outra figura. Figuras nunca podem se mover atravésde paredes.
+Algumas habilidades Mover sãoespecificadas como "Salto". Mover X (Salto) permite que opersonagem
+ignore todas as figuras eefeitos de terrenos durante seu movimento. Entretanto, oúltimo hexágono de
+um salto ainda é considerado um movimento normal eassim deve obedecer as regras de movimento
+normal descritas acima.
+Algumas figuras tambémpodem ter acaracterística especial "Voo" . Isso permite que as figuras ignorem
+completamente quaisquer figuras epeças de terreno durante qualquer parte do seu movimento,
+incluindo oúltimo hexágono, porémelas ainda devem terminar seu movimento em um hexágono
+desocupado (sem figuras presentes). Isso inclui movimentos forçados como EMPURRAR e PUXAR.
+Se uma figura perder sua característica Voo enquanto estiver ocupando um hexágono com obstáculo,
+ela sofre dano como se tivesse disparado uma armadilha de dano ese move imediatamente para
+ohexágono vazio mais próximo (sem figuras, fichas ou fichas sobrepostas de qualquer tipo, exceto
+corredores, placas de pressão eportas abertas).
+REVELANDO UMA SALA
+Durante qualquer parte do movimento de um personagem, se ele entrar em uma peçacom uma porta fechada, vire aficha
+de porta para lado de porta aberta erevele imediatamente asala adjacente do outro lado da porta. O Livro de Cenários
+especificaráentão quais monstros, fichas de dinheiro efichas sobrepostas especiais devem ser colocadas na sala revelada,
+com base no número de personagens (incluindo personagens exaustos). Observe que, como na preparaçãodo cenário, os
+números nas fichas dos monstros na nova sala devem ser randomizados quando estes sãocolocados. É possível ficar sem
+fichas de tipos específicos de monstros quando uma sala é revelada. Se isso acontecer, coloque apenas as fichas disponíveis,
+começando com os monstros mais próximos do personagem que revelou asala.
+Quando tudo tiver sido colocado na nova sala, uma carta de açãodeve ser comprada agora para quaisquer tipos de
+monstro presentes que jánão tiverem uma. Quando oturno do personagem que revelou asala terminar, os valores de
+iniciativa de todos os monstros na nova sala sãorevisados equalquer tipo de monstro que tenha um valor de iniciativa
+menor do que odo personagem que revelou anova sala (ou seja, eles deveriam ter agido antes na rodada) deve agir
+imediatamente erealizar seu turno (na ordem normal de iniciativa em caso de múltiplos tipos de monstro nessa situação).
+Isso garante que todos os monstros revelados na nova sala sempre tenham um turno na rodada em que foram revelados.
+ATAQUE
+Uma habilidade "Ataque X" permite que um personagem cause dano base X aum inimigo ao seu
+alcance. As figuras nãopodem atacar seus aliados. Existem dois tipos de ataque: de longo alcance
+ecorpo acorpo .
+Ataques de longo alcance sãoacompanhados por um valor "Alcance Y" , que significa que qualquer
+inimigo aaté Yhexágonos pode ser alvo do ataque. Qualquer ataque de longo alcance visando um
+inimigo adjacente sofre uma Desvantagem contra esse alvo (consulte Vantagens e Desvantagens nas
+páginas 20 21 para mais detalhes).
+Ataques corpo acorpo nãosão acompanhados por um valor de alcance eseu alcance padrão é de 1
+hexágono, oque significa que eles normalmente visam inimigos adjacentes.
+Linha de visão: todos os ataques de longo alcance ecorpo acorpo sópodem ser realizados contra inimigos
+que estejam na linha de visão, oque significa que pode ser traçada uma reta de qualquer canto do hexágono
+do atacante atéqualquer canto do hexágono do defensor sem tocar nenhuma parte de uma parede (alinha
+da borda de uma peçado mapa ou toda aárea de qualquer hexágono parcial ao longo da borda de uma peçado mapa, amenos que esteja coberta por uma peçasobreposta). Apenas paredes bloqueiam alinha de visão.
+Alémdisso, qualquer habilidade que especifique um alcance sópode ser realizada em uma figura dentro
+da linha de visão. Se uma habilidade que nãoseja de ataque nãoespecificar um alcance, então alinha de
+visãonão é requerida. Observe tambémque dois hexágonos separados por uma linha de parede nãosão considerados adjacentes, e oalcance nãopode ser contado atravésde paredes.
+19
+
+Durante um ataque, ovalor base do ataque escrito na carta pode ser modificado por trêstipos de valores na ordem
+aseguir. Repita esses passos para cada inimigo individual visado pelo ataque:
+ Os modificadores de ataque do atacante sãoaplicados primeiro. Esses modificadores incluem bônus epenalidades de cartas de habilidade ativas, itens eoutras fontes (por ex. +1 Ataque de VENENO).
+ Aseguir, uma carta de modificador de ataque é comprada no baralho de modificadores de ataque do atacante
+eaplicada.
+ Por último, os bônus de defesa do defensor sãoaplicados. Isso reduz ovalor do ataque recebido para cada
+inimigo individual visado com base no modificador de escudo eoutros bônus de defesa do defensor.
+ Se existirem múltiplos modificadores em qualquer passo desse processo, ojogador escolhe aordem em que eles
+sãoaplicados. Observe tambémque, como os bônus sãoaplicados por alvo , é possível que amesma açãode
+ataque cause dano diferente acada inimigo que afetar.
+Exemplo: A Malandra usa uma habilidade "Ataque 3" em um Guarda Bandido elite adjacente. Ela adiciona um
+modificador de ataque +2 devido acondições específicas estabelecidas pela carta etambém pode dobrar oataque devido
+auma carta ativa à sua frente. Ela escolhe adicionar o +2, eem seguida dobra oresultado, conseguindo um "Ataque
+10". Aseguir, ela joga uma carta de modificador de ataque para revelar um "-1", então oataque é reduzido para 9.
+Finalmente, o Guarda Bandido tem um valor de escudo de 1, então ovalor do ataque é reduzido para 8 e obandido
+sofre 8 de dano.
+Qualquer dano sofrido por um monstro deve ser acompanhado na luva de atributos na seçãocorrespondente ao número
+da ficha do monstro específico. Quando os pontos de vida de um monstro atingirem zero ou menos devido aum ataque
+ou qualquer fonte de dano, esse monstro morre imediatamente e é removido do tabuleiro. Nenhum efeito de ataque
+adicional é aplicado depois que omonstro morrer.
+Quando um monstro morre, uma ficha de dinheiro é colocada no hexágono onde ele morreu se omonstro nãotiver sido
+invocado ou aparecido.
+VANTAGENS E DESVANTAGENS
+Alguns ataques podem ter Vantagens ou Desvantagens .
+ Um atacante com uma Vantagem compra duas cartas de modificador do seu
+Binóculos de Águia
+baralho eusa aquela que for melhor a . Se uma carta de modificador adicional
+for comprada, seu efeito é adicionado à outra carta jogada b . Se duas cartas
+de modificador adicional forem compradas, continue acomprar cartas atéque nãoseja comprado outro modificador adicional eentão some todos os
+efeitos comprados c .
+2 / 2 30
++ + +
+a b c Durante seu ataque,
+ganhe Vantagem para
+ Um atacante com uma Desvantagem compra duas cartas de modificador do toda aação de Ataque.
+seu baralho eusa aquela que for pior d . Modificadores adicionais nãosão
+considerados em caso de Desvantagem e . Se duas cartas de modificador 759
+adicional forem compradas, continue acomprar cartas atéque um modificador Exemplo de uma
+adicional nãoseja jogado, eentão aplique apenas oefeito da última carta
+habilidade dando
+comprada f .
+uma Vantagem
+d e f
+20
+
+Se houver ambiguidade sobre qual carta comprada é melhor ou pior, use acarta que tiver sido comprada primeiro.
+Pode haver ambiguidade quando se compara um ou mais efeitos adicionados proporcionados por cartas de modificador
+de ataque (por ex., infusões elementais, condições negativas, etc.). Deve-se considerar que todos os efeitos adicionados
+têmum valor numérico positivo, mas indeterminado.
+Casos de Vantagem e Desvantagem mais provavelmente sãocausados por habilidades específicas do personagem ou
+monstro. Entretanto, qualquer ataque de longo alcance visando um inimigo adjacente tambémsofre uma Desvantagem
+contra esse alvo. Instâncias de Vantagem ou Desvantagem nãose acumulam, ese um ataque tiver instâncias de
+Vantagem e Desvantagem, elas se cancelam e oataque é realizado normalmente.
+EFEITOS DE ÁREA
+Alguns ataques eoutras habilidades permitem que as figuras visem múltiplos hexágonos ou múltiplos alvos ao mesmo
+tempo. Nesses casos, aárea de efeito é mostrada na carta de habilidade . Observe que qualquer orientaçãorotacional
+do diagrama mostrado é válida. Observe tambémque cada alvo constitui um ataque separado (comprando sua
+própria carta de modificador de ataque), mas todos os ataques juntos compõem uma única açãode ataque .
+a Cinza indica ohexágono onde afigura estálocalizada no momento.
+Um ataque de área que inclui um hexágono cinza é sempre considerado
+um ataque corpo acorpo.
+b Vermelho indica os hexágonos com inimigos afetados pela habilidade. a b
+Para um ataque de área de longo alcance, apenas um dos hexágonos vermelhos precisa estar dentro do alcance
+Lança-chamas
+especificado, enão precisa conter um inimigo. Porém, tanto para ataques de área de longo alcance ecorpo acorpo,
+Bomba de Tinta
+você sópode atacar inimigos em hexágonos para os quais tenha linha de visão. 1
+1
+Ataque 4 Ataque 3
+Alcance 3 FERIMENTO
+Ganhe para cada 1
+inimigo visado. 2
+Exemplo: Esse ataque indica que afigura pode Exemplo: Esse ataque indica que afigura pode
+realizar um "Ataque 4" de longo alcance em realizar um "Ataque 3" corpo acorpo no grupo 2
+um grupo de trêshexágonos desde que 2 pelo de trêshexágonos. 2 47
+menos um desses hexágonos esteja dentro 2 74
+do Alcance 3.
+Escudo 1
+Afeta asi mesmo e atodos os aliados adjacentes
+Alguns ataques sãoacompanhados por um valor "Alvo X", que significa que opersonagem pode atacar Mover 4
+um número Xde inimigos diferentes dentro do alcance do ataque.
+032
+Uma carta de modificador de ataque é comprada para 034 cada alvo em qualquer ataque que afete múltiplos inimigos.
+Não é possível atacar omesmo inimigo com múltiplos ataques da mesma habilidade. Nota: habilidades nunca podem
+visar aliados (habilidades positivas voltadas para aliados usam otermo "afetar" em vez de "visar"). Um aliado pode estar
+dentro da área de efeito de um ataque, mas oaliado nãoserávisado por ele .
+Note tambémque, desde que um ataque nãoespecifique um alcance, ele é considerado corpo acorpo, de modo que
+é possível atacar um alvo nãoadjacente com um ataque corpo acorpo se aconfiguração dos hexágonos permitir.
+21
+
+EFEITOS DE ATAQUE
+Habilidades de ataque muitas vezes terãoefeitos que aumentam seu poder. Se um efeito de ataque for listado em
+uma carta de habilidade depois de um ataque, oalvo (ou alvos) do ataque estará(ão) sujeito(s) tambémao efeito
+adicional depois que odano do ataque for resolvido. Efeitos de ataque sãoaplicados independentemente se oataque correspondente causou ou nãodano. Esses efeitos (exceto ganhos de experiência) sãoopcionais epodem ser
+pulados. Algumas ações de personagem tambémpodem aplicar esses efeitos sem um ataque, enesses casos oalvo
+do efeito é escrito na carta de habilidade.
+EMPURRAR X Oalvo é forçado ase mover Xhexágonos em uma direçãoespecificada pelo atacante, mas
+cada hexágono do movimento deve colocar oalvo mais afastado do atacante do que estava antes. Se nãohouver hexágonos viáveis para onde empurrar oalvo, oempurrão termina. Oalvo pode ser empurrado
+atravésdos seus aliados, mas nãodos seus inimigos.
+PUXAR X Oalvo é forçado ase mover Xhexágonos em uma direçãoespecificada pelo atacante, mas
+cada hexágono do movimento deve colocar oalvo mais próximo do atacante do que estava antes. Se nãohouver hexágonos viáveis para onde puxar oalvo, opuxão termina. Oalvo pode ser puxado atravésdos
+seus aliados, mas nãodos seus inimigos. Os efeitos de empurrar epuxar sãoconsiderados movimentos,
+mas nãosão afetados por terreno difícil.
+PERFURAR X Até Xpontos do Escudo do alvo sãoignorados no ataque. Ao contrário de outros efeitos,
+PERFURAR é aplicado quando odano do ataque associado é calculado, em vez de depois.
+Exemplo : uma habilidade Ataque 3 PERFURAR 2 usada em um monstro com Escudo 3 ignora dois dos
+pontos de Escudo do monstro ecausa 2 de dano (modificado por uma carta de modificador de ataque).
+ADICIONAR ALVO Se uma figura disparar esse efeito com uma açãode ataque, afigura pode adicionar
+mais um alvo dentro do alcance do seu ataque. Todos os efeitos econdições adicionais da açãode ataque
+tambémsão aplicados ao alvo, exceto efeitos que resultariam em mais alvos adicionais alémdo original
+(por ex. ataques de área).
+CONDIÇÕES
+Certas habilidades podem aplicar condições aos seus alvos. Quando uma condição é aplicada auma figura (exceto
+MALDIÇÃO e BÊNÇÃO), aficha correspondente é colocada na luva de atributos na seçãocorrespondente ao número
+da ficha do monstro específico para indicar oefeito. Acondição permanece na figura atéque os requerimentos para
+remover oefeito específico sejam atendidos. Apenas um de cada tipo de condiçãopode ser aplicado auma figura por
+vez; entretanto as condições podem ser reaplicadas para renovar sua duração.
+As seguintes sãocondições negativas . Se uma habilidade tiver dentro dela onome de uma dessas condições, acondição
+é aplicada atodos os alvos da habilidade, depois que oefeito principal da habilidade for aplicado. Condições sãoaplicadas independentemente de oataque correspondente causar ou nãodano.
+VENENO Se uma figura for envenenada, todos os inimigos adicionam +1 Ataque atodos os seus ataques
+que visarem essa figura. Se uma habilidade Curar for usada em uma figura envenenada, aficha de VENENO
+é removida, e a Cura nãotem mais nenhum efeito.
+FERIMENTO Se uma figura for ferida, ela sofre um ponto de dano no começode todos os seus turnos. Se
+uma habilidade Curar for usada em uma figura ferida, aficha de FERIMENTO é removida e a Cura continua
+normalmente. Se uma figura estiver envenenada eferida, uma habilidade Curar remove as duas condições,
+mas nãotem mais nenhum efeito.
+IMOBILIZAR Se uma figura estiver imobilizada, ela nãopode realizar nenhuma habilidade Mover .
+No final do seu próximo turno, aficha de IMOBILIZAR é removida.
+22
+
+DESARMAR Se uma figura for desarmada, ela nãopode realizar nenhuma habilidade Ataque .
+No final do seu próximo turno, aficha de DESARMAR é removida.
+ATORDOAR Se uma figura for atordoada, ela nãopode usar nenhuma habilidade ou itens, exceto para
+fazer um descanso longo (no caso dos personagens). No final do seu próximo turno, aficha de ATORDOAR é
+removida. Os jogadores ainda devem jogar duas cartas ou descansar no seu turno, ese um jogador jogar duas
+cartas enquanto estiver atordoado, as ações nãosão usadas eas cartas sãosimplesmente descartadas.
+CONFUNDIR Se uma figura estiver confusa, ela sofre Desvantagem em todos os seus ataques.
+No final do seu próximo turno, aficha de CONFUSÃO é removida.
+MALDIÇÃO Se uma figura estiver amaldiçoada, ela deve embaralhar uma carta
+de MALDIÇÃOao seu baralho de modificadores de ataque restante. Quando essa
+carta é revelada durante um dos ataques da figura, ela é removida do baralho
+em vez de ser colocada na pilha de descarte de cartas de modificador de ataque.
+Note que hádois baralhos de maldiçãoseparados: 10 cartas com um no canto
+inferior esquerdo e 10 cartas com um . Cartas sópodem ser colocadas no baralho de ataques
+dos monstros (quando um monstro é amaldiçoado), ecartas sópodem ser colocadas no baralho de
+ataques de um personagem (quando um personagem ou criatura invocada por ele é amaldiçoado).
+Assim, um máximo de apenas 10 cartas de maldiçãopodem ser colocadas em um baralho.
+As seguintes sãocondições positivas . As figuras podem aplicar condições positivas asi mesmas ou aaliados por meio de
+ações específicas. Condições positivas nãopodem ser removidas prematuramente.
+INVISÍVEL Se uma figura estiver invisível, ela nãopode ser foco ou alvo de um inimigo. Ainvisibilidade
+nãoafeta as interações da figura com seus aliados. No final do seu próximo turno, aficha de INVISÍVEL é
+removida. Monstros tratam personagens invisíveis exatamente como se eles fossem obstáculos
+FORTALECER Se uma figura estiver fortalecida, ela ganha Vantagem em todos os seus ataques.
+No final do seu próximo turno, aficha de FORTALECER é removida.
+BÊNÇÃO Se uma figura estiver abençoada, ela deve embaralhar uma carta
+de BÊNÇÃOao seu baralho de modificadores de ataque restante. Quando essa
+carta é revelada durante um dos ataques da figura, ela é removida do baralho
+em vez de ser colocada na pilha de descarte de cartas de modificador de ataque.
+INFUSÕES ELEMENTAIS
+Algumas habilidades têmuma afinidade elementar associada aelas ( Fogo , Gelo , Ar , Terra , Luz ou Escuridão ). Se qualquer
+um desses símbolos estiver visível sozinho na descriçãode uma ação a , isso significa que ao realizar qualquer parte
+da ação, afigura deve infundir ocampo de batalha com esse elemento. Isso é indicado movendo aficha do elemento
+correspondente para acoluna "Forte" da tabela de infusões elementais no fim do turno no qual ahabilidade foi usada.
+Orbes de Fogo
+1
+Ataque 3
+Alcance 3
+Alvos 3
+Ganhe por cada inimigo visado. 1
+a
+2
+2 69
+23
+Mover 3
+061
+
+Entretanto, no final de cada rodada, todas as infusões elementais
+vãose dissipar, movendo-se um passo para aesquerda da
+tabela, de "Forte" para "Enfraquecendo" ou de "Enfraquecendo"
+para "Inerte".
+Infusões Elementais podem ser usadas para aumentar os efeitos de
+Golpe Flamejante certas habilidades. Esse aumento é representado por um símbolo
+1 elemental coberto por um bvermelho, seguido por dois pontos
+euma descriçãode como ahabilidade é aumentada se oelemento for
+consumido. Se for usada uma habilidade que consome um elemento
+Ataque 3 e aficha de elemento correspondente estiver nas colunas Forte ou
+Alcance 2 Enfraquecendo, essa ficha de elemento pode ser usada para aumentar
+b : FERIMENTO ahabilidade, movendo aficha para acoluna Inerte. Um único ícone
+nãopode ser usado para consumir mais de uma infusão, enão é
+possível criar um elemento econsumi-lo no mesmo turno , mas
+ele pode ser consumido por qualquer um em um turno posterior
+2
+na ordem de iniciativa na mesma rodada.
+2 36
+Se uma habilidade contiver múltiplos aumentos separados, ojogador
+pode escolher quais quer usar, em qualquer ordem. Se um único
+Ataque 2 aumento listar múltiplos usos elementais, todos os elementos devem
+Alcance 2 ser usados para ativar oaumento.
+Assim como os personagens, os monstros tambémtêm ahabilidade
+de criar econsumir elementos. Os monstros sempre consomem
+067 elementos se puderem, etodos os monstros ativados daquele tipo
+recebem obenefício do elemento ativado, não só oprimeiro
+monstro aconsumi-lo.
+Esse círculo multicolorido representa qualquer um dos seis elementos. Se este símbolo estiver
+presente na carta de habilidade de um monstro, os jogadores escolhem qual elemento é criado
+ou consumido.
+Fogo Gelo Ar
+Terra Luz Escuridão
+Tabela de Infusões Elementais
+24
+
+BÔNUS ATIVOS
+Algumas habilidades podem dar aum personagem ou aseus aliados bônus para outras habilidades, seja persistentemente
+atéque certas condições sejam cumpridas ou pelo resto da rodada . Essas habilidades sãoindicadas por símbolos, eas
+cartas com esses efeitos sãojogadas na área ativa à frente do jogador para controle desses bônus.
+Bônus persistentes podem ser identificados pelo símbolo mostrado na carta. Esses efeitos de habilidade ficarãoativos apartir do momento em que acarta é jogada atéque as condições especificadas na carta sejam atendidas. Essas
+condições geralmente contam onúmero de vezes que um evento de jogo em particular ocorreu, como ataques ou
+defesas contra ataques. Coloque uma ficha na primeira posiçãomarcada na açãoda carta eavance-aum espaçosempre
+que oefeito for disparado, da esquerda para adireita ede cima para baixo. Quando ahabilidade tiver sido usada uma
+vez para cada espaçona carta, remova acarta do jogo, colocando-ana pilha de cartas perdidas. Os jogadores devem
+usar os benefícios de um bônus persistente quando possível, mesmo se nãoreceberem nenhum benefício. Se nãohouver condições especificadas ou posições marcadas, acarta deve permanecer na área ativa do jogador pelo resto
+do cenário epode ser removida do jogo aqualquer momento, sendo colocada na pilha de cartas perdidas.
+Armadura Congelada
+Exemplo: a Tecelã Arcana joga sua habilidade 1
+Armadura de Gelo, que nega as próximas duas
+fontes de dano contra ela. Ela coloca uma ficha de
+personagem no primeiro círculo da carta a . Depois Ataque 2
+disso, sempre que ela fosse sofrer normalmente 1 ou Alcance 3
+mais pontos de dano, obônus é aplicado, odano é : +1 ao Ataque , 1
+negado e aficha avançaum espaço. Quando aficha
+se move duas vezes, acarta é movida para apilha de
+cartas perdidas do jogador e obônus é desativado. 2
+2 20
+Nas próximas duas fontes de dano
+avocê, nãosofra nenhum dano.
+a
+1 1
+Exemplos de Fichas de Personagem
+066
+Bônus de rodada terãoeste símbolo na carta. Oefeito da habilidade estaráativo apartir do momento em que acarta for jogada até ofim da rodada, enesse momento acarta serácolocada na pilha de cartas descartadas ou perdidas
+do jogador (dependendo de se aação tambémcontém um símbolo ).
+Embora uma carta de bônus seja colocada na área ativa, ela ainda é considerada descartada ou perdida, dependendo
+de se aação tambémcontém um símbolo . Aqualquer momento, essas cartas podem ser movidas para apilha
+apropriada, mas fazer isso remove imediatamente quaisquer bônus aplicados pela carta.
+ESCUDO
+Uma habilidade bônus "Escudo X" dáao recipiente um bônus de defesa que reduz ovalor de qualquer
+ataque recebido em X. Múltiplos bônus de escudo se acumulam epodem ser aplicados em qualquer
+ordem. Um bônus de escudo se aplica apenas ao dano causado por um ataque .
+25
+
+RETALIAR
+Uma habilidade bônus "Retaliar X" faz com que orecipiente cause Xpontos de dano para cada ataque
+realizado por figuras que oataquem de um hexágono adjacente. Um bônus de retaliaçãotambém pode
+ser acompanhado por um valor "Alcance Y", que significa que odano de retaliação é aplicado aqualquer
+atacante auma distância de até Yhexágonos. Uma retaliaçãotem efeito depois do ataque que ainiciou.
+Se afigura retaliando for morta ou ficar exausta por causa do ataque, aretaliação não é ativada. Múltiplos
+bônus de retaliaçãose acumulam e aprópria retaliaçãonão é um ataque nem um efeito com alvo.
+CURAR
+Uma habilidade "Curar X" permite que uma figura restaure Xpontos de vida para si mesma ou para um
+aliado ao alcance da habilidade. Curas sãosempre acompanhadas por uma de duas legendas:
+ "Alcance Y" significa que todos os aliados auma distância de Yhexágonos ou afigura realizando acura podem ser afetados pela cura. Como todas as habilidades de longo alcance, orecipiente deve
+estar na linha de visão.
+ "Próprio" significa que afigura pode afetar apenas asi mesma com acura.
+INVOCAR
+Algumas habilidades invocam outras figuras aliadas para otabuleiro.
+As figuras invocadas (criaturas invocadas) sãocolocadas em um hexágono Horda de Roedores
+vazio adjacente à figura realizando ainvocação. Se nãohouver hexágonos 1
+disponíveis, ahabilidade de invocaçãonão pode ser usada. Criaturas
+invocadas sãorepresentadas por uma ficha de invocaçãocolorida. Invocar Enxame de Ratos
+Existem oito cores diferentes de fichas de invocação, para que múltiplas : 6 : 1
+criaturas invocadas possam ser acompanhadas ao mesmo tempo, eos VENENO
+: 2 : -
+jogadores podem atribuir qualquer cor que quiserem auma criatura
+invocada específica, colocando fichas de rastreio em suas cartas de
+habilidade de criatura invocada para referência fácil. 2
+Criaturas invocadas têmatributos básicos de pontos de vida, valor de 2
+ataque, valor de movimento evalor de alcance, alémde quaisquer 2 82
+características especiais escritas na carta de habilidade. Uma criatura
+invocada é considerada um bônus persistente (acarta é colocada na
+área ativa) atéque acriatura invocada perca todos os seus pontos de
+Mover 4
+vida, acarta de habilidade correspondente seja removida da área ativa
+ou oinvocador fique exausto, enesse momento acriatura invocada é
+removida do tabuleiro.
+Oturno de uma criatura invocada na ordem de iniciativa é sempre 150
+imediatamente antes do personagem que ainvocou , e é separado
+do turno desse personagem. Criaturas invocadas nãosão controladas
+pelo jogador que as invocou, mas em vez disso obedecem àsregras
+de monstro automatizadas, seguindo permanentemente acarta de
+habilidade "Mover +0, Ataque +0" (consulte Turno dos Monstros nas 1 2 3
+páginas 29 32 para mais detalhes) eusando obaralho de modificadores
+de ataque do jogador para realizar seus ataques.
+Fichas de invocação Horda de Roedores
+Um jogador pode ter múltiplas habilidades de invocaçãodiferentes em 1
+jogo ao mesmo tempo, enesse caso as criaturas invocadas agem na
+ordem em que foram invocadas. Figuras invocadas nunca têmum turno Invocar Enxame de Ratos
+na rodada em que foram invocadas. Mortes causadas pelas criaturas 2 2 : 6 : 1
+invocadas sãocreditadas ao jogador que as invocou. VENENO
+Rastreador : 2 : -
+de invocações
+26 2
+2
+2 82
+Mover 4
+150
+
+RECUPERAR E RENOVAR
+Certas habilidades permitem aos jogadores recuperar cartas de habilidade descartadas ou perdidas. Isso significa que ojogador pode olhar sua pilha de cartas descartadas ou perdidas (ou cartas descartadas ou perdidas em sua área ativa),
+selecionar uma quantidade de cartas especificada na habilidade eimediatamente devolvê-las para sua mão. Entretanto,
+algumas cartas nãopodem ser recuperadas ou renovadas depois de perdidas . Isso é indicado pelo símbolo .
+Esse símbolo se aplica à carta independentemente de como ela tenha sido perdida ou consumida.
+Habilidades Renovar permitem aos jogadores recuperar ouso de cartas de item gastas ou consumidas.
+Tanto no caso de recuperaçãoquanto de renovação, otipo da carta ganha (cartas de habilidade descartadas ou perdidas,
+cartas de item gastas ou consumidas) é especificado na habilidade.
+Recuperar uma Carta Renovar Item Nãopode ser recuperada
+de Habilidade ou renovada depois de
+perdida ou consumida
+SAQUEAR
+Uma habilidade "Saquear X" permite que um personagem pegue todas as fichas de dinheiro epeças
+de tesouro dentro do alcance X. Essa açãonão é afetada pelas posições dos monstros eobstáculos,
+mas note que esta é considerada uma habilidade de longo alcance para fins da linha de visão. Fichas
+de dinheiro sãomantidas na reserva pessoal do jogador enão sãocompartilhadas com os demais
+jogadores. Se uma peçade tesouro for saqueada, consulte imediatamente onúmero de referência
+no índice de tesouros no verso do Livro de Cenários para determinar oque foi encontrado (consulte
+Tesouro na página 15 para mais detalhes). Se um personagem saquear um item e játiver uma cópia
+dele, onovo item é vendido imediatamente para areserva disponível da cidade (consulte Comprando
+e Vendendo Itens na página 43 para mais detalhes).
+SAQUE DO FIM DO TURNO
+Alémde habilidades de saque específicas, um personagem tambémdeve saquear quaisquer fichas de dinheiro ou
+peças de tesouro presentes no hexágono em que estiver no final do seu turno . Criaturas invocadas pelo personagem
+nãorealizam osaque do fim do turno.
+GANHANDO EXPERIÊNCIA
+Separar
+Algumas ações tambémtêm um valor de experiência associado 1
+aelas, denotado por . Quando essa ação é realizada,
+opersonagem ganha onúmero especificado de pontos de
+experiência. Uma carta de habilidade nãopode ser jogada apenas Ataque 3
+para ganhar experiência opersonagem deve usar uma ou mais Adicione +2 ao Ataque eganhe -
+a
+1
+quando oalvo estiver adjacente
+das habilidades que aacompanham para ganhar aexperiência. aum dos seus aliados.
+Alémdisso, àsvezes aação especifica que aexperiência só é
+recebida sob certas condições, como consumir uma infusão 2
+elemental ou se oalvo atacado estiver adjacente aos aliados do 2 86
+atacante a . Alguns bônus persistentes tambémdão experiência Nos seus próximos quatro ataques visando inimigos que nãoestejam adjacentes anenhum
+para opersonagem, denotada por , quando essa carga dos dos aliados deles, adicione +2 ao Ataque .
+bbônus é gasta b (ou seja, quando aficha do personagem é movida 1
+para fora desse espaço). Os personagens nãoganham experiência
+automaticamente quando matam monstros. Apenas usar ações 1
+específicas concede experiência. 088
+27
+
+Aexperiência é registrada do lado direito do disco mostrador
+do jogador, girando odisco para onúmero apropriado c .
+c
+DANO AO PERSONAGEM
+Sempre que qualquer dano for causado aum personagem, ojogador tem
+duas opções:
+ Sofrer odano emover seu total de pontos de vida no disco mostrador para onúmero apropriado ou...
+Ativa
+Perdida
+ Escolher uma carta para perder da sua mãoou duas cartas para perder da sua pilha de descarte para negar o
+10
+dano (quaisquer efeitos adicionais do ataque ainda sãoaplicados). Descarte Note que antes que um personagem aja em
+uma rodada, as duas cartas escolhidas no começoda rodada nãoestão nem na mãodo jogador nem na pilha Começoda Rodada: Escolha um caminho A Jogar 2 cartas B Descanso longo
+de cartas perdidas ou descartadas, entãonão podem ser perdidas para negar danos. Aou B Revelar ações dos monstros, agir na ordem de iniciativa [ ].
+Iniciativa [ ]: A Primeira carta jogada B 99
+No turno:
+Sempre que um personagem for curado, mova seu total de pontos de uma carta e ahabilidade Fazer ahabilidade de cima descarte erecuperar o
+Perder uma carta do
+de baixo da outra carta
+de vida no disco mostrador para onúmero apropriado em qualquer ordem. erenovar itens gastos.
+resto, Curar (próprio) 2
+Ações dos Primeiro os elites, depois os normais em ordem numérica ascendente. d . Odisco
+mostrador nãopode ir alémdo valor de pontos de vida máximo do monstros: Focar no mais próximo, menor iniciativa. Depois mover para maximizar oataque no foco. 1 2
+personagem indicado no tabuleiro do personagem do jogador Fim da Reduzir aforça dos elementos. rodada: Descanso curto opcional: perder uma carta aleatória do descarte e . d
+ Embaralhar os baralhos de ataque emonstro quando aplicável. erecuperar oresto.
+Condições
+1 2 3 4 5 6 7 8 9
+e 10 12 14 16 18 20 22 24 26
+EXAUSTÃO
+Um personagem pode ficar exausto de duas maneiras:
+ Se os pontos de vida de 1 personagem caírem abaixo de um no marcador de pontos de vida ou...
+ Se , no começode uma rodada, ojogador nãopuder jogar duas cartas da sua mão (porque tem apenas uma
+ou nenhuma carta na mão) etambém nãopuder descansar (porque tem apenas uma ou nenhuma carta em
+sua pilha de descarte). Aexaustão devida acartas insuficientes nãoafeta ototal de pontos de vida atual do
+personagem.
+Em qualquer um dos casos, todas as cartas de habilidade sãocolocadas na pilha de cartas perdidas do personagem,
+afigura é removida do mapa e opersonagem nãopode mais participar no cenário de forma alguma. Não hácomo se
+recuperar de exaustãodurante um cenário , eportanto ela deve ser evitada atodo custo. Se todos os personagens
+ficarem exaustos durante um cenário, este é perdido.
+ITENS
+Os personagens podem usar itens aqualquer momento, dentro dos limites do que estáescrito na carta de item,
+incluindo no meio de uma habilidade de carta. Entretanto, se um item afetar um ataque (por ex., adicionar um
+bônus, um efeito, vantagem ou desvantagem), ele deve ser usado antes que um modificador de ataque seja
+comprado. Se um efeito for adicionado aum ataque, ele funciona exatamente como se tivesse sido escrito na carta
+de açãosendo usada para oataque. Não hálimite para onúmero de itens que um personagem pode usar no seu
+turno ou mesmo durante uma habilidade específica. Qualquer instância de aplicaçãodos efeitos de uma carta de
+item auma situação é considerada um uso. Como as habilidades persistentes, um item com múltiplos círculos de
+uso deve se usado quando asituação se aplicar.
+28
+
+Turno dos Monstros
+As decisões dos monstros sãocontroladas por um sistema de cartas de açãoque automatiza oque os monstros farãono seu turno na ordem de iniciativa. Eles nãosão controlados por um jogador separado. Todos os monstros realizarãoas
+ações listadas na sua carta de habilidade da rodada na ordem descrita. Eles nãose moverãoou atacarão amenos que
+essas ações estejam listadas na carta.
+Note que todos os tipos de monstro têmduas classificações: normal eelite . Monstros normais sãodesignados por uma
+base branca emonstros elite sãodesignados por uma base dourada. Quando um monstro elite ataca, use os atributos na
+seção "Elite" da carta de atributos do monstro.
+ORDEM DAS AÇÕES
+Todos os monstros do mesmo tipo realizam turnos individuais com omesmo valor de iniciativa listado na sua carta de
+habilidade de monstro. Todos os elites de um tipo sãoativados primeiro, eem seguida os monstros normais desse tipo
+sãoativados . Se mais de um monstro elite ou normal de um certo tipo estiverem presentes no tabuleiro, os monstros
+sãoativados em ordem numérica crescente de acordo com os números nas suas fichas a .
+Exemplo: na situação à esquerda, omonstro elite à direita 2
+seráativado primeiro, eem seguida ooutro monstro elite 3
+. Depois, omonstro normal em cima seráativado 1 , edepois
+omonstro de baixo 4 . Embora 1 seja menor em ordem
+numérica que 2 e 3 , 2 e 3 sãoelite, entãoagem primeiro.
+1 Ossos Vivos
+1 Escudo Alvos 2 1 5 6 1 a 3 Escudo 1 Alvos 3
+1 4 2 Escudo 1
+2
+- - Alvos 2
+b Alvos 2 6 4 2 - - 2 3 5 Ossos Vivos
+Ossos Vivos 5 2 1 - - 3 4 Escudo 1 7 3 2 Alvos 3
+Alvos 2 - 4 3 - Escudo 1 2
+0 Alvos 3 10 7 3 Alvos 2 Escudo 1
+Ossos Vivos 3
+4
+Alémde determinar aordem das ações, onúmero na
+ficha do monstro acorresponde auma seçãona luva
+de atributos do monstro bque pode ser usada para
+registrar odano eas fichas de condição.
+FOCO DO MONSTRO
+Antes de realizar qualquer açãoem sua carta de habilidade, cada monstro individual foca em um inimigo específico 
+seja um personagem ou uma criatura invocada por um personagem.
+ Um monstro focarána figura inimiga contra quem pode realizar seu ataque atual usando omínimo de
+movimentos possível. Ele encontra omenor caminho possível para chegar ao alcance elinha de visãopara usar
+seu ataque, e afigura que puder ser atacada ao final desse caminho é ofoco. Essa figura inimiga é considerada a
+"mais próxima". Nãoimporta se omonstro nãopuder chegar ao alcance para atacar com seu movimento atual,
+desde que exista um caminho para consequentemente chegar ao alcance. Se um monstro nãotiver um ataque
+listado na sua carta de habilidade para arodada, ele encontra um foco como se tivesse um ataque corpo acorpo. Caso um monstro possa se mover omesmo número de espaços para chegar ao alcance (elinha de visão)
+de múltiplas figuras inimigas (por ex., porque começaseu turno ao alcance de múltiplos inimigos), aproximidade
+em relação à posiçãoatual do monstro (ou seja, onúmero de hexágonos de distância, nãocontando atravésde
+paredes) é verificada como desempate para determinar afigura "mais próxima".
+29
+
+ Se mais de um inimigo empatar como omais próximo, asegunda prioridade é focar no inimigo que for primeiro na
+ordem de iniciativa (criaturas invocadas sãoselecionadas antes do personagem que as invocou, mesmo na rodada em
+que sãoinvocadas, eum personagem que estárealizando um descanso longo é selecionado como foco por último).
+Exemplo: embora o Bruto aesteja fisicamente mais
+próximo do monstro 1 , este estárealizando um
+ataque corpo acorpo epode chegar ao alcance do
+Engenhoqueiro em menos passos (2 em vez de 4),
+entãovolta seu foco para o Engenhoqueiro b .
+1
+1 1
+Caso nãoexistam alvos válidos para ofoco, porque nãoexistem hexágonos válidos de onde omonstro possa 2 2 2
+atacar (ou seja, eles estãotodos bloqueados, ocupados,
+ou nãoexiste caminho aberto para chegar neles), 3
+bindependentemente do número de hexágonos que omonstro possa se mover, este nãose moveráou atacará 4 ano seu turno, mas realizaráquaisquer outras ações
+que puder da sua carta de habilidade.
+MOVIMENTO DOS MONSTROS
+Um monstro pode se mover no seu turno se "Mover X" for parte da sua carta de habilidade. Ele pode se mover um
+número de hexágonos menor ou igual aseu valor base de movimento (encontrado na carta de atributos do monstro)
+modificado por X (positivo ou negativo). Se um monstro tem um movimento, mas nenhum ataque depois disso como
+parte de sua carta de habilidade, ele usaráseu movimento para chegar omais próximo possível do alvo do seu foco
+(determinado como se ele tivesse um ataque corpo acorpo), movendo-se pelo caminho mais curto possível para chegar
+aum hexágono adjacente ao inimigo focado.
+Se um monstro tiver uma habilidade de ataque depois do seu movimento, ele se moverá omenor número possível de
+hexágonos de modo aatacar seu inimigo focado com efeito máximo . Se este for um ataque corpo acorpo de um único
+alvo , ele simplesmente se moverána direçãodo hexágono adjacente mais próximo ao seu foco para atacar. Se for um
+ataque com múltiplos alvos , ele se moverápara uma posiçãoonde seu ataque atingirá oinimigo focado e omáximo
+possível de outros inimigos.
+Se omonstro estiver fazendo um ataque de longo alcance , ele apenas se moverápara um hexágono onde esteja ao
+alcance para realizar seu melhor ataque possível. Um monstro tambémse moverápara longe do inimigo focado atéque
+possa realizar oataque de longo alcance sem Desvantagem. Se for forçado aescolher, omonstro sempre daráprioridade
+aperder uma Desvantagem em relaçãoao inimigo focado em vez de maximizar seu ataque contra alvos secundários.
+Mesmo se um monstro nãopuder se mover para oalcance de ataque, ele ainda usará oseu movimento para se
+aproximar omáximo que puder do seu foco.
+Ter habilidades diferentes de "Ataque" na sua carta de habilidade nãoafeta omovimento do monstro de forma alguma. Ele
+simplesmente se moveráde acordo com as regras acima eentão usarásuas outras habilidades da melhor maneira que puder.
+Exemplo: omonstro 1 pode realizar uma habilidade Mover 3".
+Ele foca primeiro no Bruto a , jáque este é oinimigo mais próximo.
+1 Se omonstro tiver um ataque de longo alcance, ele permanece no
+hexágono atual eataca o Bruto. Se ele tiver um ataque corpo acorpo
+b cde alvo único, ele se move 1 hexágono bpara ficar adjacente ao Bruto
+eatacar. Se puder atacar dois alvos com um ataque corpo acorpo, ele
+a dse move 2 hexágonos cpara ficar adjacente tanto ao Bruto quanto ao
+Engenhoqueiro. Se puder atacar trêsou mais alvos corpo acorpo, ele se
+move 3 hexágonos dpara ficar adjacente atodos os trêspersonagens.
+30
+
+INTERAÇÃO DOS MONSTROS COM ARMADILHAS E TERRENO PERIGOSO
+Monstros sem acaracterística Voo consideram hexágonos negativos (armadilhas ou terreno perigoso) como obstáculos
+quando determinam ofoco emovimento, amenos que omovimento por um desses hexágonos seja aúnica forma que
+eles possam focar em um alvo. Nesse caso, eles usam ocaminho que percorre omenor número de hexágonos negativos
+possível para encontrar um foco esofrem quaisquer consequências.
+Exemplo: embora o Engenhoqueiro aesteja mais
+próximo, o Monstro 1 focaráno Bruto bcom aseu ataque corpo acorpo, porque considera que
+armadilhas sãoobstáculos. Apenas se o Bruto nãoestivesse ali e oúnico inimigo em que omonstro 1
+pudesse focar fosse o Engenhoqueiro, ele cruzaria as barmadilhas para chegar até oalvo.
+Exemplo: a Arqueira 1 focaráno Bruto a , jáque ela
+pode ficar ao alcance para atacá-lo com omenor número de
+movimentos. Se ela tiver um ataque de Alcance 3 e Mover
+2, ela se moverápara ohexágono b eatacaráseu foco. a c
+1
+Entretanto, se ela tiver apenas Mover 1, ela ficaráonde está enão atacará. Ela nãose moverápara aarmadilha c , embora b disso acolocasse ao alcance para atacar o Bruto, porque existe
+outro caminho viável para chegar ao alcance do Bruto, mesmo
+que ela nãopossa usá-lo nesse turno. Ela tambémnão vai
+se mover para ohexágono d , pois isso não adeixaria mais
+próxima do alcance do Bruto.
+ATAQUES DOS MONSTROS
+Um monstro atacaráno seu turno se "Ataque X" for parte da sua carta de habilidade. Qualquer dano causado é
+calculado apartir do seu valor base de ataque (encontrado na carta de atributos do monstro) modificado por X (positivo
+ou negativo). Monstros sempre atacarãoseus inimigos focados (consulte Foco do Monstro nas páginas 29 30 para mais
+detalhes), mas se omonstro puder atacar múltiplos alvos, ele atacará oinimigo focado e omáximo de inimigos possível
+para obter oefeito máximo . Se um monstro tiver múltiplos ataques, ele escolherá ofoco dos seus outros ataques
+seguindo as regras normais de foco, excluindo figuras que ele játenha atacado. Qualquer ataque que nãoespecifique
+um alcance na carta de habilidade de monstro deve usar oalcance base do monstro, escrito na sua carta de atributos.
+Os ataques dos monstros funcionam exatamente como os ataques dos personagens, esão modificados pelos bônus
+de ataque do atacante, depois pelas cartas de modificadores de ataque efinalmente pelos bônus de defesa do alvo.
+Eles podem ser realizados com Vantagens ou Desvantagens, como discutido nas páginas 20 21.
+OUTRAS HABILIDADES DOS MONSTROS
+Cura : Acura dos monstros funciona exatamente igual à cura dos personagens, como discutida na página 26. Com uma
+habilidade "Curar X", omonstro cura asi mesmo ou aum aliado dentro do alcance especificado, seja qual deles tiver
+perdido mais pontos de vida.
+Criaturas Invocadas: As habilidades de invocaçãodos monstros colocam no tabuleiro novos monstros que se
+comportam exatamente como os monstros normais, agindo de acordo com as cartas de habilidade de monstro do seu
+tipo jogadas. Monstros invocados sãocolocados em um hexágono vazio adjacente ao monstro invocador etambém omais perto possível de um inimigo. Se nãoexistirem hexágonos adjacentes ou se nãohouver fichas disponíveis do tipo
+de monstro invocado, ainvocação falha. Monstros invocados nunca agem na rodada em que foram invocados, nem
+derrubam fichas de dinheiro quando sãomortos.
+31
+
+Habilidades bônus: Bônus de carta de habilidade sãoativados por meio de ações apenas quando omonstro é ativado epermanecem ativos apenas até ofim da rodada em que acarta foi comprada.
+Saque: Os monstros nãorealizam osaque do fim do turno, mas alguns monstros têmações de saque. Nesses casos, omonstro pega todas as fichas de dinheiro dentro do alcance especificado. Essas fichas de dinheiro sãoperdidas enão sãoderrubadas de novo quando omonstro que as saqueou é morto. Os monstros nãopodem saquear peças de tesouro.
+AMBIGUIDADE
+Se as regras tornarem qualquer açãode monstro ambígua porque hámúltiplos hexágonos viáveis para onde omonstro
+pode se mover, múltiplos alvos igualmente viáveis para curar ou atacar ou múltiplos hexágonos para onde um monstro
+pode empurrar ou puxar um personagem, os jogadores devem decidir qual opção omonstro vai escolher.
+CHEFES
+Os jogadores ocasionalmente encontrarãochefes em suas 1 Comandante Bandido
+aventuras. Todos os chefes têmsua própria carta de atributos, bmas agem usando um baralho de cartas de habilidade universal 10 x P 1: Mova para apróxima
+porta erevele asala 2
+para "Chefes" a . Note que os chefes nãosão considerados 3
+monstros normais nem elite. Os chefes podem realizar ações 2: Invocar 3 Ossos Vivos
+especiais no seu turno, que sãoresumidas na sua carta de 12 - Comandante Bandido
+atributos. Explicações para habilidades mais complicadas - 3 4 P xpodem ser encontradas no Livro de Cenários. Os atributos dos
+chefes muitas vezes sãobaseados no número de personagens, Mova para apróxima porta erevele asala Invocar Ossos Vivos 2: 1:
+que é indicado pela letra "P" na carta de atributos do chefe. 1: 2: Ossos Vivos Invocar porta erevele asala Mova para apróxima
+Por último, chefes sãoimunes acertas condições negativas.
+As condições aque eles sãoimunes sãolistadas na sua carta P 3 3 -
+de atributos b . x Comandante Bandido 8 -
+Ossos Vivos 4
+Invocar 2:
+4
+0 porta erevele asala
+Mova para apróxima 1: P x 13
+Chefe Comandante Bandido 3
+a
+Fim da Rodada
+Quando todas as figuras tiverem realizado seus turnos, arodada termina ealguns passos de limpeza podem ser necessários:
+ Se um modificador de ataque "2x" ou "nulo" padrãotiver sido comprado de um baralho de
+modificadores específico durante arodada, embaralhe todas as cartas descartadas desse baralho de volta
+no seu baralho de compra.
+ Se uma carta de habilidade de monstro com um símbolo de embaralhar tiver sido comprada no começoda rodada, embaralhe todas as cartas descartadas do tipo de monstro correspondente de volta no seu baralho.
+ Se houver quaisquer fichas de infusãoelemental na coluna Forte, mova-as para acoluna Enfraquecendo.
+Se houver quaisquer fichas de infusãoelemental na coluna Enfraquecendo , mova-as para Inerte.
+ Coloque todas as cartas de habilidade bônus da rodada na pilha de cartas descartadas ou perdidas apropriada
+(dependendo de se uma açãocom um símbolo [carta perdida] foi usada).
+ Os jogadores tambémpodem realizar um descanso curto (consulte Descansando na página 17 para mais
+detalhes) se puderem.
+32
+
+MARCADOR DE RODADA
+Alguns cenários podem exigir que os jogadores controlem
+em que rodada estão. Um marcador de rodada pode ser
+aencontrado no topo da tabela de infusões elementais para
+esse fim. No final de cada rodada, avancem aficha marcadora
+aum espaço. Note que não é necessário controlar onúmero
+de rodadas na maioria dos cenários.
+Concluindo um Cenário
+Um cenário pode terminar de duas maneiras: sucesso ou fracasso. Bruto Inox Remova duas cartas Vantagens
+Quando as condições de sucesso ou fracasso de um cenário forem Nome: Substitua uma carta Nível: por uma carta
+EXP : Adicione uma carta Adicione duas cartas
+disparadas, orestante da rodada é jogado eentão ocenário termina. Simplificador Anotações de EXP : Adicione trêscartas Adicione duas cartas EMPURRAR 1
+PERFURAR 3
+Tenha cinco ou Adicione uma carta Anotações de Ouro: Adicione uma carta DESARMAR ATORDOAR
+Seja um sucesso ou fracasso , os jogadores contam aexperiência que mais cartas no euma carta CONFUNDIR total em sua mão
+Adicione uma carta ADICIONAR ALVO
+Adicione uma carta
+seus personagens individuais ganharam durante ocenário econtam as eno descarte ao Itens: Escudo 1, Próprio Ignore efeitos negativos de itens
+fim do cenário. eadicione uma carta
+fichas de dinheiro que seus personagens saquearam durante ocenário :
+Anotações
+: : : : :
+eas convertem em ouro. Cada ficha de dinheiro saqueada vale uma
+quantidade de ouro baseada no nível do cenário eespecificada na 458
+tabela na página 15. Qualquer coisa nãosaqueada durante ocenário
+não é coletada. Os jogadores tambémrecuperam todas as cartas de Carta de Objetivo Folha do
+habilidade perdidas edescartadas, renovam todas as cartas de item de Batalha Personagem
+gastas eexauridas eretornam seus marcadores de pontos de vida
+para seu valor máximo, para que possam começar um futuro cenário totalmente revigorados. Os jogadores tambémexaminam seu baralho de modificadores de ataque eremovem quaisquer cartas de BÊNÇÃO, MALDIÇÃO equaisquer
+outras cartas negativas eefeitos de item adicionadas durante ocenário. Isso tambémdeve ser feito com obaralho
+de modificadores de ataque dos monstros. Todos os objetivos de batalha sãoembaralhados de volta no baralho de
+objetivos de batalha, independentemente de terem sido completados ou não.
+Se os jogadores completarem ocenário com sucesso , eles recebem nesse momento marcas de verificaçãopelas cartas de
+objetivos de batalha completados dos seus personagens. As marcas de verificaçãosão registradas na folha do personagem
+do jogador, ecompletar um conjunto de três dáimediatamente ao personagem uma vantagem adicional (consulte
+Vantagens Adicionais na página 44 para mais detalhes). Mesmo se um personagem estiver exausto, desde que ocenário
+tenha sido completado com sucesso, esse personagem ainda pode completar seu objetivo de batalha, ganhar recompensas
+do cenário emanter todo odinheiro eexperiência que ele ou ela coletou antes de ficar exausto(a). Não hápenalidade por Vantagens
+ficar exausto. Os jogadores tambémrecebem experiência bônus por completar ocenário com sucesso. Esse bônus é igual a Bruto Inox Remova duas cartas
+quatro mais duas vezes onível do cenário (consulte Nível do Cenário na página 15 para mais detalhes). Nome: Substitua uma carta
+por uma carta
+Nível: Adicione duas cartas
+Se os jogadores estiverem jogando uma campanha, completar um cenário EXP :
+b Adicione uma carta
+com sucesso tambémpermitiráque eles leiam otexto de conclusãodo Adicione trêscartas
+Anotações de EXP :
+cenário eganhem os benefícios listados no fim (consulte Conclusãodo EMPURRAR 1 Adicione duas cartas
+Cenário na página 49 para mais detalhes). Em uma campanha, odinheiro PERFURAR 3
+eexperiência recebidos durante um cenário serãomuito importantes Adicione uma carta ATORDOAR
+para melhorar as proficiências ehabilidades do personagem edevem ser Anotações de Ouro: Adicione uma carta DESARMAR
+registrados na folha do personagem do jogador b . Se ocenário nãoera euma carta CONFUNDIR
+Adicione uma carta
+parte de uma campanha, odinheiro eexperiência podem ser usados como ADICIONAR ALVO
+métrica para medir odesempenho de cada personagem. Adicione uma carta
+Itens: Escudo 1, Próprio Ignore efeitos negativos de itens
+eadicione uma carta
+Anotações
+33 : : : : : :
+
+Regras Especiais de Cenário
+Muitos cenários têmregras adicionais. Seguem alguns esclarecimentos sobre regras especiais de cenário comuns.
+ Aparecendo: Quando um monstro aparece, ele é colocado no mapa no local em que apareceu ou no hexágono vazio
+mais próximo desse local. Se um monstro aparecer no final de uma rodada, ele começará aser ativado na rodada
+seguinte. Se um monstro aparecer durante uma rodada, ele é ativado como se tivesse acabado de ser revelado
+(consulte Revelando uma Sala na página 19 para mais detalhes).
+ Portas trancadas: Algumas portas sãoclassificadas como "trancadas", oque significa que elas nãopodem ser
+abertas quando um personagem se move para elas. Em vez disso, elas agem como paredes atéque as condições
+especificadas no Livro de Cenários para abri-las sejam atendidas.
+ Placas de pressão: Placas de pressãofuncionam de forma similar aos corredores no sentido de que nãotêm efeito sobre omovimento das figuras . Em vez disso, se uma placa de pressãofor ocupada por um personagem no final de um turno, ela
+pode disparar um efeito especial especificado no Livro de Cenários, como abrir uma porta ou fazer um monstro aparecer.
+ Destruindo obstáculos: Quando se especifica no Livro de Cenários que um obstáculo tem pontos de vida, ele pode
+ser atacado eserádestruído eremovido do tabuleiro quando seus pontos de vida caírem abaixo de 1. Obstáculos
+com pontos de vida sópodem ser destruídos com dano, enão por outras habilidades dos personagens. Esses
+obstáculos sãoconsiderados inimigos para fins das habilidades etêm iniciativa de 99 para fins de foco de invocação,
+mas sãoimunes atodas as condições negativas .
+ Fichas de auxílio de objetivo ecenário: Fichas de objetivo asão usadas em muitos cenários
+para representar figuras aliadas ou locais de saque. No caso das figuras aliadas, os números nas
+1
+fichas devem ser randomizados quando estas sãocolocadas, com os números determinando
+aordem de ativaçãodas figuras. Fichas de auxílio de cenário bpodem ser colocadas sobre
+a bpeças do mapa como lembrete para casos especiais, como onde os inimigos aparecem ou
+quando ler seções numeradas do Livro de Cenários .
+ Monstros nomeados: Muitas vezes oobjetivo de um cenário é matar um monstro específico, seja este um chefe ou uma
+variante de um monstro regular, como especificado nas regras do cenário. Esses monstros nãosão considerados normais
+ou elite, eassim nãosão afetados por habilidades de personagem que visam apenas monstros normais ou elite.
+ Equações: Algumas propriedades de cenário, como pontos de vida de obstáculos ou monstros nomeados, sãodeterminadas por equações que dependem do nível do cenário edo número de personagens. Nesses casos,
+"N" é usado para denotar onível do cenário e "P" é usado para denotar onúmero de personagens.
+Visão Geral da Campanha
+Existem duas maneiras de jogar Gloomhaven: omodo campanha e omodo casual .
+No modo campanha , os jogadores formam um grupo oficial de personagens etomam parte de diversos cenários
+consecutivos ao longo de múltiplas sessões de jogo. Isso permite que os jogadores sigam uma história enquanto tomam
+decisões eexploram um caminho escolhido por eles mesmos. Um cenário sópode ser jogado em modo campanha se
+todos os pré-requisitos globais econquistas do grupo listados como necessários no Livro de Cenários estiverem ativos
+para ogrupo. Alémdisso, quando um cenário é completado no modo campanha, ele nãopode ser jogado de novo no
+modo campanha por nenhum grupo .
+No modo casual , os jogadores podem jogar qualquer cenário revelado no mapa do mundo, independentemente das
+conquistas ou se ele jáfoi completado no modo campanha. Os jogadores ainda podem ganhar experiência edinheiro,
+saquear peças de tesouro, completar objetivos de batalha efazer progresso para aconclusão das suas missões pessoais, mas
+qualquer texto ou recompensas da história listados no fim do cenário sãodesconsiderados. Um grupo em modo campanha
+pode trocar para modo casual para jogar um cenário que játenha completado, mas é enfaticamente recomendado que ogrupo nãojogue em modo casual um cenário que ainda nãotenha experimentado em modo campanha.
+As regras que se seguem tratam especificam ente de como jogar em modo campanha.
+34
+
+Tabuleiro da Campanha
+Otabuleiro da campanha é usado para registrar oprogresso global do mundo do jogo. Os locais, conquistas eprosperidade registrados no tabuleiro se aplicam globalmente atodos os grupos que estiverem jogando nesse mundo.
+g Conquistas Globais:
+h
+13 14 15 16 17 18
+f 1 2 3 4 5 6 7
+8 9 10 11 12
+do Norte Quartel A Universidade
+O Vazio Distrito dos Floresta Cadavérica
+Viajantes Mercado Novo
+A a Distrito do Leste Quartel
+Distrito das Misto da Moeda Distrito
+B Trombetas b Montanhas Pescoço Escamas Ala das Gloomhaven Praçade
+de Cobre Distrito da Caldeira Velhas Docas Novas Docas
+C c O Mercado
+Alagado
+Ddo Oeste Quartel Costa do Gancho Baíados Mercadores
+E G l o o m h a v e n
+F Floresta da Adaga Rio Parado
+Estrada de Pedra d
+G d Floresta Cadavérica
+H Gloomhaven e
+Capital
+I Baíados Mercadores
+J
+Estrada Leste
+K
+L Rio do Beijo da Serpente
+Adesivo de local
+Mar da Névoa
+M Pântano Duradouro
+N
+Montanhas Vigilantes
+O N
+Prosperidade: 2 3 4 5 6 7 8 9
+i
+O TABULEIRO INCLUI:
+ Um mapa de Gloomhaven a eda área ao redor b . Os círculos numerados no mapa crepresentam
+cenários que podem ser desbloqueados enquanto acampanha é jogada. Quando um cenário é desbloqueado,
+seu adesivo correspondente d é colocado sobre ocírculo numerado (consulte Conclusãodo Cenário na página
+49 para mais detalhes). Quando um cenário desbloqueado é completado no modo campanha, oespaço em
+branco no adesivo e é marcado para indicar isso.
+ Uma grade de referência para omapa f , para facilitar alocalização dos locais do cenário.
+ Um espaçopara registrar as conquistas globais g . Quando uma conquista global é desbloqueada, oadesivo
+correspondente hdeve ser colocado em um dos espaços para adesivo neste espaço (consulte Conquistas na
+página 40 para mais detalhes).
+ Uma trilha de prosperidade i . Quando aprosperidade de Gloomhaven aumenta, um quadrado na trilha
+de prosperidade deve ser marcado para cada ponto de aumento, indo da esquerda para adireita (consulte
+Prosperidade de Gloomhaven na página 48 para mais detalhes). Quanto isso atingir certos limites, onível de
+prosperidade de Gloomhaven aumentará.
+35
+
+Folha do Grupo
+Um grupo de aventureiros é formado quando um novo grupo de jogadores se junta para jogar. Eles documentam
+aformação do novo grupo começando uma nova entrada no bloco de folhas do grupo. As conquistas, reputação elocalização do grupo serãoregistradas nesse bloco de notas.
+Um grupo pode continuar existindo entre cenários esessões de jogo, por quanto tempo os jogadores quiserem.
+Acomposição do grupo vai mudar ao longo do tempo, especialmente conforme os personagens se aposentam enovos personagens sãocriados. Não háproblema com mudanças na composiçãodo grupo, não sóde personagens,
+mas tambémde jogadores. Novos grupos tambémpodem ser formados aqualquer momento, embora eles devam
+ser formados por novos personagens.
+UMA FOLHA DO GRUPO INCLUI:
+ Um espaçopara nomear ogrupo a . e f
+Todo bom grupo deve ter um nome. Folha do Grupo Reputação Modi cador de Preçoda Loja
+Seja criativo.
+a Nome:
+ Um espaçopara registrar olocal atual
+do grupo no cenário. Isso é relevante b Local:
+principalmente para cenários vinculados
+( b , consulte Viajando e Eventos de Estrada c Anotações:
+nas páginas 41 42 para mais detalhes).
+ Um espaçopara anotações c . Se houver
+mais alguma coisa que ogrupo queira
+registrar, isso pode ser feito aqui.
+Nenhum
+ Um espaçopara registrar as conquistas do
+grupo d . Sempre que um grupo vencer
+uma conquista de grupo, ela deve ser d Conquistas:
+anotada aqui (consulte Conquistas na página
+40 para mais detalhes).
+ Uma trilha de reputação e . Um grupo
+ganhará eperderáreputação ao longo
+do tempo por diversas razões, eisso é
+registrado marcando ou apagando seções
+da trilha de reputaçãono bloco de notas
+(consulte Reputaçãona página 42 para mais
+detalhes). À direita da trilha estãovisíveis os
+descontos epenalidades de preçopara alta
+ebaixa reputação f .
+36
+
+Folha do Personagem
+Quando um novo personagem é criado, ojogador deve começar uma nova entrada no bloco de folhas do personagem
+correspondente. Conforme os jogadores avançam em uma campanha, eles precisarãomanter notas sobre quanta experiência,
+ouro, itens, vantagens ecartas de habilidade disponíveis eles têmem seu baralho usando essa folha do personagem.
+UMA FOLHA DO PERSONAGEM INCLUI:
+ Um espaçopara onome do personagem a .
+Todo personagem deve ter um nome. g Vantagens
+Seja criativo. Bruto Inox Remova duas cartas
+a Nome: Substitua uma carta
+ Um espaçopara marcar onível atual do por uma carta b Nível:
+Adicione duas cartas
+personagem b . Conforme os personagens EXP : c Adicione uma carta
+ganham experiência, seu nível vai aumentar Adicione trêscartas
+(consulte Subindo de Nível nas páginas d Anotações de EXP : EMPURRAR 1
+44 45 para mais detalhes). Aexperiência total Adicione duas cartas PERFURAR 3
+necessária estáescrita abaixo de cada nível c . Adicione uma carta
+ATORDOAR
+ Espaços para manter notas detalhadas sobre e Anotações de Ouro: Adicione uma carta DESARMAR euma carta CONFUNDIR
+quanta experiência d eouro e Adicione uma carta
+que um personagem tem. ADICIONAR ALVO
+Adicione uma carta
+f Itens: Escudo 1, Próprio
+ Um espaçopara registrar todos os itens de Ignore efeitos negativos de itens
+eadicione uma carta
+posse do personagem f .
+h Anotações
+ Uma lista de vantagens específicas da : : : i
+: : :
+classe do personagem g . Sempre que um
+personagem ganha uma vantagem (consulte
+Vantagens Adicionais na página 44 para mais
+detalhes), ele marca aquela que quer na lista.
+ Um espaçopara notas adicionais h . Se os
+jogadores quiserem registrar oprogresso de
+outros aspectos do personagem, isso pode
+ser feito aqui. Esse espaçotambém inclui uma
+trilha para marcas de verificação iobtidas
+por objetivos de batalha.
+37
+
+Cartas de Missão Pessoal
+Quando um personagem é criado, ele ou ela recebe duas cartas de missãopessoal aleatórias eescolhe uma para ficar,
+devolvendo aoutra para obaralho de missões pessoais. Amissão pessoal de um personagem é seu motivo principal para
+fazer parte de um grupo.
+UMA CARTA DE MISSÃO PESSOAL INCLUI:
+a Pesquisador de Xorn
+ Uma descriçãotemática da missão a . Mesmo quando criança, vocêpodia sentir ochamado de Xorn.
+Outrora venerado como um
+deus, seu rebanho hámuito jáfoi
+ Os requerimentos específicos para completar amissão destruído edesintegrado. Mas vocêpode ouvir oseu chamado.
+eas recompensas por conseguir isso b . Quando Vocêviajarápara Gloomhaven como ele manda. Vocêencontraráuma missãopessoal é completada, opersonagem se seus restos mortais e olibertará. Apestilência retornará.
+aposenta (consulte Anunciando a Aposentadoria na Complete trêscenários de Cripta . Em seguida, desbloqueie o Porãopágina 48 para mais detalhes). b Nocivo (Cenário 52) e oconclua.
+510
+Abra a Caixa
+Cartas de Tipo de Item Aleatório Botas da Levitação
+Sempre que um "Tipo de Item Aleatório" for listado como
+recompensa quando uma peçade tesouro é saqueada, ojogador
+que asaqueou deve comprar uma carta do baralho de tipos de
+itens aleatórios. Essas cartas sãomuito similares àscartas de item 071
+1 / 2
+normais, mas têm overso azul, mostrado à direita. Quando uma 50
+carta é comprada, ojogador deve encontrar acópia adicional do
+item comprado com omesmo número de referência no baralho Ganhe Voo .
+de itens indisponíveis eadicionar as duas cartas à reserva de
+itens disponíveis da cidade. É possível esgotar obaralho de tipos
+de itens aleatórios. Nesse caso, recompensas de tipo de item 491
+aleatório nãoterão efeito. CPHGH01FR_Random Item Ability Card_back.indd 1 09/01/2019 12:02
+Cartas de Cenário Secundário Aleatório
+Sempre que um "Cenário Secundário Aleatório" for listado 69
+como recompensa quando uma peçade tesouro é saqueada, os
+jogadores que asaquearam devem comprar uma carta no baralho
+de cenários secundários aleatórios. Ocenário comprado é entãodesbloqueado imediatamente eseu adesivo correspondente é
+colocado no mapa da campanha. Acarta de cenário comprada é
+entãoremovida do jogo. É possível esgotar obaralho de cenários
+secundários aleatórios. Nesse caso, recompensas de cenário
+F-8
+secundário aleatório nãoterão efeito. 488
+38
+
+Cartas de Evento de Cidade e Estrada
+Os jogadores terãomuitas oportunidades de encontrar eventos de cidade ede estrada durante uma campanha. Quando
+os jogadores encontram um evento, eles compram acarta do topo do baralho correspondente eleem olado da frente
+a . Note que as cartas de evento têmconteúdo dos dois lados, eque overso bnão deve ser lido atéque afrente seja
+resolvida. Eventos de cidade eeventos de estrada têmarte econteúdo diferente, mas funcionam da mesma forma.
+UMA CARTA DE EVENTO CONTÉM: a b
+f Em meio auma grande folia, vocêsdão tudo de si para montar os alicerces do
+ Uma introduçãotemática do evento c . santuário. Certamente serãofeitas muitas gentilezas curando os doentes eferidos. Mas
+depois de tanto esforço, talvez vocêssejam os
+Isso deve ser lido primeiro. Apósum bom descanso noturno, vocêscomeçam odia primeiros pacientes do lugar.
+cpercebendo uma grande quantidade de
+pôsteres proeminentes por toda acidade. g Percam 1 . Ganhem 1 de reputação.
+Ao ler um, vocêsdescobrem que o Santuário Ganhem 1 de prosperidade.
+ Um ponto de decisão d . Ogrupo todo deve do Grande Carvalho estáiniciando os alicerces para uma nova construçãona zona leste
+de Gloomhaven. Todos sãoencorajados
+escolher entre duas opções, dependendo air ajudar. Este pode ser um importante evento comunitário.
+da sua preferência. Apenas depois que uma
+decisãocoletiva ter sido tomada acarta pode f Vocêsvão para apróspera zona leste da cidade, nãopara ajudar nos alicerces, mas para
+roubar algumas coisas de alguns dos lojistas
+ser virada e oresultado adequado no verso mais tolos que se esquecem de trancar suas mercadorias durante as festividades. Vocêspode ser resolvido. saem com uma boa quantidade de dinheiro eos guardas distraídos nem notaram.
+d Opção A: vãoajudar com os alicerces.
+Opção B: aproveitem aoportunidade para roubar g Cada personagem ganha
+coisas valiosas enquanto as pessoas estãodistraídas. 5 moedas de ouro. Reputação < -4: cada personagem
+ Onúmero do evento e . Esse número será
+05 ganha mais 5 moedas de ouro.
+referenciado no jogo quando os jogadores e hforem instruídos aadicionar eventos Carta de Evento de Cidade
+específicos aos seus respectivos baralhos.
+a b
+f Vocêsaceleram ecorrem omáximo que podem pela vegetaçãorasteira para longe dos sons
+ Descrições das duas opções f . Dependendo ameaçadores. Eles parecem car mais distantes quando vocêstropeçam ecaem em uma espécie
+de qual opção ogrupo escolher, os jogadores Estãosaindo um pouco tarde, de moita cheia de espinhos grudentos. não é mesmo? Oguarda na muralha olha
+Vocêsse levantam evão embora, mas nãodevem ler aescolha correspondente eignorar cpassivamente para vocês. Vocêsresmungam em resposta eseguem seu caminho pelo portãoaberto. antes de terem asua pele perfurada ein amada em vários pontos. Seria melhor
+aoutra. Ninguémvai procurar seus corpos se vocêsnão evitar esta planta no futuro.
+voltarem! oguarda grita enquanto se afastam cada
+vez mais. g Todos os personagens começam o
+Vocêspegaram aestrada muito mais tarde do que cenário ENVENENADOS .
+pretendiam tinha muita coisa acontecendo
+ Oresultado de uma escolha g , que consiste na cidade mas, conforme anoite vai caindo, começam ase sentir con antes para enfrentar
+de um bloco de texto temático seguido pelos qualquer perigo que possa aparecer. f Con antes de que os lobos nãorepresentam uma ameaçamuito grande, vocêsse posicionam
+Eentão vocêscomeçam aouvir os uivos de lobos ese preparam para lutar. Aalcateia chega 
+efeitos de jogo específicos, em negrito. Uma feras cruéis, vorazes e, ajulgar pelos sons, eles faminta eraivosa, surgindo lentamente da
+estãochegando cada vez mais perto. escuridão ecerca oseu grupo.
+escolha pode ter muitos resultados separados, Hámuito mais lobos do que vocêsesperavam,
+ealguns sãodependentes de condições d Opção A: fujam dos uivos procurando um
+mas não osu ciente para derrubá-los.
+lugar seguro. Vocêssofrem uma ou outra mordida, mas conseguem espantá-los.
+específicas (consulte Completando Eventos de Opção B: que venham os lobos.
+Estrada nas páginas 41 42 para mais detalhes). g
+Todos os personagens começam
+01 ocenário com 3 de dano.
+e i
+ Ícones direcionando os jogadores aremover Carta de Evento de Estrada
+acarta de evento do jogo hou devolvê-la
+para ofundo do baralho de evento h icorrespondente idepois que oresultado
+for resolvido.
+Quando acaixa do jogo é aberta e acampanha começa, devem ser embaralhados um baralho de eventos de cidade eum
+baralho de eventos de estrada usando os eventos de cidade ede estrada 01 até 30. Ao longo da campanha, os jogadores
+serãoinstruídos aadicionar ou remover certos eventos desses baralhos. Obaralho de eventos deve ser embaralhado
+quando uma carta é adicionada aele. Note que adicionar uma carta é diferente de devolver uma carta jogada aum
+baralho de eventos. Nesse último caso, acarta é colocada no fundo do baralho eeste não é embaralhado.
+39
+
+Caixas e Envelopes Selados
+Acaixa do jogo inclui diversas caixas eenvelopes selados, cada um deles designado por um símbolo ou letra.
+Em certos momentos, ojogo instruiráos jogadores aabrir um deles. Se ele contiver materiais para uma nova
+classe de personagem, essa classe fica disponível para qualquer um criar um novo personagem. Se houver mais
+conteúdo no envelope, este instruiráos jogadores sobre como usá-lo.
+Os jogadores serãoinstruídos aabrir caixas ou envelopes quando completarem missões pessoais ou atenderem
+condições específicas. Essas condições estãolistadas na página 49.
+Registros da Cidade
+Acaixa do jogo tambéminclui um pequeno livro selado intitulado "Registros da Cidade".
+Os jogadores sãoinstruídos aabrir esse livro quando oprimeiro personagem se aposentar, enesse momento eles devem começar aler olivro apartir do início. Em certos pontos do livro,
+os jogadores serãoinstruídos aparar de ler atéque certas condições sejam atendidas.
+Conquistas
+Osistema de conquistas é aprincipal maneira dos jogadores registrarem mudanças importantes no mundo e aque
+cenários um grupo em particular tem acesso enquanto jogam omodo campanha. Existem dois tipos de conquistas:
+conquistas globais econquistas de grupo .
+Conquistas globais afetam todo omundo do jogo, independentemente de qual grupo estájogando. Conquistas globais
+sãoregistradas com adesivos ao longo da parte de cima do mapa do mundo a . Algumas conquistas globais têmum
+tipo específico (listado depois da conquista no formato "Tipo: Conquista", por ex., Governo da Cidade: Militarista").
+Apenas uma conquista global de cada tipo pode estar ativa por vez. Se uma conquista global for recebida e jáhouver
+uma conquista do mesmo tipo ativa, aconquista anterior é substituída e onovo adesivo é colocado sobre oanterior.
+É possível ter múltiplas instâncias de uma única conquista global, desde que elas nãotenham um tipo específico.
+a
+Folha do Grupo Reputação Preçoda Loja Modi cador de
+Nome:
+Local:
+Anotações:
+Nenhum
+Conquistas:
+Conquistas de grupo sãovinculadas aum grupo específico esão usadas
+principalmente para registrar quais cenários estãodisponíveis para esse
+grupo jogar no modo campanha.
+40
+
+Jogando uma Campanha
+Viagem e Eventos de Estrada
+Depois de qualquer cenário, tenha ele terminado em sucesso ou fracasso, os jogadores têm aopção de retornar a
+Gloomhaven ou viajar imediatamente para um novo cenário.
+Caso os jogadores viajem imediatamente para um novo cenário, eles devem completar um evento de estrada antes de
+começar onovo cenário, amenos que estejam jogando omesmo cenário, que onovo cenário esteja vinculado ao cenário
+anterior ou que estejam jogando em modo casual . Os cenários que estãovinculados aoutro cenário no Livro de Cenários
+estãolistados na entrada desse cenário, no canto superior direito da página a . Se os dois cenários estiverem vinculados ,
+os jogadores podem começar imediatamente onovo cenário sem completar um evento de estrada.
+#
+1 G-10 Colina Negra a Vínculos: Covil na Colina 2
+Requisitos: Nenhum
+Se os jogadores retornarem a Gloomhaven, quando terminarem seus Objetivo: Matem todos os inimigos negócios na cidade (consulte Visitando
+Gloomhaven nas páginas 42 48 para mais detalhes) ogrupo ainda teráque viajar para um novo cenário ecompletar
+um evento de estrada, Introdução: amenos que onovo cenário esteja vinculado a Gloomhaven ou esteja sendo jogado em modo Conclusão: Novo local:
+casual . Esse vínculo tambémserálistado na entrada do cenário no Livro de Cenários. É bem fácil encontrar acolina uma Com oúltimo bandido morto, vocêsparam
+viagem rápida alémdo Portãodo Mercado para respirar por um momento epara se Covil na Colina 2 (G-11)
+Novo evocês aveem destacada contra aprepararem para as visões de cadáveres
+Exemplo: borda da Floresta Cadavérica, parecendo um Apósconcluir ocenário Colina Negra vivos rasgando sua carne. Seu alvo nãoestá , ogrupo desbloqueia ocenário Covil na Colina Conquista de Grupo: . Esses dois cenários sãovinculados rato sob um tapete. Quando se aproximam, , entãoeles podem viajar para o Covil na Colina sem completar um evento de estrada. Em vez disso, eles entre os mortos, evocês tremem ao pensar
+vocêspodem ver que omonte é feito de terra nos horrores que esperam por vocêsnas Primeiros Passos
+decidem voltar para negra. Aentrada pequena erecoberta de Gloomhaven para gastar odinheiro que conseguiram. Agora, quando viajarem para o Covil na catacumbas abaixo. 2
+Colina, eles devem completar um evento de estrada, porque o Covil na Colina nãoestávinculado a Gloomhaven. mato tem uma escadaria de pedra que leva
+para aescuridão abaixo.
+COMPLETANDO EVENTOS DE ESTRADA Conforme descem, vocêsnotam com
+gratidãouma luz emanando do fundo.
+Infelizmente, aluz é acompanhada pelo fedor
+Para completar um evento de estrada, os jogadores compram uma única carta do baralho de eventos de estrada einconfundível da morte. Quando chegam ao
+leem otexto da frente. Depois desse texto, sãodadas duas opções, eos jogadores devem concordar em uma única mdas escadas, vocês cam imaginando que
+tipo de ladrões acamparia em um lugar tãoopção antes horrível. Vocêsencontram aresposta um de virar acarta eler oresultado correspondente. Depois que oresultado for lido, aescolha nãopode
+ser mudada bando de cortadores de gargantas que não eos jogadores devem ganhar ou perder oque quer que oresultado diga.
+parece ter gostado da sua apariçãosúbita.
+Um dos bandidos no fundo corresponde à
+Dependendo da composição ereputação do grupo, uma única descriçãoda sua presa. opção (Aou B) pode ter muitos resultados diferentes.
+Uma opçãodeve ser lida de cima para baixo, resolvendo todos os resultados que se aplicam ao grupo.
+ Cuidem desses infelizes. ele diz, saindo da 1
+Um resultado pode ser precedido por uma das seguintes condições: sala. Vocêsmal conseguem ver asilhueta dele
+enquanto ele recua por um corredor epor
+uma porta à esquerda. : vocêsrapidamente identi cam araiz do
+ Um ícone de classe. Desde que um dos ícones de classe listados corresponda problema alguns os desencapados na cozinha eos trocam rapidamente. Odono do bar parece
+ Bem, ao ícone de classe de um membro atual do grupo, oresultado é aplicado. não é todo dia que temos gente ter cado muito impressionado com oseu trabalho
+estúpida obastante para vir entregar suas econcede uma rodada grátis para todo mundo em
+riquezas pra gente, ri um dos bandidos 07
+nome do seu grupo. REPUTAÇÃO > 9: vocêsvão até oarmazém e
+ Uma faixa de reputação. Se areputação do grupo estiver dentro da faixa Ganhem 2 de reputação. acompanham em silêncio um número de caixas
+maiores, desembainhando uma espada pesadas serem carregadas em uma carroça.
+enferrujada. Vamos matar vocêsagora . designada, oresultado é aplicado. CASO CONTRÁRIO: vocêsmexem aqui eali Vocêsentão escoltam acarroça até o Portão Oeste. : vocêsrapidamente identi cam araiz do magnanimamente por um tempo, atéconcluírem Ninguémtentou roubar nada evocês foram bem pagos.
+problema alguns os desencapados na cozinha
+ Uma quantidade de ouro coletiva. Se, coletivamente, ogrupo tiver uma PAGUEM 10 MOEDAS DE OURO
+que nãofazem amenor ideia do que estãofazendo. Ganhem 10 moedas de ouro eos trocam rapidamente. Odono do bar parece
+Vocês é que acham graça. Se tivessem alguma COLETIVAMENTE: vocêsentregam oouro e Odono do bar parece estar decepcionado echama ter cado muito impressionado com oseu trabalho
+pegam opedaço de lixo. Em meio àsmanchas um engenhoqueiro de verdade.
+coletivamente.
+coisa de valor, provavelmente nãoestariam econcede uma rodada grátis para todo mundo em
+aqui embaixo para começar. quantidade de ouro igual ou maior que aindicada, esse ouro é perdido marrons preocupantes, vocêsveem um monte Sem efeito. CASO CONTRÁRIO: vocêsvão até oarmazém esão nome do seu grupo.
+e oresultado é aplicado. Mapas: de riscos sem sentido, provavelmente feitos imediatamente atacados por um grupo de ladrões. Contudo, eles nãosão páreo para sua maestria esão Ganhem 2 de reputação.
+por ratos einsetos. En m... Algumas vezes
+1 L1a aaposta não dáresultados. facilmente derrotados. Greymane lhes agradece. : aescuridão dáaos menos CASO CONTRÁRIO: vocêsmexem aqui eali
+ Aexpressão "caso contrário". Se nenhum dos resultados anteriores foi G1b Cada personagem ganha 5 de experiência. escrupulosos entre vocêsuma boa chance de praticar magnanimamente por um tempo, atéconcluírem Sem efeito. que nãofazem amenor ideia do que estãofazendo.
+Abrindo aporta com um chute, vocêsse aplicado, este resultado é aplicado em seu lugar. I1b seu ofício. Em questãode minutos, suas bolsas de
+Ganhem 10 moedas de ouro coletivamente. Odono do bar parece estar decepcionado echama
+CASO CONTRÁRIO: Ah! Vocêsestão sem moedas estãomuito mais pesadas. um engenhoqueiro de verdade.
+veem face aface com oporquêdesses dinheiro. Voltem quando arranjarem algum! Ganhem 10 moedas de ouro coletivamente. Sem efeito.
+Se oresultado nãotiver uma condição, oresultado é aplicado. bandidos terem escolhido esse buraco em Sem efeito. particular para fazer seu ninho: ossadas CASO CONTRÁRIO: vocêstentam esvaziar algumas Esta é sua noite de folga evocês vãoaproveitá-la
+animadas abominações profanas de poder bolsas, mas, mesmo no escuro, percebem que essa tarefa bebendo, nãoprotegendo um lorde esnobe. vai alémdo que vocêssabem fazer. Um cliente segura : aescuridão dáaos menos
+necromântico. Pela manhã, vocêsouvem as notícias de que 41 sua mãoquando vocêtentava revistar obolso dele. Ele escrupulosos entre vocêsuma boa chance de praticar
+um carregamento de minerais raros que iam começa agritar evocês fogem omais rápido possível. seu ofício. Em questãode minutos, suas bolsas de
+Não hánada mais afazer alémde colocá-los Vocêsriem emandam o Vermling embora. para acapital foi roubado durante anoite.
+Vocêssempre reconhecem um trambiqueiro As pessoas estãodizendo que isso afetará Percam 1 de reputação.
+moedas estãomuito mais pesadas.
+para descansar junto com oresto dessa assim que olham para ele. Eaquele pedaçodrasticamente aeconomia da cidade. Ganhem 10 moedas de ouro coletivamente.
+raléincômoda. de lixo era só... imundo. CASO CONTRÁRIO: vocêstentam esvaziar algumas
+Percam 1 de prosperidade. bolsas, mas, mesmo no escuro, percebem que essa tarefa
+Sem efeito. vai alémdo que vocêssabem fazer. Um cliente segura sua mãoquando vocêtentava revistar obolso dele. Ele
+começa agritar evocês fogem omais rápido possível.
+Percam 1 de reputação.
+Guarda Arqueira Ossos Peçade Armadilha Mesa (x2)
+Bandido Bandida Vivos Tesouro (x1) de Dano (x2)
+3
+
+Recompensas ou penalidades "coletivas" sãodistribuídas entre ogrupo, erecompensas ou penalidades especificadas por
+"cada" sãoaplicadas individualmente acada personagem no grupo. Se um jogador for instruído aperder alguma coisa
+(dinheiro, marcas de verificação, etc.), mas nãopuder fazê-lo porque nãotem uma quantidade suficiente do que quer que
+deva perder, ele perde quanto puder econtinua aresolver oevento. Um personagem nunca pode perder uma marca de
+verificaçãose isso ofizer perder uma vantagem, ficar com uma quantidade negativa de dinheiro ou cair abaixo da experiência
+mínima requerida para seu nível atual, e aprosperidade da cidade nunca pode cair abaixo do mínimo para seu nível atual.
+REPUTAÇÃO
+Areputação estávinculada aum grupo específico e é registrada na folha do grupo. Sempre que um novo grupo é
+formado, ele começacom reputação 0 . Ogrupo ganha eperde reputaçãodevido àsconsequências de eventos ou
+completando certos cenários. Um grupo pode ter uma reputaçãomáxima de 20 euma reputaçãomínima de -20.
+Areputação de um grupo tem diversas implicações:
+ Muitos eventos têmconsequências que sãoaplicadas apenas se ogrupo atender requerimentos de reputaçãoespecíficos.
+ Quando compram itens, os jogadores modificam opreço com base em sua reputação. Eles recebem um
+desconto no preçoquando têmreputação mais alta eum aumento no preçoquando têmreputação mais baixa.
+Essas modificações de preçosão descritas ao lado da trilha de reputaçãona folha do grupo.
+ Certos envelopes selados sãoabertos quando um grupo atinge valores específicos positivos ou negativos
+de reputação.
+Visitando Gloomhaven
+Sempre que um grupo retornar a Gloomhaven, os jogadores podem realizar uma variedade de atividades: criar novos
+personagens , completar eventos de cidade , comprar evender itens , subir onível do seu personagem , doar para
+osantuário , melhorar cartas de habilidade eanunciar aaposentadoria de um personagem . Uma nova visita a
+Gloomhaven pode ser disparada depois de cada cenário jogado no modo campanha.
+CRIANDO NOVOS PERSONAGENS
+Oprimeiro passo na história de todo personagem é sua criação. Os jogadores criarãonovos personagens quando
+começam ajogar pela primeira vez, quando aposentam um velho personagem equerem continuar jogando ou,
+basicamente, sempre que quiserem tentar algo diferente. Quando acaixa é aberta pela primeira vez, as seis classes
+aseguir estãodisponíveis para jogar: Bruto , Engenhoqueiro , Tecelã Arcana , Malandra , Coraçãode
+Pedra e Ladra de Mentes .
+Quando um jogador cria um novo personagem, ele ganha acesso ao tabuleiro desse personagem e aum baralho
+de cartas de habilidade nível 1 e "X". Ojogador deve criar uma nova entrada no bloco de folhas do personagem da
+classe correspondente etambém comprar duas cartas de missãopessoal aleatórias, escolhendo uma para manter eembaralhando aoutra de volta no baralho.
+Ojogador pode começar um personagem em qualquer nível igual ou menor que onível de prosperidade da cidade
+(consulte Prosperidade de Gloomhaven na página 48 para mais detalhes). Se ojogador começar um personagem acima
+do Nível 1, ele deve realizar em sequência todos os passos descritos na página 44 para cada aumento de nível, incluindo
+onível inicial que escolheu. Alémdisso, opersonagem recém-criado recebe uma quantidade de ouro igual a 15x(N+1),
+em que N é seu nível inicial. Opersonagem começacom uma quantidade de experiência igual ao mínimo requerido para
+seu nível (onúmero listado abaixo do nível na folha do personagem).
+42
+
+COMPLETANDO EVENTOS DE CIDADE
+Uma vez em cada visita a Gloomhaven, ogrupo pode completar um evento de cidade. Os eventos de cidade sãofuncionalmente iguais aos eventos de estrada, mas sãocomprados no baralho de eventos de cidade egeralmente têmresultados melhores que os eventos de estrada.
+Poçãode Cura Menor
+COMPRANDO E VENDENDO ITENS
+Quando estiverem em Gloomhaven, os personagens têm aoportunidade de comprar cartas de item gastando oouro que
+conseguiram nos cenários. Alémdisso, os jogadores tambémpodem vender qualquer item pela metade do preçolistado na carta 012 2 / 4 10
+de item (arredondado para baixo). Quando um item é vendido, ele 9 064 070
+volta para areserva disponível da cidade e opersonagem recebe 8 057 063 Durante seu turno,
+7 050 056 façauma açãode
+ovalor calculado em ouro. Os jogadores podem ter tantos itens 6 043 049 Curar 3, Próprio .
+quanto possam pagar, mas sãolimitados em quantos itens podem 5 036 042
+equipar (consulte Cartas de Item na página 8 para mais detalhes). 4 029 035
+3 022 028 771
+Os jogadores nãopodem trocar dinheiro ou itens. 2 015 021
+1 001 014
+Quando acaixa do jogo é aberta pela primeira vez e acampanha começa, areserva disponível da cidade deve ser
+formada por todas as cópias dos itens 001 a 014. No decorrer da campanha, muitos outros itens serãoadicionados à
+reserva disponível da cidade com base nas seguintes condições:
+ Sempre que um tipo de item for recebido de um cenário ou evento, todas as Prosp. Cartas de Item
+cópias dessa carta de item sãoadicionadas à reserva disponível da cidade.
+ Novos itens ficarãodisponíveis na reserva conforme acidade ganha níveis
+de prosperidade (consulte Prosperidade de Gloomhaven na página 48 para
+mais detalhes). Alista de quais itens sãodisponibilizados em cada nível de
+prosperidade pode ser encontrada à direita.
+ Por último, quando um personagem se aposenta, todas as suas cartas de item
+voltam para oestoque da loja.
+Para qualquer grupo, onúmero de itens disponíveis para compra é limitado por quantas cópias da carta de item existem.
+Nenhum personagem pode ter duplicatas do mesmo item. Se um grupo diferente jogar com personagens diferentes,
+considera-se que os itens de posse de personagens que nãoestejam sendo usados estãona reserva disponível
+da cidade epodem ser comprados. Os jogadores devem sempre registrar quais itens possuem nas suas folhas do
+personagem, caso as cartas sejam movidas por outros grupos.
+43
+
+SUBINDO DE NÍVEL
+Quando um personagem ganha aquantidade de experiência listada na tabela à
+direita, ele deve subir de nível. Só é possível subir de nível na cidade . Nível Experiência
+Quando um personagem atinge um novo nível, adicione uma nova carta à sua reserva
+de cartas ativas. Acarta selecionada deve ser da classe do personagem eter nível
+igual ou menor que onovo nível do personagem .
+Alémdisso, quando opersonagem subir de nível, ojogador deve marcar uma das
+caixas de vantagem do lado direito da folha do personagem. Isso indica aevolução
+Ativa
+do baralho de modificadores de ataque do personagem. Aplique os bônus da caixa
+10 12 14 16 18 20 22 24 26 Perdida
+de vantagem marcada ao baralho de modificadores do personagem usando obaralho
+1 2 3 4 5 6 7 8 9
+de cartas de modificador disponíveis da classe. Múltiplas caixas ao lado de uma Condições 10
+vantagem indicam que essa vantagem pode ser recebida múltiplas vezes ao custo de Descarte
+uma vantagem cada. Embaralhar os baralhos de ataque emonstro quando aplicável. Vantagens
+rodada: erecuperar oresto.
+Fim da Bruto Inox Descanso curto opcional: perder uma carta aleatória do descarte
+Começoda Rodada: A B
+Escolha um caminho Jogar 2 cartas Descanso longo Reduzir aforça dos elementos.
+Remova duas cartas
+Exemplo: o Bruto marca "Substituir uma carta monstros: Depois mover para maximizar oataque no foco.
+Aou B Revelar ações dos monstros, agir na ordem de iniciativa [ ].
+por uma
+Ações dos Focar no mais próximo, menor iniciativa.
+1 2
+Primeiro os elites, depois os normais em ordem numérica ascendente.
+carta ", entãoremove uma carta do seu baralho de Iniciativa [ ]:
+A Primeira carta jogada Substitua uma carta B
+Nome: em qualquer ordem.
+de baixo da outra carta erenovar itens gastos.
+99
+por uma carta
+modificadores de ataque eadiciona uma carta de uma carta e ahabilidade (tirada resto, Curar (próprio) 2 descarte erecuperar o
+No turno: Fazer ahabilidade de cima No turno: Fazer ahabilidade de cima
+Perder uma carta do
+Perder uma carta do
+do baralho de modificadores do Bruto) em seu lugar. Nível: de uma carta e ahabilidade Adicione duas cartas descarte erecuperar o
+Iniciativa [ ]:
+EXP : A
+Primeira carta jogada B 99 de baixo da outra carta resto, Curar (próprio) 2 Ícone do
+Aou B Revelar ações dos monstros, agir na ordem de iniciativa [ ]. em qualquer ordem. erenovar itens gastos. Adicione uma carta
+Escolha um caminho Baralho do Bruto
+Começoda Rodada: A Jogar 2 cartas Ações dos B Descanso longo Primeiro os elites, depois os normais em ordem numérica ascendente.
+Focar no mais próximo, menor iniciativa. Adicione trêscartas
+Descarte monstros: 1 2
+Por último, subir de nível tambémaumenta ototal de pontos de vida do personagem Anotações de EXP : 9 Depois mover para maximizar oataque no foco. 10 500 EMPURRAR 1 a , conforme indicado
+em seu tabuleiro de personagem. Subir de nível nunca muda otamanho máximo da mãode um personagem. 8 420 Fim da 7 Reduzir aforça dos elementos. 345
+Adicione duas cartas Perdida
+Esse número é fixo para cada classe. Ativa rodada: 6 Descanso curto opcional: perder uma carta aleatória do descarte erecuperar oresto. 275
+5 PERFURAR 3 Embaralhar os baralhos de ataque emonstro quando aplicável. 210
+4 150
+3 95 Adicione uma carta
+2 45 ATORDOAR
+Condições 1 0 Anotações de Ouro: Adicione uma carta DESARMAR
+1 2 3 euma carta CONFUNDIR 4 5 6 7 8 9
+a
+10 12 14 16 Adicione uma carta 18 20 22 24 26 Vantagens
+Bruto Inox
+ADICIONAR ALVO Remova duas cartas
+Nome: Substitua uma carta
+Adicione uma carta por uma carta
+Nível:
+Escudo 1, Próprio Adicione duas cartas
+Itens: EXP : Adicione uma carta
+VANTAGENS ADICIONAIS Ignore efeitos negativos de itens Adicione trêscartas Anotações de EXP
+eadicione uma carta : EMPURRAR 1
+Adicione duas cartas
+Sempre que um personagem completar com sucesso uma carta de PERFURAR 3
+objetivo de batalha no final de um cenário, ele recebe um número Anotações Adicione uma carta ATORDOAR
+de marcas de verificação, registradas na área específica da seçãode Anotações de Ouro: : : : Adicione uma carta DESARMAR
+notas da sua folha de personagem. Acada trêsmarcas de verificação Preguiçoso euma carta CONFUNDIR : : :
+que um personagem ganha, ele imediatamente ganha uma Adicione uma carta Ganhe 7 ou ADICIONAR ALVO
+vantagem adicional na sua folha de personagem eaplica seus efeitos menos pontos
+de experiência Adicione uma carta
+ao seu baralho de modificadores de ataque. Quaisquer marcas Itens: durante ocenário. Escudo 1, Próprio Ignore efeitos negativos de itens
+de verificaçãode um objetivo de batalha que sobrem apósuma eadicione uma carta
+vantagem ser adquirida sãoaplicadas para apróxima vantagem. Anotações
+Um personagem pode conseguir um total de seis vantagens 459 : : :
+adicionais dessa maneira. : : :
+44
+
+CONSTRUINDO UMA MÃO DE CARTAS
+Quando estiverem jogando uma classe pela primeira vez, é recomendado que os jogadores usem uma mãocomposta
+inteiramente por cartas Nível 1 (indicado por um 1 abaixo do título). Entretanto, todos os personagens tambémtêm acesso atrês cartas X . Essas tipicamente sãomais complexas esituacionais do que as cartas Nível 1. Quando ojogador estiver familiarizado com as habilidades básicas da classe, ele deve considerar incorporar uma ou mais cartas
+X à sua mão, removendo um número igual de cartas Nível 1 para obedecer ao limite da mão.
+Conforme os personagens sobem de nível, cartas de habilidade de nível maior também
+Ativa
+ficarãodisponíveis. Embora os jogadores tenham acesso amais cartas, onúmero Perdida
+máximo de cartas que podem levar para abatalha (limite da mão) permanece igual. 10
+Portanto, no começode um cenário, os jogadores devem Descarte selecionar um número de
+cartas na reserva de cartas disponíveis do personagem igual ao limite da mãodo Começoda Rodada: A
+Escolha um caminho Jogar 2 cartas B Descanso longo
+personagem . Essas cartas formarão amão do personagem, eapenas cartas na mãodo Aou B Revelar ações dos monstros, agir na ordem de iniciativa [ ].
+Iniciativa [ ]: A
+Limite da Mãojogador podem ser usadas durante um cenário. Primeira carta jogada Bdo Personagem 99
+No turno: Fazer ahabilidade de cima Perder uma carta do
+de uma carta e ahabilidade descarte erecuperar ode baixo da outra carta resto, Curar (próprio) 2
+ESCALONANDO CENÁRIOS em qualquer ordem.
+erenovar itens gastos.
+Ações dos Primeiro os elites, depois os normais em ordem numérica ascendente.
+monstros: Focar no mais próximo, menor iniciativa. Depois mover para maximizar oataque no foco. 1 2
+Conforme os personagens sobem de nível, onível recomendado do cenário tambémaumentará, conforme discutido
+Fim da Reduzir aforça dos elementos.
+na página 15. Isso aumentaráos níveis dos monstros, odano das armadilhas, oouro recebido de fichas de dinheiro e arodada: Descanso curto opcional: perder uma carta aleatória do descarte erecuperar oresto.
+experiência por completar ocenário. Embaralhar os baralhos de ataque emonstro quando aplicável.
+Condições
+1 2 3 4 5 6 7 8 9
+10 12 14 16 18 20 22 24 26
+DOANDO PARA O SANTUÁRIO
+Uma vez por visita a Gloomhaven, cada jogador pode doar 10 de ouro para o Santuário do Grande Carvalho, um templo
+ehospital na cidade. Fazer isso permite ao jogador que fez adoação adicionar duas cartas de modificador de ataque
+BÊNÇÃOao seu baralho de modificadores de ataque para opróximo cenário.
+MELHORANDO CARTAS DE HABILIDADE Atropelar
+Quando os jogadores tiverem completado aconquista global "O Poder da Melhoria", eles podem gastar ouro quando 1
+visitarem Gloomhaven para aumentar opoder das suas cartas de habilidade. Para fazer isso, ojogador coloca oadesivo
+desejado das folhas de adesivos de melhoria em um espaçodesignado ade uma carta de habilidade na reserva de
+cartas ativas do personagem. Esse adesivo denota uma melhoria permanente da habilidade.
+Ataque 3 a
+PERFURAR 2
+Cartas de habilidade podem ser melhoradas de diversas maneiras, cada uma custando um valor específico em ouro.
+Esse custo deve ser pago pelo personagem cuja carta de habilidade estásendo melhorada.
+2
+72
+2 45
+Mover 4
+Salto
+Ataque 2
+Vise todos os inimigos atravessados
+2
+001
+
+Mina de Proximidade
+1
+Crie uma armadilha 6 de dano
+em um hexágono vazio adjacente.
+Ganhe 2 quando aarmadilha for Atropelar
+disparada por um inimigo.
+Cada tipo de adesivo de melhoria tem uma funçãodiferente etem restrições sobre onde pode ser colocado. "Habilidade 1 Arremesso de Facas
+da linha principal" se refere à habilidade escrita em fonte grande (ao contrário dos modificadores escritos em uma fonte
+2 1 menor abaixo da linha principal):
+2 Engenhoca Inofensiva 62 Ataque 3
+Pode ser colocado em qualquer linha de
+PERFURAR 2 Ataque 2 1
+habilidade ou linha de atributo básico de Alcance 3
+criatura invocada com um valor numérico. Invocar Chamariz Alvos 2
+Esse valor aumenta em 1. Canivete Venenoso Estrela Congelante Mover 4 : 6
+1 : 2 2
+1
+: - 1 : -
+2 72
+Pode ser colocado em qualquer linha de 2
+Ataque 2 Mover 4 habilidade principal que vise os inimigos.
+2 Ataque 3 Atropelar
+2 10 030
+Vise todos os inimigos adjacentes Salto
+Acondição especificada é aplicada atodos
+2 IMOBILIZAR - VENENO - 1 os alvos da habilidade.
+Ataque 2
+2 Vise todos os inimigos atravessados : + 1 ao Ataque 74 1
+Pode ser colocado em qualquer linha de Dentro da Noite Saquear 2
+2
+habilidade principal que afete os aliados ou Parede da Ruína Ataque 3 2 1 2
+vocêmesmo. Uma habilidade "Mover" não PERFURAR 2 Curar 2
+2 2 60 21
+X 001
+conta como uma habilidade que afeta você Alcance 3
+Retaliar 2 094
+mesmo. Acondição especificada é aplicada Saquear 1 Próprio
+atodos os alvos da habilidade. A ição Obediente Curar 4
+2 Escudo 2
+Mover 5 Alcance 4 031 2 Próprio 72 1
+Pode ser colocado sobre qualquer linha de
+habilidade "Mover". Omovimento agora é Ataque 2 Mover 4
+2
+considerado um salto. 2 Salto
+Adicione +1 ao Ataque para cada
+2 2 condiçãonegativa no alvo Ataque 2 14 064 093
+Pode ser colocado sobre qualquer linha de 2 Vise todos os inimigos atravessados 20
+habilidade principal. Oelemento é criado 1
+quando ahabilidade é usada. No caso de um , 2 Adicione +1 ao Ataque em todos INVISÍVEL -
+Avalanche
+ojogador escolhe oelemento normalmente. 2 os seus ataques nesta rodada. 001 Próprio
+48 1 2
+Force um inimigo dentro do
+Pode ser colocado para aumentar a Ataque 4 Alcance 5 afazer um
+representaçãográfica de um ataque de área. 147
+Onovo hexágono se torna um alvo adicional : +1 ao Ataque ,
+Ataque 1 2 013
+do ataque. Alcance + 0
+1
+visando outro inimigo com
+Ocusto base associado aqualquer melhoria depende do adesivo ede qual habilidade oadesivo estámelhorando. vocêcontrolando aação.
+Dobre ocusto base de uma melhoria (que nãoseja um hexágono de ataque) se ela for aplicada auma habilidade que 2 146
+vise múltiplas figuras. Custos adicionais sãosomados com base no nível da carta de habilidade e onúmero de adesivos 2 75
+de melhoria colocados anteriormente na mesma ação .
+Crie dois obstáculos de um hexágono
+Onúmero total de cartas melhoradas no baralho de habilidades de uma classe deve ser em hexágonos vazios adjacentes avocê. igual ou menor que onível
+de prosperidade da cidade. Uma vez colocados, os adesivos de melhoria nunca podem ser removidos. As melhorias
+persistem em todas as instâncias de uma classe de personagem, mesmo depois da aposentadoria.
+118
+46
+
+Nível da Carta
+Custo Base da Melhoria Custo Base de Outros Efeitos
+de Habilidade
+VENENO 75o
+FERIMENTO 75o
+3 + 225o
+CONFUNDIR 50o
+2 + 150o
+IMOBILIZAR 1 + 75o 100o
+PV 50o
+0 + 0o
+Alcance 50o
+DESARMAR 150o
+Ataque 100o
+Mover 100o MALDIÇÃO 9 + 200o 75o
+8 + 175o
+Alvo 50o FORTALECER 50o
+7 + 150o
+Curar (Para criaturas 30o
+Retaliar invocadas) 100o 6 + 125o BÊNÇÃO 50o
+PERFURAR 30o 5 + 100o
+PUXAR 30o
+Salto 4 + 75o 50o
+EMPURRAR 30o
+Número de Melhorias
+Escudo 100o Elemento 3 + 50o
+100o Anteriores
+Alcance 30o específico
+2 + 25o
+Ataque 50o
+Mover 30o Qualquer elemento 1 + 0o 150o
+Dobre ocusto base para qualquer habilidade
+com múltiplos alvos.
+200o dividido pelo número de
+Atacar Hexágono hexágonos visados atualmente
+pelo ataque
+Força Bruta
+b 3 Exemplo: o Bruto quer melhorar aação de cima da sua carta de habilidade com
+aum +1 no ataque a . Ocusto base disso é 50 de ouro, mas é dobrado porque
+Ataque 2 oataque visa múltiplos inimigos. Alémdisso, essa é uma carta de habilidade
+CONFUNDIR - nível 3 b , entãosão adicionados mais 50 de ouro, totalizando 150 de ouro.
+1 c Depois disso, o Bruto quer adicionar um novo hexágono de ataque à ação
+c . Isso normalmente custaria 66 de ouro (200 de ouro dividido pelos três
+2 hexágonos existentes, arredondado para baixo), mas, novamente, 50 de ouro
+2 51
+sãoadicionados porque onível da carta é 3, eagora sãoadicionados mais 75
+Mover 2
+de ouro porque aação jáfoi melhorada uma vez, totalizando 191 de ouro.
+Escudo 1
+Próprio
+017
+47
+
+ANUNCIANDO A APOSENTADORIA
+Se um personagem cumprir as condições da sua missãopessoal eestiver visitando Gloomhaven, esse personagem deve
+anunciar sua aposentadoria. Ojogador pode realizar quaisquer outras atividades da cidade antes disso, mas ele ou ela
+nãopode mais jogar novos cenários usando um personagem que completou sua missãopessoal. Opersonagem realizou
+seus sonhos enão tem mais motivaçãopara ir explorar ruínas cheias de monstros. Todos os materiais do personagem
+sãodevolvidos para acaixa, quaisquer itens que ele tivesse sãodevolvidos para areserva disponível da cidade etodo oseu dinheiro é perdido. Alémdisso, acidade ganha 1 de prosperidade.
+Completar as missões pessoais sempre desbloqueia novo conteúdo para ojogo. Elas permitem que ojogador abra uma Conquistas
+caixa ou envelope selados, oque geralmente desbloqueia uma nova classe de personagem. Sempre que os jogadores Globais:
+forem instruídos aabrir uma caixa ou envelope que játenha sido aberto devido aalguma condiçãoanterior, um novo
+tipo de item aleatório eum cenário secundário aleatório sãodesbloqueados em vez disso (consulte apágina 38 para
+mais detalhes). Quando uma missãopessoal é completada, acarta de missãopessoal é removida do jogo. 18
+Sempre que um jogador individual aposenta um personagem, esse jogador tambémganha uma vantagem extra para 11
+12 13 14 15 16
+17
+todos os personagens que criar no futuro. Esse efeito é cumulativo, entãoquando um jogador aposenta seu segundo 1
+2 3 4 5 6
+7 8 9 10
+do Norte Quartel
+A Universidade O Vazio Floresta Cadavérica Distrito dos
+Viajantes Mercado Novo
+personagem, seu próximo personagem vai receber duas vantagens adicionais. Embora esse efeito seja aplicado aos A
+Distrito Quartel
+jogadores, se um jogador estiver controlando múltiplos personagens ao mesmo tempo em uma campanha (por ex., Misto
+Distrito do Leste
+Distrito das da Moeda Trombetas
+em uma partida solo), ele considera cada linhagem de personagens que controlar como se pertencessem ajogadores B Escamas
+Ala das Gloomhaven Praçade
+Montanhas Pescoçodiferentes no que diz respeito aesse bônus. de Cobre
+Distrito da Caldeira Velhas Docas Novas Docas
+C
+Quando uma classe de personagem específica se aposenta pela primeira vez, normalmente sãoadicionados novos O Mercado Alagado
+eventos de cidade ede estrada aos baralhos de eventos. Onúmero de referência destas estáescrito no verso do Ddo Oeste Quartel Costa do
+Gancho Baíados Mercadores
+tabuleiro de personagem, embaixo e à direita (onúmero mais à direita) . Alémdisso, sempre que uma nova classe de
+personagem é Edesbloqueada por aposentadoria ou por outro motivo, novos eventos de estrada ede cidade também G l o o m h a v e nsão adicionados aos baralhos. Esse número de referência estáescrito no verso do tabuleiro de personagem embaixo e à
+F Floresta da Adaga Rio Parado
+direita (onúmero mais à esquerda) . Cada número de referência se aplica tanto ao baralho de eventos de cidade quanto Estrada de Pedra
+ao de eventos de estrada. G Floresta Cadavérica
+Quando opersonagem de um jogador se aposenta, ele pode escolher um novo personagem para jogar, comprar duas
+novas cartas de missãopessoal, escolher uma edescartar aoutra. Os jogadores podem usar amesma classe para seu H Gloomhaven
+Capital
+novo personagem, mas completar missões pessoais geralmente desbloqueia uma nova classe, encorajando os jogadores I
+aexplorar novos estilos de jogo ao longo da campanha. Novos personagens podem começar em qualquer nível igual ou Baíados Mercadores
+menor que onível de prosperidade atual da cidade. J
+Estrada Leste
+É possível ficar sem cartas de missãopessoal disponíveis. Se nãohouver cartas de missãopessoal quando um jogador Kcriar um novo personagem, este nãorecebe uma missãopessoal. Um personagem sem uma missãopessoal nunca pode
+se aposentar, embora ojogador ainda possa trocar de personagem sempre que quiser. L Rio do Beijo da Serpente Mar da Névoa
+M Pântano Duradouro
+PROSPERIDADE DE GLOOMHAVEN
+N
+Conforme opoder dos personagens cresce, a Montanhas Vigilantes prosperidade da cidade de Gloomhaven aumenta. Aprosperidade
+de Gloomhaven pode ser aumentada por meio de certos eventos ou completando certos cenários. Os pontos de O
+Nprosperidade sãoregistrados ao longo da parte de baixo do tabuleiro do mapa a , e acidade alcançaránovos
+níveis quando atingir os limites designados.
+Prosperidade: 2 3 4 5 6 7 8
+9
+a
+Quando acidade atinge um novo nível de prosperidade, os jogadores recebem dois benefícios:
+ Novos itens sãodisponibilizados para compra, de acordo com atabela na página 43.
+ Novos personagens podem começar em qualquer nível igual ou menor que onível de prosperidade da cidade.
+Da mesma forma, qualquer personagem com um nível menor do que onível de prosperidade pode subir de nível
+imediatamente para compensar. Em qualquer caso, siga os passos na página 44 para subir de nível, ajustando ovalor de experiência do personagem para ovalor mínimo requerido para onovo nível.
+48
+
+# 3: Acampamento Inox
+Vocêsse voltam eveem uma Quatryl sair pelos selvagens, eu tenho uma ideia melhor.
+do beco ao lado da casa de Jekserah. Ela Vamos chegar ao fundo dos planos de Jekserah
+veste uma armadura de couro preto etem emostrar atodos quem ela realmente é. 8
+nas mãos uma engenhoca estranha cheia de Guarda Inox
+engrenagens, com uma peçametálica cônica
+Conclusãodo Cenário na ponta conectada aum tubo. Novos locais:
+Armazémde Gloomhaven 8 (C-18), Arqueiro Inox
+ Argeise, guarda da cidade ela diz, se
+Quando um cenário é concluído com sucesso como parte Mina de Diamantes 9 (L-2) apresentando. Eu sei, nãome pareçocom
+da campanha, ogrupo recebe diversas recompensas. Essas um guarda, mas se alguémnão é oque
+parece ser, é a Valrath com quem vocês Conquista de Grupo: Xamã Inox recompensas estãolistadas no fim da entrada do cenário no
+estavam falando. Claro, ela é uma mercadora,
+Livro de Cenários. As recompensas podem incluir conquistas Os Planos de Jekserah mas estátramando algo muito mais sinistro.
+globais ou do grupo, ouro ou experiência extra para os membros Peçade Tesouro (x1)
+Recompensas:
+do grupo, aumento da prosperidade, desbloqueio de cenários, Ela vem tentado derrubar ogoverno militar
+itens ou tipos de item. Como discutido na página 42, se uma de Gloomhaven desde que eu cheguei à 15 moedas de ouro para cada personagem
+cidade, eestamos todos muito curiosos sobre Armadilha de Dano (x3)
+recompensa de cenário instruir os membros do grupo aperder +1 de prosperidade quais sãosuas maquinações atuais.
+alguma coisa, eles nãopodem perder mais do que têm.
+ Olhem, vocêspodem ir fazer oque ela 65 Espinhos (x3)
+Quando um novo cenário é desbloqueado, encontre onúmero correspondente no mapa do mundo usando sua posiçãona mandou como bons cachorrinhos se
+grade ecoloque oadesivo correspondente ao cenário sobre ele quiserem, mas se preferirem ajudar a . Note que os números de cenário em círculos dentro do essa
+cidade amanter apaz enão ser dominada Totem (x3)
+texto da história nãodesbloqueiam cenários. Eles sãosimplesmente as referências àsquais otexto da história cita. Se um
+item for recebido como recompensa, os jogadores devem encontrar uma cópia desse item no baralho de itens indisponíveis Mapas:
+eentregá-lo para um dos personagens presentes. Se um tipo de item for recebido como recompensa, os jogadores devem
+L1b Barril (x2)
+encontrar todas as cópias desse item no baralho de itens indisponíveis eadicioná-los à reserva disponível da cidade. L3a
+B1a
+B2a Engradado (x2)
+a B3a
+B4a
+E1b
+1
+a
+Condições Especiais para Abertura de Envelopes
+Conseguir 5 conquistas globais "Tecnologia Antiga" abram oenvelope . A
+Um grupo tem as conquistas de grupo "O Comando do Dragão" e "O Tesouro do Dragão"
+ adicionem o Evento de Cidade 75 e o Evento de Estrada 66 aos baralhos eganhem aconquista global
+"A Ajuda do Dragão".
+Doar um total de 100 de ouro para o Santuário do Grande Carvalho abram oenvelope . B
++10o +10o +10o +10o +10o +10o +10o +10o +10o +10o
+Ogrupo tem uma reputaçãode 10 ou maior abram acaixa .
+Ogrupo tem uma reputaçãode 20 adicionem o Evento de Cidade 76 e Evento de Estrada 67 ao baralho.
+Ogrupo tem uma reputaçãode -10 ou menos abram acaixa .
+Ogrupo tem uma reputaçãode -20 adicionem o Evento de Cidade 77 e Evento de Estrada 68 ao baralho.
+Aposentar um personagem abram o Livro de Registros da Cidade.
+Variante do jogo: Aleatoriedade reduzida
+6
+Se os jogadores decidirem reduzir avariação do dano causada pelos efeitos modificadores de ataque "2x"
+e "nulo" , eles podem tratar as BÊNÇÃOS eas cartas "2x" como um modificador +2 eas MALDIÇÕES
+ecartas "nulo" padrãocomo um modificador -2 . Os jogadores ainda devem embaralhar obaralho
+de modificadores de ataque correspondente no final da rodada depois que uma dessas cartas é comprada.
+49
+
+Variante do jogo: Morte Permanente
+Se os jogadores desejarem uma sensaçãomaior de perigo, eles podem decidir jogar Gloomhaven com morte permanente.
+Todos os personagens vãomorrer permanentemente quando seus pontos de vida caírem abaixo de 1 (em vez de ficarem
+exaustos). Os personagens ainda podem ficar exaustos normalmente se nãopuderem descansar ou jogar cartas, mas suas
+figuras permanecem no mapa eainda podem ser atacadas pelos monstros. Opersonagem nãopode agir de forma alguma,
+econsidera-se que sua iniciativa é de 99 para fins do foco dos monstros. Quando um cenário termina em fracasso, todos os
+personagens que ainda estiverem vivos no fim da rodada sobrevivem epodem continuar jogando.
+Quando um personagem morre, todos os seus materiais sãodevolvidos para acaixa, todos os seus itens sãodevolvidos para areserva disponível da cidade, todo oseu dinheiro é perdido, sua missãopessoal é embaralhada de volta no baralho de missões
+pessoais esua folha de personagem é removida do jogo. Ojogador cujo personagem morreu deve entãocriar um novo
+personagem (consulte Criando Novos Personagens na página 42 para mais detalhes) para continuar jogando.
+Variante do jogo: Baralho de Masmorra Aleatória
+Em vez de jogar um cenário do Livro de Cenários, os jogadores sempre têm aopção de jogar uma masmorra aleatória.
+Masmorras aleatórias nãoavançam acampanha de forma alguma, mas podem ser usadas para ganhar experiência,
+dinheiro, marcas de verificação eprogresso na missãopessoal para os personagens.
+Cada masmorra aleatória consiste de trêssalas geradas aleatoriamente e oobjetivo é sempre matar todos os monstros
+nessas salas. As trêssalas serãopreparadas uma de cada vez, com apróxima sala sendo revelada apenas quando aporta
+para ela for aberta. Cada sala é preparada usando uma carta de sala euma carta de monstro, compradas aleatoriamente
+do topo dos seus respectivos baralhos.
+UMA CARTA DE SALA INCLUI:
+a Esgoto
+ Um título com onome a . Quando combinada com otítulo adjetivo
+da carta de monstro, isso dá onome completo da sala. A d
+12 7
+ Uma representaçãográfica da(s) peça(s) do mapa usada(s) na 10 11 b 1 5 6
+preparaçãoda sala, juntamente com doze designações numéricas 8 9
+de onde os diversos elementos da carta de monstro sãocolocados
+2 3 4
+durante apreparação b . Apreparação da sala tambémmostraráquaisquer peças sobrepostas de obstáculo que precisem ser colocadas.
+É possível ficar sem peças sobrepostas específicas durante apreparação
+da segunda ou terceira sala. Nesses casos, use uma peçasobreposta
+comparável do mesmo tipo. c A
+Menor: CONFUNDIR todos os personagens.
+ Indicações sobre por onde os jogadores entram cou saem dda sala f Maior: CONFUNDIR todos os personagens
+ede que tipo sãoas entradas esaídas (veja abaixo para mais detalhes). permanentemente.
+As entradas esaídas sempre correspondem ao meio-hexágono mais g Peça: H1b A 534
+próximo da peçacom uma conexãode encaixe. Se essa for aprimeira
+sala da masmorra, os jogadores podem colocar suas figuras em qualquer
+hexágono vazio aatédois hexágonos de distância da entrada. Se a
+eprimeira sala tiver múltiplas entradas, os jogadores podem escolher, Acoletivamente, em qual entrada começar.
+50
+
+ Otipo de entrada disponível para asala no verso da carta e . Existem dois tipos de entradas esaídas: A e B. Se os
+jogadores saírem da sala por uma saída A, eles devem entrar na próxima sala por uma entrada A, e omesmo vale
+para B. Se aentrada na sala de cima do baralho nãocorresponder à saída que os jogadores usaram na sala anterior,
+ela é descartada atéque um tipo de entrada correspondente seja encontrado.
+Se uma sala tiver duas saídas, os jogadores podem usar qualquer uma que quiserem, mas asaída que eles nãousarem é fechada. Se uma sala tiver duas entradas, os jogadores devem usar aquela que corresponde à saída da
+sala anterior.
+ Penalidades por revelar asala f . Uma penalidade pode ser ativada sempre que uma nova sala é revelada epreparada, dependendo da sala eda dificuldade escolhida pelos jogadores. Adificuldade sugerida é nãousar
+nenhuma penalidade na primeira sala, apenalidade menor quando asegunda sala é revelada e apenalidade maior
+quando aterceira sala é revelada. Os jogadores podem reduzir ou aumentar onúmero eseveridade das penalidades
+como quiserem, até oponto em que as penalidades maiores de todas as salas sãoativadas quando elas sãoreveladas. Se opersonagem que abriu aporta for referenciado na penalidade da primeira sala, os jogadores podem
+decidir quem sofrerá apenalidade. Se apenalidade da primeira sala fizer referência à sala anterior, nada acontece.
+ A(s) peça(s) específica(s) do mapa usada(s) para criar asala g .
+UMA CARTA DE MONSTRO INCLUI: h Alagado(a)
+i 1 2
+ Um título adjetivo h . Quando combinada com otítulo nome da carta
+de sala, isso dá onome completo da sala.
+3 4
+ Designações para os doze espaços numerados na carta de sala i .
+Cada monstro tem designações para um jogo com dois, trêsou quatro 5 6
+personagens, como na preparaçãonormal de um cenário.
+ Descrições do conteúdo de quaisquer peças de tesouro j . Embora 7 8 : kas peças de tesouro em uma masmorra aleatória nunca contenham
+elementos importantes para acampanha, elas podem conter diversos 9 10
+benefícios úteis para os jogadores. : : l
+ Designações de tipos de armadilha k . Note que osímbolo vermelho 11 12 Recupere : uma carta jde dano lindica que esta é uma armadilha de dano. perdida 555
+Créditos
+DESIGN E DESENVOLVIMENTO DO JOGO: Isaac Childres CONTRIBUIDORES DO KICKSTARTER:
+DESIGN GRÁFICO: Josh McDowell e Isaac Childres Eu gostaria de agradecer sinceramente atodos que apoiaram oprojeto do Gloomhaven no Kickstarter. Foi uma longa jornada, eeu sóconsegui graças à sua
+ARTE: Alexandr Elichev, Álvaro Nebot e Josh McDowell ajuda. Eu nãopoderia querer um grupo de pessoas mais apoiador.
+ESCULTURAS: James Van Schaik Eu tambémgostaria de agradecer especialmente aos apoiadores que criaram
+EDIÇÃO: Jim Spivey, Mathew G. Somers e Marcel Cwertetschka cenários oficiais durante acampanha: Marcel Cwertetschka, Tim e Kim De Smet, Jared Gillespie, David Isakov, Jeremy Kaemmer e Mathew G. Somers
+História e Criaçãodo Mundo: Isaac Childres GALÁPAGOS JOGOS
+TRADUÇÃO: Eduardo Kraszczuk e João José Gois
+AGRADECIMENTOS ESPECIAIS:
+Kristyn Childres, Katie, Finn, Ada e Cora McDowell, Charilaos Bacharis, REVISÃO: Evelyn Trippo, Ivar Junior, Kévila Cordas, Luciana
+Clinton Bradford, Brandon Butcher, Travis Chance, Joseph Childres, Galeani e Paula Pizauro
+Rob Daviau, Paul Grogan, Brendon Hall, Richard Ham, Kasper Hansen, REVISÃO TÉCNICA: Eduardo Kraszczuk e João José Gois
+Walker Hardin, Chuck Hennemann, Scott Horton, Brian Hunter, David DIAGRAMAÇÃO BR: Ana Onofri, Danilo Sardinha,
+Isakov, Alexander Klatte, Carl Klutzke, Brian Lee, Nick Little, Kevin Felipe Godinho e Plinio Ricca
+Manning, Jan Meyberg, Timo Multamäki,Ray Phay, Joan Prats, Andrew PLAYTESTERS BR: Adriano Crocco, Evelyn Trippo, Felipe Godinho,
+Ritchey, Adam Sadler, Brady Sadler, Eric Sanson, Scott Starkey, JC João José Gois, Kévila Cordas e Paula Pizauro
+Trombley, Arne Vikhagen, Michael Wilkins e Stefan Zappe
+www.GalapagosJogos.com.br
+51
+
+Ícones Gerais Nível do Cenário (página 15)
+Nível médio / 2, arredondado para cima
+Iniciativa Mover Salto Voar Ataque Alcance Atacar Hexágono Alvo Dificuldade Nível
+Página 18 Página 19 Página 19 Página 19 Página 19 Página 19 Hexágono do Jogador Página 21
+Página 21 Página 21 Fácil -1
+Normal +0
+Difícil +1
+Bônus Bônus na Escudo Retaliar Curar Saquear EXP Espaço Espaçode Uso: Perdido ou Muito Difícil +2
+Persistente Rodada Página 25 Página 26 Página 26 Página 27 Página 27 de Uso Ganhar EXP Consumido
+Página 25 Página 25 Página 25 Página 27 Páginas 8,17 N M O A EXP
+0 0 2 2 4
+1 1 2 3 6
+Gastar Não Pode Recuperar Renovar Item Modificador de Nível Embaralhar Remover Devolver
+Item Recuperar Habilidade Página 27 Ataque -1 Página 12 Baralho do Jogo ao Baralho 2 2 3 4 8
+Página 8 Página 27 Página 27 Página 8 Página 32 Página 39 Página 39 3 3 3 5 10
+4 4 4 6 12
+5 5 4 7 14
+6 6 5 8 16
+Ícones Elementais (página 24) 7 7 6 9 18
+N - Nível do Cenário
+M - Nível dos Monstros
+O - Conversãoem Ouro
+Fogo Gelo Ar Terra Luz Escuridão Qualquer Usar
+Elemento Elemento A - Dano das Armadilhas
+EXP - Experiência Bônus
+Condições e Efeitos (páginas 22 23)
+Simbologia dos Monstros (pág.13)
+Tipo de monstro
+BÊNÇÃO MALDIÇÃO DESARMAR IMOBILIZAR FERIMENTO CONFUNDIR VENENO Dois Trêspersonagens personagens
+EMPURRAR PUXAR PERFURAR ADICIONAR INVISIBILIDADE ATORDOAR FORTALECER
+ALVO
+Quatro
+personagens
+Espaços de Equipamento (página 8) Melhoria
+Nenhum Monstro
+Monstro Normal
+Cabeça Corpo Pernas Uma Mão Duas Mãos Item Pequeno Páginas 45 47 Monstro Elite
+Cartas
+resposta eseguem seu caminho pelo portãoaberto. passivamente para vocês. Vocêsresmungam em não é mesmo? Oguarda na muralha olha
+ Estãosaindo um pouco tarde, em Leão Vocêsum homem musculoso cai na sua mesa, que Adormecido, estãodecidem começando descansar mas na arelaxar, hora no
+ Ninguémvai procurar seus corpos se vocêsnão voltarem! oguarda grita enquanto se afastam cada vez mais. Um Inox enorme vem pra cima dele. Oque espalhando as bebidas pelo chão. vocêfalou dos meus chifres? grita o Inox.
+001 072 Vocêspegaram aestrada muito mais tarde do que pretendiam na cidade mas, conforme anoite vai caindo, começam a se sentir tinha con antes muita coisa para acontecendo da túnica. Eu disse que olhar para eles me dá O Inox urra evai pra cima do homem, dando vontade de vomitar! Ohomem se levanta eremove os cacos de vidro
+Ossos Vivos qualquer perigo que possa aparecer. enfrentar Eentão vocêscomeçam aouvir os uivos de lobos feras cruéis, vorazes e, ajulgar pelos sons, eles estãochegando cada vez mais perto. cabeçadas, processo. Nessa hora, ataverna inteira entra na briga. A nal, quando um homem estábebendo, aderrubando ainda mais mesas no
+Opção A: lugar seguro. fujam dos uivos procurando um última coisa que vocêquer é derrubar essa bebida. Opção A: vão car sem resposta! Opção B:
+estabelecimento respeitável. tentem parar abriga. Este é um
+entrem na briga! Estes insultos não
+Opção B: que venham os lobos. A 01 01
+Habilidade do Item Habilidade Objetivo Modificador Missão Item Cenário Evento Evento Baralho Baralho
+Personagem Página 8 do Monstro de Batalha de Ataque Pessoal Aleatório Aleatório de Estrada de Cidade de Sala de Monstro
+Página 7 Página 10 Página 10 Página 11 Página 38 Página 38 Página 38 Página 39 Página 39 Página 50 Página 51
+Terceira Impressão

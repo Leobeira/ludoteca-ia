@@ -1,48 +1,1148 @@
+Dedicatória
+Com Mice and Mystics, minha esperança é
+poder me reunir com amigos efamiliares
+para uma noite de aventura eheroísmo, e,
+mesmo que por pouco tempo, ser transportado
+para um lugar em que ser pequeno nãosigni que que vocênão pode mudar omundo.
+Dedico este jogo aos meus
+aventureirinhos: Jenna e Owen.
+Acoragem de vocêsme deixa
+emocionado eadmirado.
+Jerry Hawthorne
+Lista de componentes
+1 livro de regras 1 tabuleiro de controle da 18 cartas de confronto
+1 livro de histórias história 6 cartas dos heróis-ratos
+6 miniaturas dos heróis-ratos 8 blocos de salas com dupla face 5 dados de ação
+16 miniaturas de lacaios 28 cartas de habilidade dos ratos 3 cartelas com marcadores
+71 cartas de busca para destacar
+2. 2 0
 
+Introdução
+Seja bem-vindo(a) ao livro de regras de Mice and Mystics. Este livro ensinarávocêcomo jogar ojogo, mas destina-se aser
+usado em conjunto com olivro de histórias. Cada capítulo num livro de histórias de Mice and Mystics tem uma organizaçãoespecí ca eregras especiais aplicáveis àquele capítulo. Este jogo inclui olivro de histórias Tristeza e Lembrança .
+Mice and Mystics utiliza um conjunto de regras simples, que permite aos jogadores ter todos os tipos de aventuras
+empolgantes. Cada capítulo tem as próprias regras especiais, oque permite oportunidades únicas de narração. Se vocêler
+estas regras especiais do começoao mconforme joga, isso talvez diminua oritmo do jogo. Assim, se estiver jogando com
+outros jogadores, sugerimos que vocêleve um tempo para revisar as regras do capítulo antes da sessão eajude aconduzir
+os outros jogadores pelo capítulo, indicando regras especiais conforme surja anecessidade. Este pequeno esforçoextra vai
+ajudar acriar uma experiência divertida, agradável eessencialmente sem di culdades.
+Objetivo do jogo
+Mice & Mystics é um jogo de aventura cooperativo de 1 a 4 jogadores. Os jogadores assumem opapel de ratos aventureiros.
+Com trabalho de equipe, coragem eum pouco sorte, os ratos explorarãouma série de capítulos interativos conforme
+desvendam ahistória.
+Cartas dos heróis-ratos Cartas de iniciativa
+Hádois tipos de cartas de iniciativa: cartas de iniciativa de
+rato ecartas de iniciativa de lacaio. As cartas de iniciativa
+1 2 de rato têm onome e aimagem de um rato nelas, alémde
+um breve resumo dos atributos. As cartas de iniciativa de
+lacaio exibem os atributos para o(s) lacaio(s) associado(s).
+3 4 5 6 Temos, aseguir, oexemplo de uma carta de iniciativa de
+lacaio.
+7
+1
+8
+9 3 4
+2
+1. Nome do rato: é onome do rato.
+2. Classe do rato: amaior parte das habilidades ealguns
+itens sópodem ser utilizados por determinadas 5
+classes. Alguns ratos têm 2 classes epodem usar itens
+ehabilidades de ambas. 1. Nome: é onome do(s) lacaio(s) que pertence aesta
+3. Valor de batalha: representa ahabilidade do rato em carta de iniciativa.
+atacar com uma arma. 2. Habilidade: é uma regra única que se aplica aeste tipo
+4. Valor de defesa: representa adefesa natural do rato. do lacaio.
+5. Valor de sabedoria: representa onível de 3. Valor de batalha: é onúmero de dados de açãoconhecimento do rato. rolados quando este lacaio ataca.
+6. Valor de movimento: representa avelocidade com 4. Valor de defesa: é onúmero de dados de açãorolados
+que orato se move. quando este lacaio defende.
+7. Habilidades: sãoas coisas especiais que orato pode 5. Valor de vida: é onúmero de feridas que um lacaio
+fazer. deste tipo precisa receber para ser derrotado.
+8. Equipamentos iniciais: estas cartas sãoequipadas ao
+rato no início de um capítulo, amenos que indicado ocontrário.
+9. Valor de vida: é onúmero de feridas que orato pode
+receber antes de ser capturado.
+1
 
-2   Com Mice and Mystics, minha esperança é poder me reunir com amigos e familiares para uma noite de aventura e heroísmo, e, mesmo que por pouco tempo, ser transportado para um lugar em que ser pequeno não signiﬁ  que que você não pode mudar o mundo. Dedico este jogo aos meus aventureirinhos: Jenna e Owen. A coragem de vocês me deixa emocionado e admirado.   Jerry Hawthorne 1 livro de regras 1 livro de histórias 6 miniaturas dos heróis-ratos 16 miniaturas de lacaios 1 tabuleiro de controle da       história 8 blocos de salas com dupla face 28 cartas de habilidade dos ratos 71 cartas de busca 18 cartas de confronto 6 cartas dos heróis-ratos 5 dados de ação 3 cartelas com marcadores      para destacar Lista de componentes D edicatória 2. 0 
+Dados de Ação 1
+Arco da Precisão + 1
+2
+3
+Cada dado de açãotem uma diversidade de símbolos. As
+espadas , arcos eescudos sãousados na batalha,
+os números sãousados para movimento eas sãousadas para diversas coisas, geralmente para veri car o Ao atacar com este arco, todos os
+sucesso de um rato em superar determinado obstáculo. que saírem na rolagem dos dados contam como 2 sucessos em 4
+vez de 1.
+Cartas de Busca 5
+6
+1. Nome: é onome da arma.
+Arco da Precisão 2. Símbolo de ataque adistância ou corporal: este
+símbolo indica se uma arma é usada para um ataque
++ adistância ou corporal. Tambémse inclui aqui 1
+qualquer bônus que aarma conceda.
+3. Tipo: é otipo de ataque que aarma executa. Alguns
+lacaios sãoresistentes acertos tipos de ataque.
+que saírem na rolagem dos dados Ao atacar com este arco, todos os
+vez de 1. contam como 2 sucessos em
+4. Habilidade: qualquer regra especial aplicável à carta
+estádescrita aqui.
+5. Patas necessárias: esta imagem indica quantas patas
+sãonecessárias para usar esta arma. Amaior parte
+dos ratos sótêm 2 patas disponíveis.
+6. Outras exigências: qualquer classe ou atributo
+necessário para usar esta arma estádescrito aqui.
+Hávários tipos de cartas de busca:
+1. Itens: os itens sãocoisas que um rato pode 1 Capa de
+transportar na mochila eusar conforme indicado
+Deslocamento + 1 na carta. Um rato pode transportar até 3 itens na
+2
+mochila. Alguns itens têmexigências. As condições
+devem ser atendidas pelo rato para usar oitem. Os
+pergaminhos sãoitens de uso. Opergaminho deve ser
+descartado pelo rato depois do uso.
+2. Truques: pode-se economizar os truques eusá-los em
+um momento posterior para ganhar vantagem sobre
+os inimigos. Os truques nãoocupam nenhuma área
+no rato nem nenhum espaçona mochila.
+3. Eventos: as cartas de evento podem ajudar ou Imediatamente depois de bloquear
+atrapalhar os ratos na missão. As cartas de evento todos os golpes do ataque de um lacaio,
+devem ser resolvidas imediatamente quando forem oportador desta capa pode ser 3 colocado em qualquer espaçosacadas. normal no mesmo bloco.
+4. Itens de grupo: cada item de grupo tem regras 4
+especiais disponíveis na página 18 deste livro de 5
+regras. Os Itens de grupo sãocompartilhados
+igualmente por todos os ratos enão ocupam nenhum
+espaçona mochila de nenhum dos ratos. 1. Nome: é onome da armadura.
+5. Armas, armadura eacessórios: os ratos podem 2. Bônus: indica que tipo de bônus aarmadura concede
+equipar armaduras eacessórios para ajudá-los na quando equipada.
+aventura. Orato sópode atacar se tiver uma arma 3. Habilidade: qualquer regra especial aplicável à carta
+equipada. estádescrita aqui.
+2
 
-1   Cartas de iniciativa  Há dois tipos de cartas de iniciativa: cartas de iniciativa de  rato e cartas de iniciativa de lacaio.  As cartas de iniciativa  de rato têm o nome e a imagem de um rato nelas, além de  um breve resumo dos atributos.  As cartas de iniciativa de  lacaio exibem os atributos para o(s) lacaio(s) associado(s).   Temos, a seguir, o exemplo de uma carta de iniciativa de  lacaio. 1.  Nome:  é o nome do(s) lacaio(s) que pertence a esta  carta de iniciativa.   2.  Habilidade:  é uma regra única que se aplica a este tipo  do lacaio. 3.  Valor de batalha:  é o número de dados de ação  rolados quando este lacaio ataca.  4.  Valor de defesa:  é o número de dados de ação rolados  quando este lacaio defende. 5.  Valor de vida:  é o número de feridas que um lacaio  deste tipo precisa receber para ser derrotado. 3 4 5 1 2    Cartas dos heróis-ratos  1.  Nome do rato:  é o nome do rato. 2.  Classe do rato:  a maior parte das habilidades e alguns  itens só podem ser utilizados por determinadas  classes.  Alguns ratos têm 2 classes e podem usar itens  e habilidades de ambas. 3.  Valor de batalha:  representa a habilidade do rato em  atacar com uma arma. 4.  Valor de defesa:  representa a defesa natural do rato. 5.  Valor de sabedoria:  representa o nível de  conhecimento do rato. 6.  Valor de movimento:  representa a velocidade com  que o rato se move. 7.  Habilidades:  são as coisas especiais que o rato pode  fazer. 8.  Equipamentos iniciais:  estas cartas são equipadas ao  rato no início de um capítulo, a menos que indicado o  contrário.  9.  Valor de vida:  é o número de feridas que o rato pode  receber antes de ser capturado. 3 4 5 6 7 8 1 2 9 Introdução  Seja bem-vindo(a) ao livro de regras de Mice and Mystics.  Este livro ensinará você como jogar o jogo, mas destina-se a ser  usado em conjunto com o livro de histórias. Cada capítulo num livro de histórias de Mice and Mystics tem uma organização  especíﬁ  ca e regras especiais aplicáveis àquele capítulo. Este jogo inclui o livro de histórias “Tristeza e Lembrança”.  Mice and Mystics utiliza um conjunto de regras simples, que permite aos jogadores ter todos os tipos de aventuras  empolgantes.  Cada capítulo tem as próprias regras especiais, o que permite oportunidades únicas de narração.  Se você ler  estas regras especiais do começo ao ﬁ  m conforme joga, isso talvez diminua o ritmo do jogo.  Assim, se estiver jogando com  outros jogadores, sugerimos que você leve um tempo para revisar as regras do capítulo antes da sessão e ajude a conduzir  os outros jogadores pelo capítulo, indicando regras especiais conforme surja a necessidade.  Este pequeno esforço extra vai  ajudar a criar uma experiência divertida, agradável e essencialmente sem diﬁ  culdades.   O bjetivo do jogo Mice & Mystics é um jogo de aventura cooperativo de 1 a 4 jogadores. Os jogadores assumem o papel de ratos aventureiros.   Com trabalho de equipe, coragem e um pouco sorte, os ratos explorarão uma série de capítulos interativos conforme  desvendam a história. 
+4. Área de equipamento exigida: esta imagem indica em
+que parte do corpo do rato esta armadura é equipada. Cartas de habilidade
+Os ratos sópodem ter 1 peçade armadura equipada
+por área.
+5. Outras exigências: qualquer classe ou atributo
+necessário para usar esta armadura estádescrito 3
+aqui. 1
+2
+1
+Anel da Força Felina
+No começoda partida, os jogadores escolherãouma carta
+de habilidade para cada rato em jogo. Os ratos podem
+ganhar mais cartas de habilidade conforme evoluam.
+1. Exigência: para usar esta carta, orato deve atender
+Adicione +1 ao valor de batalha do à(s) exigência(s) da classe.
+portador enquanto este acessório
+estiver equipado. Este bônus nãose 2. Habilidade: qualquer regra especial aplicável à
+aplica ao usar uma arma de ataque ahabilidade é descrita aqui.
+distância. 2 3. Custo: é onúmero de queijos que um rato precisa
+descartar para usar ahabilidade.
+3
+2 Outros marcadores
+1. Nome: é onome do acessório.
+2. Habilidade: qualquer regra especial aplicável à carta
+estádescrita aqui, inclusive qualquer bônus que oacessório possa conceder.
+3. Outras exigências: qualquer classe ou atributo
+necessário para usar este acessório estádescrito aqui.
+Cartas de confronto
+Ojogo tem uma diversidade de outros marcadores que
+Há 2 tipos de cartas de confronto incluídas neste jogo, podem ser usados ao longo da partida.
+diferenciadas pelas cores do fundo. As cartas de confronto
+sãousadas para
+determinar que
+espécies de lacaios os
+ratos encontrarãoquando entrarem em
+uma nova área. Os
+confrontos que os
+ratos enfrentarãobaseiam-se na página
+em que omarcador
+de ampulheta estiver
+quando acontecerem.
+As cartas de
+confronto tambémdeterminarão apróxima onda que os
+ratos devem superar.
+3
 
-2 + 1 Ao atacar com este arco, todos os               que saírem na rolagem dos dados  contam como 2 sucessos em  vez de 1. Arco da Precisão 3 4 5 6 1 2 1.  Nome:  é o nome da arma. 2.  Símbolo de ataque a distância ou corporal:  este  símbolo indica se uma arma é usada para um ataque  a distância ou corporal. Também se inclui aqui  qualquer bônus que a arma conceda. 3.  Tipo:  é o tipo de ataque que a arma executa. Alguns  lacaios são resistentes a certos tipos de ataque. 4.  Habilidade:  qualquer regra especial aplicável à carta  está descrita aqui.  5.  Patas necessárias:  esta imagem indica quantas patas  são necessárias para usar esta arma.  A maior parte  dos ratos só têm 2 patas disponíveis. 6.  Outras exigências:  qualquer classe ou atributo  necessário para usar esta arma está descrito aqui. + 1 Capa de Deslocamento Imediatamente depois de bloquear  todos os golpes do ataque de um lacaio,  o portador desta capa pode ser  colocado em qualquer espaço  normal no mesmo bloco. 3 4 5 1 2 1.  Nome:  é o nome da armadura. 2.  Bônus:  indica que tipo de bônus a armadura concede  quando equipada. 3.  Habilidade:  qualquer regra especial aplicável à carta  está descrita aqui.   Dados de Ação  Cada dado de ação tem uma diversidade de símbolos.  As  espadas  , arcos  e escudos   são usados na batalha,  os números são usados para movimento e as   são  usadas para diversas coisas, geralmente para veriﬁ  car o  sucesso de um rato em superar determinado obstáculo.   Cartas de Busca  + 1 Ao atacar com este arco, todos os               que saírem na rolagem dos dados  contam como 2 sucessos em  vez de 1. Arco da Precisão Há vários tipos de cartas de busca: 1.    Itens:  os itens são coisas que um rato pode  transportar na mochila e usar conforme indicado  na carta.  Um rato pode transportar até 3 itens na  mochila. Alguns itens têm exigências.  As condições  devem ser atendidas pelo rato para usar o item. Os  pergaminhos são itens de uso. O pergaminho deve ser  descartado pelo rato depois do uso. 2.    Truques:  pode-se economizar os truques e usá-los em  um momento posterior para ganhar vantagem sobre  os inimigos.  Os truques não ocupam nenhuma área  no rato nem nenhum espaço na mochila. 3.    Eventos:  as cartas de evento podem ajudar ou  atrapalhar os ratos na missão. As cartas de evento  devem ser resolvidas imediatamente quando forem  sacadas. 4.    Itens de grupo:  cada item de grupo tem regras  especiais disponíveis na página 18 deste livro de  regras.  Os Itens de grupo são compartilhados  igualmente por todos os ratos e não ocupam nenhum  espaço na mochila de nenhum dos ratos. 5.    Armas,    armadura e    acessórios:  os ratos podem  equipar armaduras e acessórios para ajudá-los na  aventura. O rato só pode atacar se tiver uma arma  equipada.  
+1
+2
+5
+3 4
+6
+Tabuleiro de controle da história 3. Área reversa: os ratos podem usar uma açãode
+explorar enquanto estiverem em uma área reversa
+1. Sequência do capítulo: no início de um capítulo, para virar obloco.
+coloque omarcador de ampulheta na página 1 desta 4. Espaços de ratoeira: espaços marcados com uma
+sequência e omarcador de nal do capítulo na página símbolo de Xvermelho sãoespaços de ratoeira.
+indicada pelo capítulo sendo jogado. Se omarcador Algumas cartas de confronto eas instruções de
+de ampulheta alcançar omarcador de nal do capítulo organizaçãodo livro de histórias farãoos jogadores
+antes que tiverem concluído as respectivas condições colocarem ratoeiras. Essas ratoeiras, quando
+de vitória, os ratos perderam ocapítulo. existirem, cam nesses espaços.
+2. Roda de queijo dos lacaios: esta roda é onde serãocolocados os marcadores de queijo obtidos pelos Observação: Nãoconfunda otermo bloco com otermo
+lacaios. Quando completa, ela provoca uma onda espaço . Um bloco representa uma sala: aquela sala é
+de lacaios.
+3. Monte de busca: é onde ca omonte de busca. composta de múltiplos espaços.
+4. Monte de confrontos: é onde cam as cartas de
+confronto.
+5. Reserva do grupo: é onde sãocolocados os 1 2
+marcadores associados aos itens de grupo que os
+ratos encontraram.
+6. Sequência de iniciativa: é asequência em que as
+cartas de iniciativa serãocolocadas para mostrar aordem do turno.
+Blocos de salas 4
+Os blocos de salas são oque compõe otabuleiro do jogo.
+Na maior parte dos capítulos, os jogadores terãoque 3 2
+distribuir blocos de salas especí cos. Os blocos de salas
+têmdois lados: um lado azul eum laranja. Os lados azuis
+representam áreas embaixo da terra ou entre as paredes
+do castelo. Os lados laranja representam as partes das 4
+salas eoutras áreas comuns do castelo.
+1. Seta de orientação: quando múltiplos blocos estãoem
+jogo, as setas de orientaçãodevem sempre estar na
+mesma direção.
+2. Saídas: os ratos podem usar uma açãode explorar
+para mover-se para um bloco adjacente por uma 2 : Tunnel Entrance
+saída. 2
 
-3   Cartas de habilidade 1 2 No começo da partida, os jogadores escolherão uma carta  de habilidade para cada rato em jogo. Os ratos podem  ganhar mais cartas de habilidade conforme evoluam.  1.  Exigência:  para usar esta carta, o rato deve atender  à(s) exigência(s) da classe.  2.  Habilidade:  qualquer regra especial aplicável à  habilidade é descrita aqui. 3.  Custo:  é o número de queijos que um rato precisa  descartar para usar a habilidade.   O utros marcadores  O jogo tem uma diversidade de outros marcadores que  podem ser usados ao longo da partida. 4.  Área de equipamento exigida:  esta imagem indica em  que parte do corpo do rato esta armadura é equipada. Os ratos só podem ter 1 peça de armadura equipada  por área. 5.  Outras exigências:  qualquer classe ou atributo  necessário para usar esta armadura está descrito  aqui. Anel da Força Felina Adicione +1 ao valor de batalha do  portador enquanto este acessório  estiver equipado. Este bônus não se  aplica ao usar uma arma de ataque a  distância. 2 3 1 2 1.  Nome:  é o nome do acessório. 2.  Habilidade:  qualquer regra especial aplicável à carta  está descrita aqui, inclusive qualquer bônus que o  acessório possa conceder. 3.  Outras exigências:  qualquer classe ou atributo  necessário para usar este acessório está descrito aqui.   Cartas de confronto  Há 2 tipos de cartas de confronto incluídas neste jogo,  diferenciadas pelas cores do fundo. As cartas de confronto  são usadas para  determinar que  espécies de lacaios os  ratos encontrarão  quando entrarem em  uma nova área.  Os  confrontos que os  ratos enfrentarão  baseiam-se na página  em que o marcador  de ampulheta estiver  quando acontecerem.  As cartas de  confronto também  determinarão a  próxima onda que os  ratos devem superar.  3 
+Primeiro livro: Tristeza e Lembrança
+Livro de histórias
+Olivro de histórias incluído no
+kit deste jogo chama-se Tristeza Capítulo um:
+e Lembrança. Outros livros de Voo para Barksburg
+histórias serãolançados no futuro. Escolha um(a) jogador(a) para ler em voz alta otrecho abaixo:
+ríncipe Collin eseus companheiros espantaram-se com seus novos e
+Olivro de histórias é uma parte conhecido castelo, que agora se avultava como adiminutos corpos ecom ooutrora
+casa de um gigante. Maginos tirou-os do devaneio. Devemos sair de uma vez! guinchou. Oessencial de jogar uma partida de grupo debandou depressa pelas barras da cela, nãoemitindo omenor som com suas patinhas delicadamente almofadadas. Passaram por baixo da cadeira de um guarda adormecido echegaram
+Mice and Mystics. Os jogadores auma grande bolsa encostada em uma parede próxima. O Capitão Vurst capturara as armas eoutros itens que seus homens haviam confiscado
+começam ojogo escolhendo oquando os prendera. Maginos, conforme Tilda eele abriam abolsa. Recuperem seus pertences sussurrou Eles sãoratos! Os companheiros lançaram-se à grade
+capítulo que gostariam de jogar Recuperem-nos, mas nãose esqueçam de manter silêncio.
+dos esgotos, mas pararam imóveis no caminho quando
+O Príncipe Collin pulou na bolsa elogo encontrou sua ouviram um grito terrível por trás. Quando viraram, espada, que agora era grande demais para ele usar. 1 assistiram com horror os guardas da prisãocomeçarem aencolher emudar de forma, distorcendo corpos eno livro de histórias. Sugerimos imediatamente para caber em suas minúsculas mãos. Ela é minha sussurrou, e aespada encolheu vestimentas. Em pouco tempo, Collin, Tilda, Nez e Maginos estavam
+que apartida de grupos comece todos rearmados ereequipados. Quando saíram da bolsa,
+sabe! Vanestra! exclamou o Príncipe Collin. Ela
+encontraram Filch sorrindo abertamente esegurando na calda um punhal que acabara de conseguir.
+2
+no Capítulo 1 eprossigam por Nez exigiu saber. Filch apontou um polegar para trás, em De onde é que vocêtirou isso aí, seu pilantrinha? Objetivo do Capítulo direçãoao guarda adormecido. Escape do castelo, levando todos os ratos para ocada capítulo. quer subir lá edevolver? Ele nãovai sentir falta disse Filch. Ou vocêvelho espaçoda árvore retorcida no pátio antes que ocontador de ampulheta atinja ocontador de final do
+encantamento acabou enossos pertences estãomodificados Vocênão pode disse Maginos. Ocapítulo na sequência do capítulo.
+sem volta, assim como nós. De repente, um grito de alarme Condiçãopara Vitória ecoou da cela de onde escaparam, e oguarda adormecido
+despertou num salto. Depressa, para os esgotos! 3 Limpem obloco do pátio dos lacaios elevem todos os gritou Maginos. ratos para oespaço de entrada da árvore no bloco do Um livro de histórias de Mice and Mystics é composto de
+capítulos. Os capítulos sãocompostos de várias partes. acordar, seguido de um Espere um instante ratos!
+ Ratos! gritou oguarda que acabara de pátio sem ser capturados.
+4 Se ocontador de ampulheta atingir ocontador de final Condiçãopara Derrota 3 3
+1. Parte de história: este texto ajuda ainserir os
+jogadores na história. Peça aum leitor entusiasmado derrotados.
+ratos forem capturados ao mesmo tempo, eles serãoentrem no espaçode entrada da árvore ou se todos os
+do capítulo na sequência do capítulo antes que os ratos Regras especiais do Capítulo
+A Casa de Guarda 5 : A Casa de Guarda 6
+para ler estas seções em voz alta aos jogadores, Organizaçãodo Capítulo 5 7 inteiro: Bloco
+conforme orientado. 2 sequência do capítulo. Coloque ocontador de final do capítulo na página 6 da
+Fim do Capítulo
+2. Objetivo do capítulo: resume oque os ratos estão Escolha 4 ratos para fazer parte do grupo neste capítulo. Organizaçãodo grupo
+tentando alcançar neste capítulo. capítulo por ainda nãofazer parte do grupo. Lily nãopode ser um dos 4 ratos escolhidos para esse
+3. Vitória: esta seçãoexpõe as condições que devem 1 Para formar omonte de confrontos, misture ecoloque Organizaçãodo monte de confrontos
+ser atendidas para que os ratos saiam vitoriosas no baixo na área de confronto, no tabuleiro de controle da todas as cartas de confronto padrãoviradas para
+capítulo. Àsvezes, aseção de vitória tambémteráneste capítulo.
+história. As cartas de confronto difíceis nãosão usadas 1 tudo. Busca especial
+armadura de escolha.) que ofaz-tudo procure uma arma ou
+(Observação: este item permite : O Tesouro do Fazuma parte do texto de história para ler quando as a Casa de Guarda, os Túneis da Cozinha e a Entrada do Coloque os 3 seguintes blocos, como indicado abaixo:
+Organizaçãodos blocos de sala
+2 Onda especial: 2 guerreiros ratazanas.
+condições de vitória forem atendidas. O Esgoto (Consulte Colocando Lacaios no Tabuleiro , na página 14 3 Guerreiros Ratazana no bloco da Casa de Guarda. espaçode início marcado abaixo. Coloque normalmente
+Túnel. Coloque os 4 ratos em uso neste capítulo sobre o
+4. Derrota: esta seçãoexpõe as condições que, se do livro de regras) .
+atendidas, signi cam que os ratos sãoderrotados 7
+inteiro: Bloco
+imediatamente no capítulo. Se os ratos forem queijo no balcão. Para cada queijo que sair na rolagem de dados, retire 1 marcador de queijo ena árvore disse Tilda, eapontou para uma
+ Talvez agora devêssemos encontrar abrigo 2
+coloque-ona rodela dos lacaios. Se nãohouver divisãoda muralha de pedra que cercava opátio. Um corvo enorme empoleirava-se no topo da degradada
+derrotados, os jogadores podem decidir passar para omais marcadores de queijo no balcãoda cozinha, as baratas voltam ao comportamento normal. muralha de cimento. Ele virou acabeça para olhar para os ratos, primeiro para um lado, depois para o
+1
+outro.
+capítulo seguinte ou repetir ocapítulo. 5 Regra especial: Chamando aatenção de Miz Maggie: 2 : A Entrada do Túnel role um dado: se NÃOsair Quando um rato derrotar uma barata, 5 : A Casa de Guarda Para aárvore! gritou Maginos. Regra especial: Entrada da Árvore: 4 : Os Túneis da Cozinha Este é oespaço
+5. Organizaçãodo capítulo: oferece todos os detalhes Miz Maggie esmaga orato com oesfregão. Aquele
+na rolagem de dados,
+rato fica derrubado e abarata derrotada agora é 2 de destino desse capítulo. Uma miniatura sócolocada no espaçodo balcãoda cozinha. Se SAIR pode mover-se para oespaço de entrada da árvore ou fora dele apartir do espaçodo pátio
+que os jogadores precisam para organizar ojogo Maggie com sucesso. Ogrupo recebe omarcador , os ratos conseguiram chamar aatenção de Miz Oícone da cabeçaadjacente ao buraco no tronco. Nenhum outro
+6 : O Esgoto
+de conquista na história Aliada Miz Maggie . de rato branco 1 oespaço de início. espaçodo pátio que compartilhe uma borda com (Observação: este item permite que água):
+Busca especial (em espaços de
+para passar pelo capítulo, inclusive um diagrama Avance ocontador de final do capítulo em 1 página
+representa avelha árvore retorcida é considerado adjacente. Barbante e Anzol.
+na sequência do capítulo. Assim que ogrupo tiver o Enquanto estiverem no espaçode entrada da marcador de aliado Miz Maggie, não é mais preciso árvore, os ratos estãoseguros do velho corvo, lugares altos.) os ratos cheguem rapidamente aque mostra como organizar os blocos das salas do rolar dados para chamar aatenção de Miz Maggie.
+mas nãotêm uma linha de visãoclara de nenhum outro espaçodo pátio, exceto aquele adjacente ao
+buraco. As miniaturas de lacaios nãopodem entrar 2 rato possa usar uma açãode explorar em uma Regra especial: Saindo do Esgoto:
+respectivo capítulo. O Pátio
+no espaçode entrada da árvore. Antes que um
+1 : O Pátio inteiro: Bloco Regra especial: Ovelho corvo nefasto: Ao rolar 3 os dados para mover um rato ou lacaio, se o(a)
+6. Regras especiais do capítulo: àsvezes, haveráregras 7 2 1 jogador(a) rolar 1 no dado de ação, ovelho corvo mergulha na miniatura em movimento, causando 1
+especiais aplicáveis aum capítulo. 3
+de ferida indefensável.
+8
+Ahistória continua...
+7. Regras dos blocos de salas: alguns blocos de salas árvore, ogrupo foi surpreendido pelos vultos de diversos Conforme se aproximava da raiz sombria da velha
+em uso em um capítulo terãoregras especí cas ratos tirando suas cabeças peludas para fora da grama alta.
+aplicáveis à referida sala. Cada bloco que tiver rapidamente desapareceram em um pequeno buraco que se
+ Por aqui! assobiou um rato, eos estranhos
+abriu embaixo de uma raiz contorcida. Esse novo incentivo reforçou acoragem do grupo, mesmo enquanto ouviam oinstruções especiais terá aprópria seçãoem um crocitar do velho corvo nefasto e oguinchar apavorado da Ratazana que virou sua presa.
+capítulo, junto com um quadro daquele bloco de sala. 1
+Hora da história: Pátio, escolha um jogador para ler em voz alta o Quando os ratos explorarem oseguinte: madeira da velha árvore. Ainda havia bastante luz Eles andaram pelo túnel retorcido esculpido na
+Essas seções podem relacionar-se à primeira vez em minúscula na parede do castelo eirromperam na Os ratos brotaram de uma rachadura
+penetrando da entrada do pátio atrásdeles, de forma
+claridade áspera do pátio. Collin protegeu os olhos que Collin conseguia ver os rostos jovens eamistosos dos
+que os ratos se aventuram no bloco de sala. Muitas do sol reluzente, seguido de um aceno para ovelho
+anfitriões. Os dois tinham lanças cruas esculpidas em
+carvalho retorcido que emergia ese contorcia no galhos finos, e obranco usava um peitoral feito de uma lado oposto. Subi aquela árvore inúmeras vezes casca de noz.
+vezes essas instruções incluem coisas como buscas enquanto criança disse. Duvido que eu consiga subi-lo assim novamente. orato do campo marrom-claro.
+ Vocênão é das redondezas, não é? perguntou
+especiais que permitem aos ratos encontrar cartas relembrou Maginos, cutucando-o. Além
+ Vocêainda não é tãovelho, meu rapaz com olhos questionadores. Maginos deu-lhe um aceno de Não respondeu Collin, mirando Maginos
+disso, essas nossas unhas novas devem ser afiadas oaprovação e opríncipe continuou Somos do castelo. bastante para correr direito pelo tronco. Ah, entendi confirmou orato marrom-claro.
+especí cas ao procurar em uma área do bloco de sala, 6
+ou ondas especiais que instruem os jogadores sobre
+qual(is) lacaio(s) colocar quando houver uma onda
+na referida sala (as ondas especiais acontecem no
+lugar das descritas em uma carta de confronto). As
+seções de regras de bloco de salas tambémpodem 8. Ahistória continua: háuma seção Ahistória
+incluir regras especiais de como organizar esse bloco continua no nal de alguns capítulos. Ler essas
+quando for explorado pela primeira vez, pedacinhos seções em voz alta ajudará acobrir uma parte da
+da história para ler enquanto estiver naquela sala história para os jogadores.
+eregras especiais aplicáveis aos ratos quando
+estiverem nela.
 
-3.     Área reversa:  os ratos podem usar uma ação de  explorar enquanto estiverem em uma área reversa  para virar o bloco. 4.     Espaços de ratoeira:  espaços marcados com uma  símbolo de X vermelho são espaços de ratoeira.   Algumas cartas de confronto e as instruções de  organização do livro de histórias farão os jogadores  colocarem ratoeiras. Essas ratoeiras, quando  existirem, ﬁ  cam nesses espaços. Observação:  Não confunda o termo “bloco” com o termo  “espaço”.  Um bloco representa uma sala: aquela sala é  composta de múltiplos espaços.   Tabuleiro de controle da  h istória  1.  Sequência do capítulo:  no início de um capítulo,  coloque o marcador de ampulheta na página 1 desta  sequência e o marcador de ﬁ  nal do capítulo na página  indicada pelo capítulo sendo jogado.  Se o marcador  de ampulheta alcançar o marcador de ﬁ  nal do capítulo  antes que tiverem concluído as respectivas condições  de vitória, os ratos perderam o capítulo. 2.  Roda de queijo dos lacaios:  esta roda é onde serão  colocados os marcadores de queijo obtidos pelos  lacaios. Quando completa, ela provoca uma onda de lacaios.  3.  Monte de busca:  é onde ﬁ  ca o monte de busca.  4.  Monte de confrontos:  é onde ﬁ  cam as cartas de  confronto.  5.  Reserva do grupo:  é onde são colocados os  marcadores associados aos itens de grupo que os  ratos encontraram. 6.  Sequência de iniciativa:  é a sequência em que as  cartas de iniciativa serão colocadas para mostrar a  ordem do turno.   Blocos de salas  Os blocos de salas são o que compõe o tabuleiro do jogo.   Na maior parte dos capítulos, os jogadores terão que  distribuir blocos de salas especíﬁ  cos.  Os blocos de salas  têm dois lados: um lado azul e um laranja. Os lados azuis  representam áreas embaixo da terra ou entre as paredes  do castelo.  Os lados laranja representam as partes das  salas e outras áreas comuns do castelo. 1.    Seta de orientação:  quando múltiplos blocos estão em  jogo, as setas de orientação devem sempre estar na  mesma direção. 2.    Saídas:  os ratos podem usar uma ação de explorar  para mover-se para um bloco adjacente por uma  saída. 3 4 5 6 1 2 2 :  Tunnel Entrance 3 4 4 1 2 2 2 
+Organizaçãoda partida
+2
+Ao atacar com este punhal, se olacaio defensor estiver abaixo deste rato na sequência de iniciativa, ele rola 1 dado amenos para
+defender-se daquele ataque. Dagger
+Filch may equip adagger in : Starting Equipment
+After Filch defeats aminion figure, add : Pilfer 1 cheese to Filch sstash. If it was a Rat, Filch may take this cheese from the minion wheel if available.
+Prehensile Tail his tail as if it were an additonal paw slot. - Tilda É incrível oque pode ser feito apartir de um sapato velho. Ao atacar com esta maça, adicione 1 ao valor de batalha deste rato durante oataque para cada rato ferido
+que estiver no mesmo espaçoque este rato. 2 Starting Equipment Tilda s Mace, Leather Breastplate
+knife or dagger it has equipped.
+3 You may use this ability instead of performing this mouse snormal battle
+action. This mouse attacks once with each When another :
+2 raw Empathetic Power Dmouse on the same tile becomes poisoned,
+stunned, cursed or webbed, Immediately add 1 cheese to Tilda sstash. pay one less cheese to use this ability. First
+2 1 2 You may use this ability as afree action. Remove 1 wound marker from amouse that
+is on the same space as this mouse. Healers Aid can only be used once per turn.
+4 1 2 2 2 3 2
+Punhal SCAMP 1 + Peitoral de Couro Maçade Tilda HEALER
+3
+4
+1 Rat Warriors
+Aggressive: aturn with this Rat Warrior card, switch 2 2 this card with the one directly above it on the After taking
+initiative track if any. 9
+7
+2 Collin Filch I ll save the kingdom,
+2 just like my
+1 2 2
+Tilda Adventuring beats If Isurvive that is. 
+2
+1 Maginos being in jail.
+2 1 3 Rat Warriors I ll save the kingdom, 2 Collin just like my 1 2 2
+father would have. Warrior card, switch After taking
+ I moathsworn royal family. to protect the 1 2 2 an uncluttered mind. channeled through Mystic energies can only be 1 3 2
+2 2
+6 Aggressive: aturn with this Rat this card with the one directly above it on the father would have. initiative track if any.
+Rat Warriors
+Aggressive: aturn with this Rat Warrior card, switch 2 2 this card with the one directly above it on the After taking
+initiative track if any.
+Filch
+ Adventuring beats 2 1 3 If Isurvive that is. being in jail. 2 Rat Warriors
+Aggressive: aturn with this Rat Warrior card, switch 2 2 this card with the one After taking
+directly above it on the initiative track if any. 2 : Tunnel Entrance 4 : Kitchen Tunnels
+5 : Guard Room 1
+Maginos 3 2
+an uncluttered mind. channeled through Mystic energies can only be
+1
+5 2 Tilda
+ I moathsworn 2 2 royal family. to protect the 1
+Collin 8
+2 1 2 2 =
+ I ll save the kingdom,
+just like my
+father would have. 
+Os ícones dos personagens
+representam as miniaturas
+nesta organizaçãode partida.
+WARRIOR LEADER Espada de Collin + 1
+4 de Couro Peitoral + 1 MYSTIC Cajado de Maginos + 1
+You may use this ability before taking a 2 turn with this mouse. Until the end of this 2 1 2 2 round, after amouse performs an action, that mouse may spend 1 cheese to perform B
+1 additional action. Amouse can only initiative track, if Prince Collin is not in the perform 1 additional action in this way. first initiative spot, immediately add 1 cheese to his stash.
+orn to Lead : When placing cards on the You may use this ability instead of performing 3 this mouse snormal battle action. Choose up to anumber of minions equal to this mouse sis attacked by this mouse with aranged Drecieves 2 cheese for each of 1. raw Power 1 : When attacking, Maginos 1 3 current lore. Each minion figure chosen rolled instead 2
+Collin s Sword, Leather Breastplate Starting Equipment Foi com esta espada que meu pai me ensinou alutar. - Collin É incrível oque pode ser feito apartir de um sapato velho. - Tilda attack. The battle value of that attack is 3. Roll 3 action dice once to attack. Each minion defends separately. Starting Equipment Maginos Staff Ao atacar uma miniatura que estiver no mesmo espaçoque este rato, considera- se que este cajado seja uma
+4
+arma de combate corporal sem fio.
+3 2 3 2
+Para organizar uma partida de Mice and Mystics, siga como demonstrado na seçãode Organizaçãodos
+estes passos: blocos de sala do capítulo jogado no momento.
+1. Seleçãode capítulo: Escolha um capítulo de um livro 7. Determine aordem de iniciativa: Misture as cartas
+de histórias de Mice and Mystics. Dependendo de de iniciativa que pertencem acada rato elacaio no
+quantas pessoas jogarem, talvez alguns jogadores tabuleiro, no começodo capítulo edetermine aordem
+precisem escolher econtrolar mais de um rato para de iniciativa inicial (consulte Determinando aque onúmero correto de ratos esteja no grupo da ordem de iniciativa , na página 7).
+aventura. 8. Organize otabuleiro de controle da história: Coloque
+2. Escolha um herói: Cada jogador escolhe seu herói- otabuleiro de controle da história do lado da área
+-rato (ou heróis) ereúne acarta de heróidaquele rato, da partida. Coloque omarcador de ampulheta
+acarta de iniciativa e aminiatura. Ocapítulo em jogo na primeira página da sequência do capítulo e oindicaráaos jogadores quantos ratos vãose aventurar marcador de nal do capítulo na página observada
+nele (normalmente quatro). na seção Fim do capítulo do capítulo jogado no
+3. Escolha uma habilidade: Os jogadores escolhem 1 momento. Misture as cartas de pesquisa restantes
+carta de habilidade para cada rato que controlarem. eforme um monte de busca na área de busca do
+Nãose esqueçade atender àsexigências das classes tabuleiro de controle da história. Consulte aseção
+para ahabilidade escolhida. Organizaçãodo monte de confrontos do capítulo
+4. Reúna os equipamentos: Encontre as cartas de busca jogado no momento para detalhes de como organizar
+indicadas na organizaçãoinicial do rato eequipe-as omonte de confrontos do capítulo correspondente.
+nele. Con ra aseção Organizaçãodo grupo do 9. Itens adicionais: Coloque os marcadores de queijo, as
+capítulo para todas as cartas ou itens de grupo extras miniaturas de lacaio, quaisquer cartas de iniciativa
+com que ogrupo da aventura deve começar. ede habilidade restantes euma pilha de todos os
+5. Organize otabuleiro: Coloque os blocos de salas no outros marcadores ao lado da área de jogo dentro do
+meio da área de jogo, como demonstrado na seçãode alcance dos jogadores.
+ Organizaçãodos Blocos de Sala do capítulo jogado 10. Siga todas as instruções especí cas do capítulo: Siga
+no momento. Lembre-se de colocar os blocos de modo quaisquer outras instruções de organização, como
+que as setas (localizadas em um canto de cada bloco observado na seção Organizaçãodo capítulo do
+de sala) estejam apontando todas na mesma direção. capítulo.
+6. Coloque as miniaturas no lugar: Coloque as
+miniaturas dos ratos etodas as de lacaio no tabuleiro,
+6
 
-  Livro de  h istórias O livro de histórias incluído no  kit deste jogo chama-se Tristeza  e Lembrança.  Outros livros de  histórias serão lançados no futuro. O livro de histórias é uma parte  essencial de jogar uma partida de  Mice and Mystics.  Os jogadores  começam o jogo escolhendo o  capítulo que gostariam de jogar  no livro de histórias.  Sugerimos  que a partida de grupos comece  no Capítulo 1 e prossigam por  cada capítulo. Um livro de histórias de Mice and Mystics é composto de  capítulos.  Os capítulos são compostos de várias partes. 1.    Parte de história:  este texto ajuda a inserir os  jogadores na história.  Peça a um leitor entusiasmado  para ler estas seções em voz alta aos jogadores,  conforme orientado. 2.    Objetivo do capítulo:  resume o que os ratos estão  tentando alcançar neste capítulo. 3.    Vitória:  esta seção expõe as condições que devem  ser atendidas para que os ratos saiam vitoriosas no  capítulo.  Às vezes, a seção de vitória também terá  uma parte do texto de história para ler quando as  condições de vitória forem atendidas. 4.    Derrota:  esta seção expõe as condições que, se  atendidas, signiﬁ  cam que os ratos são derrotados  imediatamente no capítulo.  Se os ratos forem  derrotados, os jogadores podem decidir passar para o  capítulo seguinte ou repetir o capítulo. 5.    Organização do capítulo:  oferece todos os detalhes  que os jogadores precisam para organizar o jogo  para passar pelo capítulo, inclusive um diagrama  que mostra como organizar os blocos das salas do  respectivo capítulo. 6.    Regras especiais do capítulo:  às vezes, haverá regras  especiais aplicáveis a um capítulo. 7.    Regras dos blocos de salas:  alguns blocos de salas  em uso em um capítulo terão regras especíﬁ  cas  aplicáveis à referida sala.  Cada bloco que tiver  instruções especiais terá a própria seção em um  capítulo, junto com um quadro daquele bloco de sala.   Essas seções podem relacionar-se à primeira vez em  que os ratos se aventuram no bloco de sala.  Muitas  vezes essas instruções incluem coisas como buscas  especiais que permitem aos ratos encontrar cartas  especíﬁ  cas ao procurar em uma área do bloco de sala,  ou ondas especiais que instruem os jogadores sobre  qual(is) lacaio(s) colocar quando houver uma onda  na referida sala (as ondas especiais acontecem no  lugar das descritas em uma carta de confronto).  As  seções de regras de bloco de salas também podem  incluir regras especiais de como organizar esse bloco  quando for explorado pela primeira vez, pedacinhos  da história para ler enquanto estiver naquela sala  e regras especiais aplicáveis aos ratos quando  estiverem nela. 8.    A história continua:  há uma seção “A história  continua” no ﬁ  nal de alguns capítulos.  Ler essas  seções em voz alta ajudará a cobrir uma parte da  história para os jogadores. 3 3 Primeiro livro: Tristeza e Lembrança Capítulo um: Voo para  B arksburg Escolha um(a) jogador(a) para ler em voz alta o trecho abaixo:   ríncipe Collin e seus companheiros  espantaram-se com seus novos e  diminutos corpos e com o outrora  conhecido castelo, que agora se avultava como a  casa de um gigante. Maginos tirou-os do devaneio.   — Devemos sair de uma vez! — guinchou. O  grupo debandou depressa pelas barras da cela,  não emitindo o menor som com suas patinhas  delicadamente almofadadas. Passaram por baixo  da cadeira de um guarda adormecido e chegaram  a uma grande bolsa encostada em uma parede  próxima. O Capitão Vurst capturara as armas e  outros itens que seus homens haviam confiscado  quando os prendera.     — Recuperem seus pertences — sussurrou  Maginos, conforme Tilda e ele abriam a bolsa.  —  Recuperem-nos, mas não se esqueçam de manter silêncio.  O Príncipe Collin pulou na bolsa e logo encontrou sua  espada, que agora era grande demais para ele usar.     — Ela é minha — sussurrou, e a espada encolheu  imediatamente para caber em suas minúsculas mãos.  Em pouco tempo, Collin, Tilda, Nez e Maginos estavam  todos rearmados e reequipados. Quando saíram da bolsa,  encontraram Filch sorrindo abertamente e segurando na  calda um punhal que acabara de conseguir.     — De onde é que você tirou isso aí, seu pilantrinha?  Nez exigiu saber. Filch apontou um polegar para trás, em  direção ao guarda adormecido.     — Ele não vai sentir falta — disse Filch. — Ou você  quer subir lá e devolver?     — Você não pode — disse Maginos.  — O  encantamento acabou e nossos pertences estão modificados  sem volta, assim como nós. De repente, um grito de alarme  ecoou da cela de onde escaparam, e o guarda adormecido  despertou num salto.  — Depressa, para os esgotos! —  gritou Maginos.     — Ratos! — gritou o guarda que acabara de  acordar, seguido de um — Espere um instante… ratos!  Eles são ratos! Os companheiros lançaram-se à grade  dos esgotos, mas pararam imóveis no caminho quando  ouviram um grito terrível por trás. Quando viraram,  assistiram com horror os guardas da prisão começarem  a encolher e mudar de forma, distorcendo corpos e  vestimentas.     — Vanestra! — exclamou o Príncipe Collin. — Ela  sabe! Objetivo do Capítulo Escape do castelo, levando todos os ratos para o  velho espaço da árvore retorcida no pátio antes que o  contador de ampulheta atinja o contador de final do  capítulo na sequência do capítulo.  Condição para Vitória Limpem o bloco do pátio dos lacaios e levem todos os  ratos para o espaço de entrada da árvore no bloco do  pátio sem ser capturados. 6 Bloco   inteiro: queijo no balcão. Para cada queijo que sair na  rolagem de dados, retire 1 marcador de queijo e  coloque-o na rodela dos lacaios. Se não houver  mais marcadores de queijo no balcão da cozinha,  as baratas voltam ao comportamento normal. Regra especial: Chamando a atenção de Miz  Maggie:  Quando um rato derrotar uma barata,  role um dado: se NÃO sair   na rolagem de dados,  Miz Maggie esmaga o rato com o esfregão.  Aquele  rato fica derrubado e a barata derrotada agora é  colocada no espaço do balcão da cozinha. Se SAIR  , os ratos conseguiram chamar a atenção de Miz  Maggie com sucesso.  O grupo recebe o marcador  de conquista na história “Aliada Miz Maggie”.   Avance o contador de final do capítulo em 1 página  na sequência do capítulo. Assim que o grupo tiver o  marcador de aliado Miz Maggie, não é mais preciso  rolar dados para chamar a atenção de Miz Maggie. O Pátio    Hora da história:  Quando os ratos explorarem o  Pátio, escolha um jogador para ler em voz alta o  seguinte:     Os ratos brotaram de uma rachadura  minúscula na parede do castelo e irromperam na  claridade áspera do pátio. Collin protegeu os olhos  do sol reluzente, seguido de um aceno para o velho  carvalho retorcido que emergia e se contorcia no  lado oposto.  — Subi aquela árvore inúmeras vezes  enquanto criança — disse.  — Duvido que eu  consiga subi-lo assim novamente.     — Você ainda não é tão velho, meu rapaz  — relembrou Maginos, cutucando-o. — Além  disso, essas nossas unhas novas devem ser afiadas o  bastante para correr direito pelo tronco.  5 1 : O Pátio 1 2 3 1    — Talvez agora devêssemos encontrar abrigo  na árvore — disse Tilda, e apontou para uma  divisão da muralha de pedra que cercava o pátio. Um  corvo enorme empoleirava-se no topo da degradada  muralha de cimento. Ele virou a cabeça para olhar  para os ratos, primeiro para um lado, depois para o  outro.     — Para a árvore! — gritou Maginos. Regra especial: Entrada da Árvore:  Este é o espaço  de destino desse capítulo. Uma miniatura só  pode mover-se para o espaço de entrada da  árvore — ou fora dele — a partir do espaço do pátio  adjacente ao buraco no tronco. Nenhum outro  espaço do pátio que compartilhe uma borda com  a velha árvore retorcida é considerado adjacente.  Enquanto estiverem no espaço de entrada da  árvore, os ratos estão seguros do velho corvo,  mas não têm uma linha de visão clara de nenhum  outro espaço do pátio, exceto aquele adjacente ao  buraco. As miniaturas de lacaios não podem entrar  no espaço de entrada da árvore. Regra especial: O velho corvo nefasto:  Ao rolar  os dados para mover um rato ou lacaio, se o(a)  jogador(a) rolar 1 no dado de ação, o velho corvo  mergulha na miniatura em movimento, causando 1  de ferida indefensável. A história continua...    Conforme se aproximava da raiz sombria da velha  árvore, o grupo foi surpreendido pelos vultos de diversos  ratos tirando suas cabeças peludas para fora da grama  alta.     — Por aqui! — assobiou um rato, e os estranhos  rapidamente desapareceram em um pequeno buraco que se  abriu embaixo de uma raiz contorcida. Esse novo incentivo  reforçou a coragem do grupo, mesmo enquanto ouviam o  crocitar do velho corvo nefasto e o guinchar apavorado da  Ratazana que virou sua presa.   Eles andaram pelo túnel retorcido esculpido na  madeira da velha árvore. Ainda havia bastante luz  penetrando da entrada do pátio atrás deles, de forma  que Collin conseguia ver os rostos jovens e amistosos dos  anfitriões. Os dois tinham lanças cruas esculpidas em  galhos finos, e o branco usava um peitoral feito de uma  casca de noz.    — Você não é das redondezas, não é? — perguntou  o rato do campo marrom-claro.    — Não — respondeu Collin, mirando Maginos  com olhos questionadores. Maginos deu-lhe um aceno de  aprovação e o príncipe continuou — Somos do castelo.    — Ah, entendi — confirmou o rato marrom-claro.  2 3 Bloco   inteiro: Condição para Derrota Se o contador de ampulheta atingir o contador de final  do capítulo na sequência do capítulo antes que os ratos  entrem no espaço de entrada da árvore ou se todos os  ratos forem capturados ao mesmo tempo, eles serão  derrotados. Organização do Capítulo Fim do Capítulo Coloque o contador de final do capítulo na página 6 da  sequência do capítulo. Organização do grupo Escolha 4 ratos para fazer parte do grupo neste capítulo.  Lily não pode ser um dos 4 ratos escolhidos para esse  capítulo por ainda não fazer parte do grupo.  Organização do monte de confrontos Para formar o monte de confrontos, misture e coloque  todas as cartas de confronto padrão viradas para  baixo na área de confronto, no tabuleiro de controle da  história. As cartas de confronto difíceis não são usadas  neste capítulo.  Organização dos blocos de sala Coloque os 3 seguintes blocos, como indicado abaixo:  a Casa de Guarda, os Túneis da Cozinha e a Entrada do  Túnel. Coloque os 4 ratos em uso neste capítulo sobre o  espaço de início marcado abaixo. Coloque normalmente  3 Guerreiros Ratazana no bloco da Casa de Guarda.  (Consulte “Colocando Lacaios no Tabuleiro”, na página 14  do livro de regras) . 2 : A Entrada do Túnel 4 :  Os Túneis da Cozinha 5 : A Casa de Guarda Regras especiais do Capítulo A Casa de Guarda Busca especial : O Tesouro do Faz- tudo.   (Observação: este item permite  que o faz-tudo procure uma arma ou  armadura de escolha.) Onda especial:  2 guerreiros ratazanas. O Esgoto Busca especial (em espaços de  água):  Barbante e Anzol.    (Observação: este item permite que  os ratos cheguem rapidamente a  lugares altos.) Regra especial: Saindo do Esgoto:  Antes que um  rato possa usar uma ação de explorar em uma  5 : A Casa de Guarda 1 2 1 2 6 : O Esgoto 1 2 1 2 O ícone da cabeça    de rato branco   representa   o espaço de início. Bloco   inteiro: 7 7 7 6 8 3 4 5 1 2 
+adicionar um lacaio-chefãocom múltiplas cartas de iniciativa,
+Rodada do jogo coloque as duas cartas no fundo da sequência de iniciativa
+como de costume, depois siga as regras de emboscada para
+Mice and Mystics é jogado ao longo de uma porção aprimeira daquelas duas cartas de iniciativa. Consulte ade rodadas. Cada rodada é composta de turnos. Opágina 14 para mais detalhes sobre Emboscadas .
+primeiro turno de uma rodada ca com acarta mais bem
+posicionada na sequência de iniciativa. Osegundo turno Quando todas as miniaturas associadas com uma carta de
+ ca com opróximo mais bem posicionado nesta sequência iniciativa jánão estiverem mais no tabuleiro do jogo, retire
+eassim por diante. Assim que for oturno da última carta acarta correspondente da sequência de iniciativa esuba
+na sequência de iniciativa, começauma nova rodada. todas as outras cartas para preencher alacuna.
+Quando uma carta de iniciativa aparecer na ordem de
+iniciativa, todas as miniaturas que acarta representar
+compartilharão oturno correspondente, mas executarão Otempo é curto!
+separadamente as ações. Para determinar em que ordem Se nãohouver nenhum lacaio
+os ratos eos lacaios realizam suas ações, os jogadores no tabuleiro depois do turno
+devem determinar primeiro aordem de iniciativa. do último rato na sequência de
+iniciativa, coloque 1 marcador
+de queijo na roda de queijo dos
+Determinando aordem lacaios. Continue fazendo isso
+de iniciativa todas as vezes em que oúltimo
+rato na sequência de iniciativa
+No início de um capítulo, ecada vez que uma nova carta concluir um turno enão houver
+de confronto for revelada, aordem de iniciativa deve ser nenhum lacaio no tabuleiro.
+novamente determinada.
+Se nenhuma carta de lacaio estiver na sequência Turnos de um rato- heróide iniciativa:
+No turno de um rato, ele pode executar 1 das seguintes
+Pegue as cartas de iniciativa de cada rato ede cada tipo ações edepois mover-se, ou mover-se e, então, executar 1
+de lacaio que estarãono tabuleiro no começodaquele das seguintes ações:
+confronto emisture-as em conjunto para criar um monte Fugir
+de iniciativa. Depois, um de cada vez, pegue cada uma das Batalhar
+cartas do monte de iniciativa ecoloque-as viradas para
+cima ao longo da sequência de iniciativa que ca ao lado Buscar
+do tabuleiro de controle da história. Coloque aprimeira Recuperar
+carta na posição 1, asegundo na posição 2 eassim por Explorar
+diante, atéque todas as cartas tenham sido colocadas.
+Alémde efetuar ou escolher nãoefetuar uma ação, os
+Se jáhouver cartas de lacaio na sequência de iniciativa: ratos podem executar alguma das seguintes ações livres, aqualquer momento durante seu turno:
+Simplesmente misture as cartas de iniciativa dos novos
+lacaios adicionados ecoloque-as nos próximos espaços Compartilhar
+disponíveis na sequência de iniciativa. Se os novos Equipar
+lacaios adicionados játiverem uma carta de iniciativa na Subir de nível
+sequência, não hánenhuma necessidade de adicionar
+outra carta de iniciativa àquela sequência para os lacaios. Cada açãolivre sópode ser executada uma vez durante oturno do rato. Não é permitida aexecução de uma ação
+Observação: Se houver mais cartas de iniciativa do que livre no meio de outra ação.
+espaços disponíveis na sequência de iniciativa, siga as regras
+normais de colocaçãode cartas de iniciativa esimplesmente
+permita que as cartas extras ampliem asequência Cartas de habilidade dos ratos
+temporariamente. Um rato sópode usar
+uma carta de habilidade
+Cartas de iniciativa dos chefões por turno, mesmo
+se tiver múltiplas
+Se um lacaio-chefãotiver mais de 1 carta de iniciativa, quando habilidades de açãofor colocado no tabuleiro de forma aleatória, selecione
+2 dessas cartas de iniciativa para incluir à sequência de livre. Escolha com
+iniciativa. Oturno daquele chefãoserárealizado toda vez sabedoria!
+que qualquer uma de suas cartas de iniciativa estiver na
+sequência. Se jáhouver cartas de lacaios na sequência ao
+7
 
-como demonstrado na seção de “Organização dos  blocos de sala” do capítulo jogado no momento. 7.  Determine a ordem de iniciativa:  Misture as cartas  de iniciativa que pertencem a cada rato e lacaio no  tabuleiro, no começo do capítulo e determine a ordem  de iniciativa inicial (consulte  Determinando a ordem de iniciativa , na página 7). 8.  Organize o tabuleiro de controle da história:  Coloque  o tabuleiro de controle da história do lado da área  da partida.  Coloque o marcador de ampulheta  na primeira página da sequência do capítulo e o  marcador de ﬁ  nal do capítulo na página observada  na seção “Fim do capítulo” do capítulo jogado no  momento. Misture as cartas de pesquisa restantes  e forme um monte de busca na área de busca do  tabuleiro de controle da história. Consulte a seção  Organização do monte de confrontos  do capítulo  jogado no momento para detalhes de como organizar  o monte de confrontos do capítulo correspondente. 9.  Itens adicionais:  Coloque os marcadores de queijo, as  miniaturas de lacaio, quaisquer cartas de iniciativa  e de habilidade restantes e uma pilha de todos os  outros marcadores ao lado da área de jogo dentro do  alcance dos jogadores. 10.  Siga todas as instruções especíﬁ  cas do capítulo:  Siga  quaisquer outras instruções de organização, como  observado na seção “Organização do capítulo” do  capítulo.   Para organizar uma partida de Mice and Mystics, siga  estes passos:  1.  Seleção de capítulo:  Escolha um capítulo de um livro  de histórias de Mice and Mystics. Dependendo de  quantas pessoas jogarem, talvez alguns jogadores  precisem escolher e controlar mais de um rato para  que o número correto de ratos esteja no grupo da  aventura. 2.  Escolha um herói:  Cada jogador escolhe seu herói- -rato (ou heróis) e reúne a carta de herói daquele rato,  a carta de iniciativa e a miniatura.  O capítulo em jogo  indicará aos jogadores quantos ratos vão se aventurar  nele (normalmente quatro).   3.  Escolha uma habilidade:  Os jogadores escolhem 1  carta de habilidade para cada rato que controlarem.   Não se esqueça de atender às exigências das classes  para a habilidade escolhida. 4.  Reúna os equipamentos:  Encontre as cartas de busca  indicadas na organização inicial do rato e equipe-as nele. Conﬁ  ra a seção “Organização do grupo” do  capítulo para todas as cartas ou itens de grupo extras  com que o grupo da aventura deve começar.  5.  Organize o tabuleiro:  Coloque os blocos de salas no  meio da área de jogo, como demonstrado na seção de  “Organização dos Blocos de Sala” do capítulo jogado  no momento. Lembre-se de colocar os blocos de modo  que as setas (localizadas em um canto de cada bloco  de sala) estejam apontando todas na mesma direção.  6.  Coloque as miniaturas no lugar:  Coloque as  miniaturas dos ratos e todas as de lacaio no tabuleiro,    Organização da partida 9 5 5 :  Guard Room 4 :  Kitchen Tunnels 2 :  Tunnel Entrance Starting Equipment D raw Empathetic Power :  When another  mouse on the same tile becomes poisoned,  stunned, cursed or webbed, Immediately add  1 cheese to Tilda’s stash.  Tilda’s Mace, Leather Breastplate HEALER 2 1 2 2 Maça de Tilda Ao atacar com esta maça, adicione 1   ao valor de batalha deste rato durante o   ataque para cada rato ferido  que estiver no mesmo    espaço que este rato. + 1 Peitoral    de Couro “É incrível o que pode ser feito a partir  de um sapato velho.” - Tilda You may use this ability as a free action.   Remove 1 wound marker from a mouse that  is on the same space as this mouse. Healers  pay one less cheese to use this ability. First  Aid can only be used once per turn. 2 Starting Equipment B orn to Lead :   When placing cards on the  initiative track, if Prince Collin is not in the  first initiative spot, immediately add 1 cheese  to his stash. Collin’s Sword, Leather Breastplate LEADER WARRIOR 2 1 2 2 + 1 Espada de Collin “Foi com esta espada que meu pai me   ensinou a lutar.”  - Collin + 1 Peitoral    de Couro “É incrível o que pode ser feito a partir  de um sapato velho.” - Tilda You may use this ability before taking a  turn with this mouse. Until the end of this  round, after a mouse performs an action,  that mouse may spend 1 cheese to perform  1 additional action. A mouse can only  perform 1 additional action in this way. 2 Starting Equipment Pilfer :   After Filch defeats a minion figure, add  1 cheese to Filch’s stash. If it was a Rat, Filch  may take this cheese from the minion wheel if  available. Prehensile Tail :  Filch may equip a dagger in  his tail as if it were an additonal paw slot. Dagger SCAMP 2 2 1 3 Ao atacar com este punhal, se o lacaio  defensor estiver abaixo deste rato na  sequência de iniciativa, ele  rola 1 dado a menos para       defender-se daquele ataque. Punhal You may use this ability instead of  performing this mouse’s normal battle  action. This mouse attacks once with each  knife or dagger it has equipped. 2 Starting Equipment D raw Power :  When attacking, Maginos  recieves 2 cheese for each     rolled instead  of 1. Maginos’ Staff MYSTIC 1 1 3 2 Cajado de Maginos Ao atacar uma miniatura que estiver no  mesmo espaço que este rato, considera- se que este cajado seja uma  arma de combate corporal  sem fio. + 1 You may use this ability instead of performing  this mouse’s normal battle action.  Choose up  to a number of minions equal to this mouse’s  current lore. Each minion figure chosen  is attacked by this mouse with a ranged  attack.  The battle value of that attack is 3.  Roll 3 action dice once to attack. Each minion  defends separately. 3 “I’ll save the kingdom,   just like my   father would have.” Collin 2 1 2 2 “Adventuring beats   being in jail.   If I survive that is.” Filch 2 2 1 3 “Mystic energies   can only be   channeled through   an uncluttered mind.” Maginos 1 1 3 2 “I’m oathsworn   to protect the   royal family.” Tilda 2 1 2 2 Aggressive:  After taking  a turn with this Rat  Warrior card, switch  this card with the one  directly above it on the  initiative track if any. 2 2 Rat Warriors “Mystic energies   can only be   channeled through   an uncluttered mind.” Maginos 1 1 3 2 “I’m oathsworn   to protect the   royal family.” Tilda 2 1 2 2 “Adventuring beats   being in jail.   If I survive that is.” Filch 2 2 1 3 “I’ll save the kingdom,   just like my   father would have.” Collin 2 1 2 2 Aggressive:  After taking  a turn with this Rat  Warrior card, switch  this card with the one  directly above it on the  initiative track if any. 2 2 Rat Warriors Aggressive:  After taking  a turn with this Rat  Warrior card, switch  this card with the one  directly above it on the  initiative track if any. 2 2 Rat Warriors Aggressive:  After taking  a turn with this Rat  Warrior card, switch  this card with the one  directly above it on the  initiative track if any. 2 2 Rat Warriors 2 2 2 2 4 4 4 4 3 3 3 3 6 1 “I’ll save the kingdom,   just like my   father would have.” Collin 2 1 2 2 = Os ícones dos personagens  representam as miniaturas  nesta organização de partida. 7 8 6 
+Espaços de área especiais
+3 : A Cozinha
+7 : A Sala de Jantar Háalgumas áreas maiores no jogo que nãosão quebradas
+em espaços menores. (Áreas como abancada na Cozinha,
+amesa na Sala de Jantar e acama nos Aposentos do Rei).
+Estas áreas sãochamadas espaços de área especiais. Os
+espaços de área especiais nãoseguem aregra normal de 4
+11 : Os Aposentos do Rei miniaturas pequenas ou 1 miniatura grande por espaço.
+Em vez disso, um espaçode área especial pode conter
+tantas miniaturas quantas caibam sicamente na área de
+superfície daquele espaço.
+Movimento dos Ratos Linhas amarelas evermelhas
+No início do turno de rato, o(a) jogador(a) que ocontrola
+deve rolar um dado de ação. Entre outros símbolos, cada
+lado de um dado tem um número que vai de 1 a 3. Adicione
+onúmero que sair na rolagem do dado de açãoao valor de
+movimento do rato para determinar onúmero de espaços LEADER
+que ele pode percorrer naquele turno. WARRIOR
+Exemplo: Opríncipe Collin tem um valor
+de movimento de 2 erola 1 no dado de
+ação. Assim, ele pode percorrer até 3 2 1 2 2
+espaços naquele turno (2+1).
+Born to Lead : When placing cards on the
+initiative track, if Prince Collin is not in the
+Espaços adjacentes first initiative spot, immediately add 1 cheese
+Os espaços neste to his stash.
+jogo nãotêm omesmo tamanho
+eforma, ealguns Linhas amarelas Starting Equipment
+espaços têmaté Cada linha amarela que divide dois espaços é marcada Collin s Sword, Leather Breastplate
+pequenas lacunas com uma seta que aponta em uma direção. Cruzar uma
+entre si. Para linha amarela contra adireção daquela seta custa 3
+determinar se os espaços do movimento. Cruzar uma linha amarela com aespaços sãoadjacentes, siga esta regra prática: se abase direçãodaquela seta custa o 1 espaçode movimento
+da miniatura de rato puder preencher alacuna entre dois de sempre.
+espaços, considera-se que eles sãoadjacentes. Mover uma Consideram-se adjacentes os espaços divididos por uma
+miniatura entre esses dois espaços conta como percorrer linha amarela.
+1 espaço.
+Linhas vermelhas
+Os ratos nãopodem mover-se de um espaçopara ooutro
+se, para isso, precisarem cruzar uma linha vermelha.
+Nãose consideram adjacentes os espaços divididos por uma
+linha vermelha.
+8
 
-7   Rodada do jogo Mice and Mystics é jogado ao longo de uma porção  de rodadas.  Cada rodada é composta de turnos.  O  primeiro turno de uma rodada ﬁ  ca com a carta mais bem  posicionada na sequência de iniciativa.  O segundo turno  ﬁ  ca com o próximo mais bem posicionado nesta sequência  e assim por diante.  Assim que for o turno da última carta  na sequência de iniciativa, começa uma nova rodada.   Quando uma carta de iniciativa aparecer na ordem de  iniciativa, todas as miniaturas que a carta representar  compartilharão o turno correspondente, mas executarão  separadamente as ações. Para determinar em que ordem  os ratos e os lacaios realizam suas ações, os jogadores  devem determinar primeiro a ordem de iniciativa.   Determinando a ordem de iniciativa No início de um capítulo, e cada vez que uma nova carta  de confronto for revelada, a ordem de iniciativa deve ser  novamente determinada.   Se nenhuma carta de lacaio estiver na sequência de iniciativa: Pegue as cartas de iniciativa de cada rato e de cada tipo  de lacaio que estarão no tabuleiro no começo daquele  confronto e misture-as em conjunto para criar um monte  de iniciativa.  Depois, um de cada vez, pegue cada uma das  cartas do monte de iniciativa e coloque-as viradas para  cima ao longo da sequência de iniciativa que ﬁ  ca ao lado  do tabuleiro de controle da história.  Coloque a primeira  carta na posição 1, a segundo na posição 2 e assim por  diante, até que todas as cartas tenham sido colocadas.  Se já houver cartas de lacaio na sequência de iniciativa:    Simplesmente misture as cartas de iniciativa dos novos  lacaios adicionados e coloque-as nos próximos espaços  disponíveis na sequência de iniciativa.  Se os novos  lacaios adicionados já tiverem uma carta de iniciativa na  sequência, não há nenhuma necessidade de adicionar  outra carta de iniciativa àquela sequência para os lacaios. Observação: Se houver mais cartas de iniciativa do que  espaços disponíveis na sequência de iniciativa, siga as regras  normais de colocação de cartas de iniciativa e simplesmente  permita que as cartas extras ampliem a sequência  temporariamente.   Cartas de iniciativa dos chefões Se um lacaio-chefão tiver mais de 1 carta de iniciativa, quando  for colocado no tabuleiro de forma aleatória, selecione  2 dessas cartas de iniciativa para incluir à sequência de  iniciativa.  O turno daquele chefão será realizado toda vez  que qualquer uma de suas cartas de iniciativa estiver na  sequência. Se já houver cartas de lacaios na sequência ao  adicionar um lacaio-chefão com múltiplas cartas de iniciativa,  coloque as duas cartas no fundo da sequência de iniciativa  como de costume, depois  siga as regras de emboscada para  a primeira daquelas duas cartas de iniciativa. Consulte a  página 14 para mais detalhes sobre  Emboscadas .  Quando todas as miniaturas associadas com uma carta de  iniciativa já não estiverem mais no tabuleiro do jogo, retire  a carta correspondente da sequência de iniciativa e suba  todas as outras cartas para preencher a lacuna. O tempo é curto! Se não houver nenhum lacaio  no tabuleiro depois do turno  do último rato na sequência de  iniciativa, coloque 1 marcador  de queijo na roda de queijo dos  lacaios.  Continue fazendo isso  todas as vezes em que o último  rato na sequência de iniciativa  concluir um turno e não houver  nenhum lacaio no tabuleiro.   Turnos de um rato- herói No turno de um rato, ele pode executar 1 das seguintes  ações e depois mover-se, ou mover-se e, então, executar 1  das seguintes ações: •  Fugir •  Batalhar •  Buscar •  Recuperar •  Explorar Além de efetuar ou escolher não efetuar uma ação, os  ratos podem executar alguma das seguintes ações livres, a  qualquer momento durante seu turno: •  Compartilhar •  Equipar •  Subir de nível Cada ação livre só pode ser executada uma vez durante o  turno do rato.  Não é permitida a execução de uma ação  livre no meio de outra ação. Cartas de habilidade dos ratos Um rato só pode usar  uma carta de habilidade  por turno, mesmo  se tiver múltiplas  habilidades de ação  livre. Escolha com  sabedoria! 
+9 : The Alchemist
+Áreas negras eparedes Características do Tabuleiro
+Os vários blocos de salas tambémtêm diversas
+características grá cas, como cristais que se sobressaem
+da terra ou pratos de comida descartada. Nãose
+consideram quaisquer dessas características como os
+próprios espaços, mas parte deles como acaveira na
+Câmara de Alquimia ou oelmo na Casa de Guarda ou
+espaços intermediários como no caso dos cristais
+nos Túneis de Cristal. Só é possível atravessar as
+5 : A Casa de Guarda características dos espaços de intervalo do tabuleiro se aregra geral do movimento entre espaços, descrita ao lado,
+for aplicável.
+Algumas áreas em blocos de salas sãocompletamente
+coloridas de preto. Essas áreas representam arocha
+sólida. Não é possível mover-se nelas ou atravessá-las de 2 : A Entrada do Túnel
+jeito nenhum.
+Alémdisso, hááreas de blocos que são arepresentação
+grá ca de uma parede. Essas áreas nãosão tratadas como
+espaços enunca é possível mover-se nelas ou atravessá-
+-las. No entanto, háuma exceção aessa regra. No bloco
+dos Canos, as áreas escuras representam as lacunas entre
+eles. Só é possível atravessar essas lacunas usando itens
+que permitem aum rato atravessar as linhas vermelhas,
+como o Barbante & Anzol ou o Pergaminho Levitar.
+10 : Os Túneis de Cristal
+9
+10 : Os Túneis de Cristal
 
-8   Espaços de área especiais 3 : A Cozinha Há algumas áreas maiores no jogo que não são quebradas  em espaços menores.  (Áreas como a bancada na Cozinha,  a mesa na Sala de Jantar e a cama nos Aposentos do Rei).   Estas áreas são chamadas espaços de área especiais.  Os  espaços de área especiais não seguem a regra normal de 4  miniaturas pequenas ou 1 miniatura grande por espaço.   Em vez disso, um espaço de área especial pode conter  tantas miniaturas quantas caibam ﬁ  sicamente na área de  superfície daquele espaço.      Linhas amarelas e vermelhas 7 : A Sala de Jantar Linhas amarelas Cada linha amarela que divide dois espaços é marcada  com uma seta que aponta em uma direção.  Cruzar uma  linha amarela contra a direção daquela seta custa 3  espaços do movimento.  Cruzar uma linha amarela com a  direção daquela seta custa o 1 espaço de movimento de sempre.  Consideram-se adjacentes os espaços divididos por uma  linha amarela.   Linhas vermelhas Os ratos não podem mover-se de um espaço para o outro  se, para isso, precisarem cruzar uma linha vermelha. Não se consideram adjacentes os espaços divididos por uma  linha vermelha.   Movimento dos Ratos No início do turno de rato, o(a) jogador(a) que o controla  deve rolar um dado de ação.  Entre outros símbolos, cada  lado de um dado tem um número que vai de 1 a 3.  Adicione  o número que sair na rolagem do dado de ação ao valor de  movimento do rato para determinar o número de espaços  que ele pode percorrer naquele turno.  Exemplo:  O príncipe Collin tem um valor  de movimento de 2 e rola 1 no dado de  ação.  Assim, ele pode percorrer até 3  espaços naquele turno (2+1).   Espaços adjacentes Os espaços neste  jogo não têm o  mesmo tamanho  e forma, e alguns  espaços têm até  pequenas lacunas  entre si.  Para  determinar se os  espaços são adjacentes, siga esta regra prática: se a base  da miniatura de rato puder preencher a lacuna entre dois  espaços, considera-se que eles são adjacentes. Mover uma  miniatura entre esses dois espaços conta como percorrer  1 espaço.  11 : Os Aposentos do Rei Starting Equipment B orn to Lead :   When placing cards on the  initiative track, if Prince Collin is not in the  first initiative spot, immediately add 1 cheese  to his stash. Collin’s Sword, Leather Breastplate LEADER WARRIOR 2 1 2 2 
+11 : Os Aposentos do Rei
+Compartilhando espaços Observação: Por estarem lutando contra acorrenteza, os ratos nãopodem usar ações livres enquanto estiverem em espaços de água.
+Até 4 miniaturas pequenas podem ocupar omesmo espaço.
+Contudo, uma miniatura grande (como uma aranha ou Os lacaios nãosão afetados por espaços de água de jeito
+centopeia) ocupa um espaçocheio. Considera-se um nenhum.
+espaçocheio quando 4 miniaturas pequenas ou 1 grande
+cabem nele. Não é possível atravessar ou parar em um
+espaçocheio de ratos ou os lacaios. Deslocando-se pelas ratoeiras
+Ao mover-se em uma ratoeira, orato deve
+fazer uma pausa no movimento para
+descobrir se ativou aarmadilha. Role
+um dado de açãopara cada ponto de
+movimento do rato. Se orato for da classe
+ faz-tudo , ojogador pode rolar um dado
+de açãopara cada ponto de sabedoria, em
+vez de para cada ponto de movimento.
+Se pelo menos 1 símbolo sair na rolagem de
+dados, orato passa em segurançasobre aratoeira epode
+continuar omovimento. Se nenhum símbolo sair na
+rolagem de dados, aarmadilha é acionada e aratoeira é
+retirada. Orato recebe 1 ferida, coleta 1 marcador de queijo
+e é derrubado. Consulte apágina 17 para mais detalhes
+Quando entra em um espaçoocupado por um lacaio, sobre Derrubado . Sempre que ativar uma armadilha, o
+orato deve encerrar omovimento. Se começar oturno do rato termina imediatamente.
+movimento no mesmo espaçoque um lacaio ou vários,
+orato sópode sair daquele espaçose onúmero de ratos Lacaios nãosão afetados por ratoeiras.
+(antes do movimento) for igual ou maior do que ode
+lacaios nesse espaço.
+Ações de rato
+Movendo-se na água
+Quando entra na água, mesmo que de outro espaçode Fugir
+água, orato deve encerrar omovimento. Tentar entrar Se játiver se movimentado, orato pode usar uma açãoem um espaçofora de água vindo de um espaçode água de fuga para mover-se novamente. Para fugir, basta
+exige omovimento inteiro do rato. O(a) jogador(a) deve rolar odado de ação emover novamente usando onovo
+rolar um dado de açãopara esse rato epara cada rato resultado da rolagem. Todas as regras de movimento
+no espaçode destino. Se pelo menos 1 símbolo sair na normais aplicam-se ao usar aação de fuga.
+rolagem de dados, orato conseguiu sair da água. Coloque
+orato no espaçode destino. Se nenhum símbolo sair
+na rolagem de dados, orato nãose move. Batalhar
+Os ataques em Mice and Mystics sãoefetuados com arolagem de dados de açãodos jogadores. Hádiversos
+resultados relevantes: os símbolos de espada, de espada/
+escudo, de arco ede queijo. Ao defender-se contra um
+ataque, sóos símbolos de espada/escudo eos de queijo
+sãorelevantes. Sempre que um jogador atacar
+ou defender com um rato, se um ou vários
+símbolos de queijo saírem na rolagem de dados,
+orato ganha 1 marcador de queijo para cada
+símbolo de queijo rolado.
+Algumas águas tambémtêm correnteza, indicada por
+setas direcionais em algum lugar ao longo do caminho
+de água. Orato que se mover na água nãopode ir contra Ataque corporal
+adireção da correnteza. No mde seu turno, se orato Se estiver armado com uma arma de ataque corporal, oestiver em uma área de água com correnteza, mova-oum rato pode executar um ataque corporal. Para executar um
+espaçoem direção aela. Se isto arrastá-lo para fora do ataque corporal, primeiro escolha um alvo selecionando
+bloco de sala, ele serácapturado. Consulte aseção Rato um lacaio que estáno mesmo espaçoou adjacente ao
+capturado , na página 17, para mais detalhes. 16 : O Cano de Drenagem do Esgoto rato atacante (consulte as regras de Movimento para
+10
 
-9   Características do Tabuleiro Os vários blocos de salas também têm diversas  características gráﬁ  cas, como cristais que se sobressaem  da terra ou pratos de comida descartada.  Não se  consideram quaisquer dessas características como os  próprios espaços, mas parte deles — como a caveira na  Câmara de Alquimia ou o elmo na Casa de Guarda — ou  espaços intermediários — como no caso dos cristais  nos Túneis de Cristal.   Só é possível atravessar as  características dos espaços de intervalo do tabuleiro se a  regra geral do movimento entre espaços, descrita ao lado,  for aplicável.    Áreas negras e paredes 2 : A Entrada do Túnel Algumas áreas em blocos de salas são completamente  coloridas de preto.  Essas áreas representam a rocha  sólida.  Não é possível mover-se nelas ou atravessá-las de  jeito nenhum.   10 : Os Túneis de Cristal Além disso, há áreas de blocos que são a representação  gráﬁ  ca de uma parede.  Essas áreas não são tratadas como  espaços e nunca é possível mover-se nelas ou atravessá- -las. No entanto, há uma exceção a essa regra.  No bloco  dos Canos, as áreas escuras representam as lacunas entre  eles.  Só é possível atravessar essas lacunas usando itens  que permitem a um rato atravessar as linhas vermelhas,  como o Barbante & Anzol ou o Pergaminho Levitar.  9 :  The Alchemist 10 : Os Túneis de Cristal 5 : A Casa de Guarda 
+determinar aadjacência). Depois, role o In igindo feridas
+equivalente em dados ao valor de batalha
+desse rato. Lembre-se de adicionar todos Feridas em lacaios que nãosão chefões
+os bônus que os itens do rato ou as armas Quando 1 ou mais feridas sãoinfl igidas aum
+equipadas possam conceder. Some todos os miniatura que nãoseja um chefão, consulte acarta de
+símbolos de espada eespada/escudo que foram iniciativa correspondente.
+rolados. Esse valor será onúmero de golpes
+ Se essa carta mostrar que este lacaio sótem 1 de vida,
+que orato infl igirá. aminiatura é derrotada. Retire-ado tabuleiro.
+Se um rato infl igiu um golpe ou mais, o(a) jogador(a) à Se aminiatura derrotada era aúltima representada pela carta de iniciativa, retire tambémessa carta da
+esquerda do(a) jogador(a) da vez rola adefesa para osequência.
+lacaio alvo. Some aquantidade de símbolos de espada/ Se acarta de iniciativa da miniatura mostrar que
+escudo rolados. Para cada espada/escudo, ela tem mais de 1 de vida, coloque 1 marcador de
+olacaio bloqueia um dos golpes do rato ferida sobre essa carta para cada ferida recebida.
+atacante. Cada golpe nãodesbloqueado Quando uma miniatura de vida múltipla tiver feridas
+infl ige uma ferida ao lacaio alvo. equivalentes ou superiores à respectiva carta de
+Sempre que um(a) jogador(a) atacar ou iniciativa, ela seráderrotada. Retire aminiatura
+defender com um lacaio, se 1 ou vários símbolos do tabuleiro e arespectiva carta de iniciativa da
+de queijo saírem na rolagem de dados, adicione sequência, se aplicável.
+um marcador de queijo à roda dos lacaios no
+tabuleiro de controle da história para cada Feridas em lacaios-chefões
+símbolo de queijo rolado.
+Os lacaios-chefões normalmente têmmúltiplas cartas
+Ataque adistância de iniciativa na sequência de iniciativa. Cada vez que um
+rato infl ige uma ferida no chefão, selecione qual carta de
+Se equipar um rato com uma arma de ataques iniciativa deve receber aferida.
+adistância ou feitiço, ele pode executar um Quando uma carta de iniciativa de chefãotiver oataque adistância. Os ataques adistância sãoequivalente ou superior em feridas ao respectivo valor de
+executados do mesmo modo que os corporais, vida, retire essa carta da sequência de iniciativa. Assim
+exceto que cada símbolo de arco conta como que aúltima carta de iniciativa do chefãofor retirada
+um acerto em vez do símbolo de espada/escudo da sequência, retire do tabuleiro também aminiatura
+ou espada. Alémdisso, ao selecionar um alvo correspondente: ochefão foi derrotado.
+para oataque, o(a) jogador(a) pode selecionar
+qualquer lacaio no mesmo bloco de sala
+que estiver dentro do campo de visãodo rato atacante.
+Contudo, se houver lacaios no mesmo espaçoou adjacente
+ao rato, um desses lacaios próximos deve ser selecionado
+como alvo do ataque.
+Vendo oalvo
+11 : The King s Chamber Com oobjetivo de efetuar um ataque adistância, para
+determinar se um rato pode ver um alvo, trace uma linha Filch
+imaginária do centro do espaçoem que aminiatura atacante 2 2 1 3
+estáaté ocentro do espaçoda miniatura alvo. Use aborda
+de uma carta ou este livro de regras, se necessário. Se a Correr perigo é melhor que ficar na cadeia.
+linha imaginária passar por alguma área preta ou por Claro, se eu sobreviver. 
+paredes, signi ca que oataque ou feitiçonão podem ser
+usados. Fora isso, algumas características do tabuleiro
+podem dar aimpressão de que bloqueariam alinha de
+visão. Os jogadores podem determinar entre si quais dessas
+características devem bloquear alinha de vista do rato.
+11
 
-10 Observação: Por estarem lutando contra a correnteza, os ratos não  podem usar ações livres enquanto estiverem em espaços de água.   Os lacaios não são afetados por espaços de água de jeito  nenhum.   Deslocando-se pelas ratoeiras Ao mover-se em uma ratoeira, o rato deve  fazer uma pausa no movimento para  descobrir se ativou a armadilha.  Role  um dado de ação para cada ponto de  movimento do rato. Se o rato for da classe  “faz-tudo”, o jogador pode rolar um dado  de ação para cada ponto de sabedoria, em  vez de para cada ponto de movimento.   Se pelo menos 1 símbolo   sair na rolagem de  dados, o rato passa em segurança sobre a ratoeira e pode  continuar o movimento.  Se nenhum símbolo   sair na  rolagem de dados, a armadilha é acionada e a ratoeira é  retirada. O rato recebe 1 ferida, coleta 1 marcador de queijo  e é derrubado. Consulte a página 17 para mais detalhes  sobre  Derrubado . Sempre que ativar uma armadilha, o  turno do rato termina imediatamente.  Lacaios não são afetados por ratoeiras.   Ações de rato   Fugir Se já tiver se movimentado, o rato pode usar uma ação  de fuga para mover-se novamente.  Para fugir, basta  rolar o dado de ação e mover novamente usando o novo  resultado da rolagem.  Todas as regras de movimento  normais aplicam-se ao usar a ação de fuga.   B atalhar Os ataques em Mice and Mystics são efetuados com a  rolagem de dados de ação dos jogadores. Há diversos  resultados relevantes: os símbolos de espada, de espada/ escudo, de arco e de queijo.  Ao defender-se contra um  ataque, só os símbolos de espada/escudo e os de queijo  são relevantes.  Sempre que um jogador atacar  ou defender com um rato, se um ou vários  símbolos de queijo saírem na rolagem de dados,  o rato ganha 1 marcador de queijo para cada  símbolo de queijo rolado.     Ataque corporal Se estiver armado com uma arma de ataque corporal, o  rato pode executar um ataque corporal.  Para executar um  ataque corporal, primeiro escolha um alvo selecionando  um lacaio que está no mesmo espaço ou adjacente ao  rato atacante (consulte as regras de  Movimento  para    Compartilhando espaços Até 4 miniaturas pequenas podem ocupar o mesmo espaço.   Contudo, uma miniatura grande (como uma aranha ou  centopeia) ocupa um espaço cheio. Considera-se um  espaço cheio quando 4 miniaturas pequenas ou 1 grande  cabem nele.  Não é possível atravessar ou parar em um  espaço cheio de ratos ou os lacaios. 11 : Os Aposentos do Rei Quando entra em um espaço ocupado por um lacaio,  o rato deve encerrar o movimento.  Se começar o  movimento no mesmo espaço que um lacaio ou vários,  o rato só pode sair daquele espaço se o número de ratos  (antes do movimento) for igual ou maior do que o de  lacaios nesse espaço.   Movendo-se na água Quando entra na água, mesmo que de outro espaço de  água, o rato deve encerrar o movimento.   Tentar entrar  em um espaço fora de água vindo de um espaço de água  exige o movimento inteiro do rato. O(a) jogador(a) deve  rolar um dado de ação para esse rato e para cada rato  no espaço de destino.  Se pelo menos 1 símbolo   sair na  rolagem de dados, o rato conseguiu sair da água. Coloque  o rato no espaço de destino.  Se nenhum símbolo   sair  na rolagem de dados, o rato não se move. 16 : O Cano de Drenagem do Esgoto Algumas águas também têm correnteza, indicada por  setas direcionais em algum lugar ao longo do caminho  de água.  O rato que se mover na água não pode ir contra  a direção da correnteza.  No ﬁ  m de seu turno, se o rato  estiver em uma área de água com correnteza, mova-o um  espaço em direção a ela.  Se isto arrastá-lo para fora do  bloco de sala, ele será capturado.  Consulte a seção  Rato  capturado , na página 17, para mais detalhes. 
+3 : A Cozinha
+Buscar Explorar
+Para executar uma açãode busca, o(a) Aação de explorar é ojeito normal que os ratos se movem
+jogador(a) deve anunciar que seu rato estádo bloco de sala em que se encontram para um diferente.
+fazendo uma busca erolar um dado de ação. Se Uma açãode explorar sópode ser executada quando não
+osímbolo sair na rolagem de dados, esse(a) houver nenhum lacaio no mesmo bloco de sala que odos
+jogador(a) saca 1 carta do topo do monte de busca. Se aratos.
+carta for um item, arma, armadura,
+acessório, pergaminho ou truque, Há 2 tipos de espaços em que um rato pode usar uma ação
+o(a) jogador(a) pode: de explorar: um adjacente auma saída euma área reversa.
+ colocar na mochila de busca do
+rato para usar mais tarde, ou Explorando uma saída
+ descartá-la imediatamente por
+1 queijo.
+Se for uma carta de evento, siga
+as instruções na carta. Uma vez
+que obtiver sucesso na busca, orato
+nãopode buscar de novo no mesmo
+bloco.
+Quando estiver em um espaçoadjacente auma saída, o
+Recuperar-se rato pode usar uma açãode explorar para tentar mover-se
+Se atordoado ou preso por teia, orato pode usar uma para um novo bloco.
+açãode recuperar para livrar-se desse efeito negativo.
+Consulte Efeitos negativos , na página 17, para mais Para isso, esse novo bloco deve ter uma saída da mesma
+detalhes dos efeitos Atordoado e Preso por teia. cor alinhada com asaída adjacente do bloco em que orato se encontra.
+Recuperando-se do atordoamento
+Quando um rato atordoado executa uma
+açãode recuperar, retire omarcador de
+atordoamento dessa carta de iniciativa.
+Recuperando-se da teia
+Quando orato executa uma açãode 4 : Os Túneis da Cozinha
+recuperar da teia, role um dado de ação. Se
+osímbolo sair na rolagem de dados, retire
+omarcador de teia da carta de iniciativa do
+rato.
+Estes dois blocos estãoadequadamente alinhados. Orato
+pode usar uma açãode explorar para mover-se do primeiro
+bloco para ooutro.
+Cada bloco tem 2 lados: um lado azul eum laranja. Se
+olado do bloco para oqual orato vai tiver uma cor
+diferente do que ele estiver, vire obloco de destino do rato,
+mantendo aseta de orientaçãona direçãocerta. Se nãohouver nenhuma saída alinhada no lado apropriado, orato nãopode explorar onovo bloco.
+12
+2 : A Entrada do Túnel
 
-11   Inﬂ  igindo feridas   Feridas em lacaios que não são chefões Quando 1 ou mais feridas são infl  igidas a um  miniatura que não seja um chefão, consulte a carta de  iniciativa correspondente.  •  Se essa carta mostrar que este lacaio só tem 1 de vida,  a miniatura é derrotada. Retire-a do tabuleiro.  •  Se a miniatura derrotada era a última representada  pela carta de iniciativa, retire também essa carta da  sequência. •  Se a carta de iniciativa da miniatura mostrar que  ela tem mais de 1 de vida, coloque 1 marcador de  ferida sobre essa carta para cada ferida recebida.   Quando uma miniatura de vida múltipla tiver feridas  equivalentes ou superiores à respectiva carta de  iniciativa, ela será derrotada. Retire a miniatura  do tabuleiro e a respectiva carta de iniciativa da  sequência, se aplicável.   Feridas em lacaios-chefões Os lacaios-chefões normalmente têm múltiplas cartas  de iniciativa na sequência de iniciativa. Cada vez que um  rato infl  ige uma ferida no chefão, selecione qual carta de  iniciativa deve receber a ferida.  Quando uma carta de iniciativa de chefão tiver o  equivalente ou superior em feridas ao respectivo valor de  vida, retire essa carta da sequência de iniciativa. Assim  que a última carta de iniciativa do chefão for retirada  da sequência, retire do tabuleiro também a miniatura  correspondente: o chefão foi derrotado. “Correr perigo é melhor   que ficar na cadeia.   Claro, se eu sobreviver.” Filch 2 2 1 3 determinar a adjacência). Depois, role o  equivalente em dados ao valor de batalha  desse rato. Lembre-se de adicionar todos  os bônus que os itens do rato ou as armas  equipadas possam conceder.  Some todos os  símbolos de espada e espada/escudo que foram  rolados.  Esse valor será o número de golpes  que o rato infl  igirá.   Se um rato infl  igiu um golpe ou mais, o(a) jogador(a) à  esquerda do(a) jogador(a) da vez rola a defesa para o  lacaio alvo. Some a quantidade de símbolos de espada/ escudo rolados. Para cada espada/escudo,  o lacaio bloqueia um dos golpes do rato  atacante.  Cada golpe não desbloqueado  infl  ige uma ferida ao lacaio alvo.  Sempre que um(a) jogador(a) atacar ou  defender com um lacaio, se 1 ou vários símbolos  de queijo saírem na rolagem de dados, adicione  um marcador de queijo à roda dos lacaios no  tabuleiro de controle da história para cada  símbolo de queijo rolado.   Ataque a distância Se equipar um rato com uma arma de ataques  a distância ou feitiço, ele pode executar um  ataque a distância.  Os ataques a distância são  executados do mesmo modo que os corporais,  exceto que cada símbolo de arco conta como  um acerto em vez do símbolo de espada/escudo  ou espada. Além disso, ao selecionar um alvo  para o ataque, o(a) jogador(a) pode selecionar  qualquer lacaio no mesmo bloco de sala  que estiver dentro do campo de visão do rato atacante.  Contudo, se houver lacaios no mesmo espaço ou adjacente  ao rato, um desses lacaios próximos deve ser selecionado  como alvo do ataque.   Vendo o alvo Com o objetivo de efetuar um ataque a distância, para  determinar se um rato pode ver um alvo, trace uma linha  imaginária do centro do espaço em que a miniatura atacante  está até o centro do espaço da miniatura alvo.  Use a borda  de uma carta ou este livro de regras, se necessário.  Se a  linha imaginária passar por alguma área preta ou por  paredes, signiﬁ  ca que o ataque ou feitiço não podem ser  usados.  Fora isso, algumas características do tabuleiro  podem dar a impressão de que bloqueariam a linha de  visão.  Os jogadores podem determinar entre si quais dessas  características devem bloquear a linha de vista do rato. 11 :  The King’s Chamber 
+1 : O Pátio
+3 : A Cozinha
+3 : A Cozinha
+Explorando uma área reversa
+As posições reversas sãomarcadas com este símbolo:
+Quando orato executa uma açãode explorar em uma
+posiçãoreversa, retire os ratos do bloco de sala evire-o,
+mantendo para cima olado com aseta na direçãocerta. 15 : Os Encanamentos Obloco em que orato estátem olaranja virado para cima. Obloco de destino tambémdeveria estar com olaranja virado Depois, coloque todos os ratos na posiçãoreversa
+para cima. localizada no lado revelado do bloco de sala (ou espaçoadjacente, se houver mais de 4 ratos no grupo).
+Há, ainda, dois tipos especiais de posições reversas:
+5 : A Casa de Guarda
+Esta posiçãoreversa sópode ser explorada quando ogrupo tiver disponível omarcador de Barbante & Anzol.
+Este bloco nãopode ser explorado pelos ratos pois nãoexiste
+nenhuma saída alinhada com asaída adjacente ao rato.
+2 : A Entrada do Túnel
+Quando orato executa com sucesso uma açãode
+explorar para mover-se para um novo bloco, ele etodos Apenas ofaz-tudo e oladrão podem explorar as áreas
+os companheiros no mesmo bloco sãoimediatamente marcadas com esse símbolo de posiçãoreversa.
+colocados em um espaçoadjacente à área de saída no
+novo bloco.
+6 : O Esgoto
+13
 
-12 Explorar A ação de explorar é o jeito normal que os ratos se movem  do bloco de sala em que se encontram para um diferente.  Uma ação de explorar só pode ser executada quando não  houver nenhum lacaio no mesmo bloco de sala que o dos  ratos.      Há 2 tipos de espaços em que um rato pode usar uma ação  de explorar: um adjacente a uma saída e uma área reversa.   Explorando uma saída 3 : A Cozinha Quando estiver em um espaço adjacente a uma saída, o  rato pode usar uma ação de explorar para tentar mover-se  para um novo bloco. Para isso, esse novo bloco deve ter uma saída da mesma  cor alinhada com a saída adjacente do bloco em que o  rato se encontra.   2 : A Entrada do Túnel 4 :  Os Túneis da Cozinha Estes dois blocos estão adequadamente alinhados.  O rato  pode usar uma ação de explorar para mover-se do primeiro  bloco para o outro. Cada bloco tem 2 lados: um lado azul e um laranja.  Se  o lado do bloco para o qual o rato vai tiver uma cor  diferente do que ele estiver, vire o bloco de destino do rato,  mantendo a seta de orientação na direção certa.  Se não  houver nenhuma saída alinhada no lado apropriado, o  rato não pode explorar o novo bloco.   Buscar Para executar uma ação de busca, o(a)  jogador(a) deve anunciar que seu rato está  fazendo uma busca e rolar um dado de ação.  Se  o símbolo   sair na rolagem de dados, esse(a)  jogador(a) saca 1 carta do topo do monte de busca. Se a  carta for um item, arma, armadura,  acessório, pergaminho ou truque,  o(a) jogador(a) pode: •   colocar na mochila de busca do  rato para usar mais tarde, ou •   descartá-la imediatamente por  1 queijo.  Se for uma carta de evento, siga  as instruções na carta.  Uma vez  que obtiver sucesso na busca, o rato  não pode buscar de novo no mesmo  bloco.   Recuperar-se Se atordoado ou preso por teia, o rato pode usar uma  ação de recuperar para livrar-se desse efeito negativo.   Consulte  Efeitos negativos , na página 17, para mais  detalhes dos efeitos Atordoado e Preso por teia.   Recuperando-se do atordoamento Quando um rato atordoado executa uma  ação de recuperar, retire o marcador de  atordoamento dessa carta de iniciativa.   Recuperando-se da teia Quando o rato executa uma ação de  recuperar da teia, role um dado de ação.  Se  o símbolo   sair na rolagem de dados, retire  o marcador de teia da carta de iniciativa do  rato. 
+Compartilhando espaços na página 10), escolha
+uma nova entrada para colocar os lacaios restantes
+seguindo as mesmas regras.
+2. Coloque todos os lacaios grandes no espaçode
+entrada de lacaio vazio mais próximo aos ratos, um
+por vez. Se houver múltiplas opções disponíveis, os
+jogadores escolhem qual espaçoquerem usar.
+3. Um apósoutro, coloque todos os lacaios pequenos
+nos espaços de entrada de lacaios restantes (nãocheios) mais próximos aos ratos. Se houver múltiplas
+opções disponíveis, os jogadores escolhem quais
+espaços querem usar. Tente espalhar os lacaios omáximo possível.
+4. Sempre que sãoadicionados novos lacaios, suas
+respectivas cartas de iniciativa devem ser adicionadas
+à sequência de iniciativa. Consulte Determinando aordem de iniciativa , na página 7, para mais detalhes.
+Marcadores de lacaios
+Ojogo inclui 4 marcadores de
+Guerreiro de Elite e 1 marcador do
+capitão Vurst. Se um confronto
+ou capítulo indica que devem ser
+colocados guerreiros ratazanas de elite,
+Confrontos use as miniaturas de ratazanas, mas
+Cada vez que orato explora uma área ainda nãoadicione os marcadores de Guerreiro
+explorada durante ocapítulo, haveráum confronto para de Elite embaixo das miniaturas para
+os ratos. Saque uma carta do monte de confrontos, amostrar que as ratazanas adicionadas
+menos que indicado ocontrário no capítulo do momento. no momento são, na verdade,
+Cada carta de confronto tem confrontos potenciais guerreiros ratazanas de elite. Siga amúltiplos, dependendo do progresso no capítulo. Use omesma regra para ocapitão Vurst. Se oconfronto que corresponde ao espaçode página que oconfronto indicar guerreiros ratazanas,
+marcador de ampulheta ocupa no tabuleiro de controle use as miniaturas de ratazana sem
+da história. Coloque os novos lacaios usando as regras de nenhum marcador embaixo.
+colocaçãoabaixo, depois determine aordem de iniciativa.
+Assim que posicionados, coloque acarta de confrontos, Ratoeiras
+virada para cima, sobre omonte de confrontos. Se ainda Algumas cartas de confronto incluem
+houver cartas de confrontos anteriores, descarte-as. Essa apalavra Ratoeira perto do topo da
+nova carta de confronto agora determinará opróximo carta. Quando um confronto inclui uma
+efeito de onda nãoespecí ca ao capítulo. ratoeira, coloque 1 marcador de ratoeira
+em cada espaçodo bloco de sala atual,
+Colocando os lacaios no tabuleiro marcado pelo símbolo
+Ao colocar novos lacaios no tabuleiro de X vermelho. Para
+por conta de um confronto ou de uma as regras de como
+regra especí ca do capítulo, coloque-os funcionam as ratoeiras,
+nos espaços de entrada de lacaios. consulte aseção Movendo-se por
+Esses espaços sãomarcados com oratoeiras , na página 10.
+símbolo mostrado à direita. Para colocar
+novos lacaios no tabuleiro, siga este Emboscadas
+procedimento: Algumas cartas de confronto incluem apalavra 2 : Tunnel Entrance
+1. Coloque todos os lacaios pequenos com ataque a Emboscada perto do topo da carta. Ao determinar adistância, nas entradas mais distantes possíveis ordem de iniciativa de um confronto por emboscada,
+dos ratos. Se houver múltiplas opções disponíveis, coloque primeiro todas as cartas de lacaio na sequência
+os jogadores escolhem qual espaçoquerem usar. de iniciativa, como de costume. Role, então, um dado de
+Se houver um espaçode área especial limitado em açãopara cada carta de iniciativa de lacaio na sequência
+vermelho com um espaçode entrada de lacaio,
+em vez disso, coloque láos lacaios que atacam ade iniciativa, um por vez. Avance acarta na sequência de
+distância. Se oespaço escolhido car cheio (consulte iniciativa oequivalente ao que sair na rolagem de dados,
+2 : Tunnel Entrance
 
-13   Explorando uma área reversa As posições reversas são marcadas com este símbolo: 1 : O Pátio Quando o rato executa uma ação de explorar em uma  posição reversa, retire os ratos do bloco de sala e vire-o,  mantendo para cima o lado com a seta na direção certa.  Depois, coloque todos os ratos na posição reversa  localizada no lado revelado do bloco de sala (ou espaço  adjacente, se houver mais de 4 ratos no grupo). Há, ainda, dois tipos especiais de posições reversas: 6 : O Esgoto Esta posição reversa só pode ser explorada quando o  grupo tiver disponível o marcador de Barbante & Anzol. 15 : Os Encanamentos Apenas o faz-tudo e o ladrão podem explorar as áreas  marcadas com esse símbolo de posição reversa. 2 : A Entrada do Túnel 3 : A Cozinha O bloco em que o rato está tem o laranja virado para cima. O  bloco de destino também deveria estar com o laranja virado  para cima. 5 : A Casa de Guarda 3 : A Cozinha Este bloco não pode ser explorado pelos ratos pois não existe  nenhuma saída alinhada com a saída adjacente ao rato. Quando o rato executa com sucesso uma ação de  explorar para mover-se para um novo bloco, ele e todos  os companheiros no mesmo bloco são imediatamente  colocados em um espaço adjacente à área de saída no  novo bloco.  
+colocando para baixo as cartas ultrapassadas por ela. Compartilhar
+As emboscadas nãoafetam as ondas de lacaios para arespectiva carta. Ao executar uma açãode compartilhar, orato pode
+livremente trocar cartas de busca e/ou marcadores de
+queijo com outro rato que esteja no mesmo ou em um
+Baratas Gananciosas espaçoadjacente.
+Alguns confrontos incluem baratas gananciosas . Essas
+usam amesma carta de iniciativa que as baratas normais.
+Quando uma barata gananciosa é colocada em jogo, Equipar
+todas as baratas no jogo tornam-se baratas gananciosas. Ao executar uma açãode equipar, orato pode mover
+Quando uma barata gananciosa rouba queijo de um rato, cartas das áreas de equipamento para amochila ou da
+esse queijo serácolocado na roda de queijo dos lacaios no mochila para as áreas de equipamento. Observe que, atabuleiro de controle da história. qualquer momento, um rato sópode ter até 3 cartas que
+nãosejam de truque na mochila. Se, em algum momento,
+orato superar esse limite, o(a) jogador(a) deve escolher
+Ondas edescartar 1 carta que nãoseja de truque da mochila do
+Cada vez que 1 ou mais símbolos rato. As cartas na mochila devem ser colocadas em uma
+de queijo saírem na rolagem de pilha virada para baixo na frente do rato. Lembre-se:
+dados ao atacar ou defender-se cartas de truque nãose somam ao limite da mochila.
+de um lacaio, adicione 1 marcador
+de queijo à roda de queijo dos As cartas equipadas devem ser colocadas viradas para
+lacaios para cada queijo que cima na frente do rato. Não é permitido ao rato ter 2
+sair. Quando nãohouver mais cartas equipadas ocupando amesma área, exceto as áreas
+nenhum lacaio no tabuleiro ede pata (jáque cada rato tem 2 áreas de pata). Observe
+terminar oturno do último rato que alguns itens ocupam as duas áreas de pata.
+na sequência de iniciativa, adicione um marcador de
+queijo à roda de queijo dos lacaios. Quando aroda de
+queijo dos lacaios encher com 6 ou mais marcadores Subindo de nível
+de queijo, acontece uma onda. Siga estes passos para Ao executar aação de subir onível do rato, o(a) jogador(a)
+resolver oefeito: pode trocar 6 marcadores de queijo por 1 nova carta de
+1. Avance em uma página omarcador de ampulheta, em habilidade de escolha. Acarta de habilidade deve ser
+direçãoao marcador de nal do capítulo no tabuleiro compatível com aclasse do rato. Escolha com cuidado as
+de controle da história. cartas de habilidade, jáque os ratos podem usar apenas 1
+2. Con ra as instruções do capítulo. Se houver uma carta de habilidade por turno, mesmo se uma habilidade
+regra especial de onda para asala em que os ratos
+estãono momento, siga as instruções. puder ser usada em momentos diferentes no turno.
+3. Se nãohouver nenhuma instruçãode onda especí ca
+para ocapítulo, siga oefeito de onda na carta de Turno de um lacaio
+confronto virada para cima no monte de confrontos;
+em seguida, descarte essa carta. Oturno de um lacaio consiste de 2 partes:
+4. Se nãohouver nenhuma regra de onda especí ca 1. Movimento
+para oquarto enenhuma carta de confronto virada 2. Batalha
+para cima, essa onda nãocoloca nenhum lacaio em
+jogo, mas omarcador de ampulheta ainda se move. Quando uma carta de iniciativa de lacaio aparece na
+5. Depois de resolver aonda, retire todo oqueijo da roda ordem do turno, cada lacaio daquele tipo vai se mover ede queijo dos lacaios. atacar.
+Se uma onda exigir que sejam colocadas miniaturas de Os turnos dos lacaios sãorepresentados pelo(a)
+lacaios enão houver osu ciente disponível delas, coloque ojogador(a) que controla orato pior posicionado na
+máximo possível eignore oresto. sequência de iniciativa. Os lacaios sempre atuam de um
+modo muito especí co, como detalhado aseguir. Quando
+Ações livres dos ratos acarta de um lacaio subir na sequência de iniciativa, será
+oturno de todas as miniaturas no tabuleiro daquele tipo
+Alémde efetuar ou escolher nãoefetuar uma ação, ode lacaio, que começacom os lacaios mais próximos dos
+rato pode executar alguma das seguintes ações livres, aratos, seguindo para os mais distantes.
+qualquer momento durante seu turno: Cada açãolivre
+sópode ser executada uma vez durante oturno do rato.
+Ações livres nãopodem ser executadas no meio de outra
+ação.
 
-Compartilhando espaços  na página 10), escolha  uma nova entrada para colocar os lacaios restantes  seguindo as mesmas regras. 2.   Coloque todos os lacaios grandes no espaço de  entrada de lacaio vazio mais próximo aos ratos, um  por vez. Se houver múltiplas opções disponíveis, os  jogadores escolhem qual espaço querem usar.  3.   Um após outro, coloque todos os lacaios pequenos  nos espaços de entrada de lacaios restantes (não  cheios) mais próximos aos ratos. Se houver múltiplas  opções disponíveis, os jogadores escolhem quais  espaços querem usar. Tente espalhar os lacaios o  máximo possível.  4.  Sempre que são adicionados novos lacaios, suas  respectivas cartas de iniciativa devem ser adicionadas  à sequência de iniciativa. Consulte  Determinando a  ordem de iniciativa , na página 7, para mais detalhes.   Marcadores de lacaios O jogo inclui 4 marcadores de  Guerreiro de Elite e 1 marcador do  capitão Vurst. Se um confronto  ou capítulo indica que devem ser  colocados guerreiros ratazanas de elite,  use as miniaturas de ratazanas, mas  adicione os marcadores de Guerreiro  de Elite embaixo das miniaturas para  mostrar que as ratazanas adicionadas  no momento são, na verdade,  guerreiros ratazanas de elite. Siga a  mesma regra para o capitão Vurst. Se o  confronto indicar guerreiros ratazanas,  use as miniaturas de ratazana sem  nenhum marcador embaixo.    Ratoeiras Algumas cartas de confronto incluem  a palavra “Ratoeira” perto do topo da  carta.  Quando um confronto inclui uma  ratoeira, coloque 1 marcador de ratoeira  em cada espaço do bloco de sala atual,  marcado pelo símbolo  de “X” vermelho.  Para  as regras de como  funcionam as ratoeiras,  consulte a seção  Movendo-se por  ratoeiras , na página 10.    Emboscadas Algumas cartas de confronto incluem a palavra  “Emboscada” perto do topo da carta.  Ao determinar a  ordem de iniciativa de um confronto por emboscada,  coloque primeiro todas as cartas de lacaio na sequência  de iniciativa, como de costume.  Role, então, um dado de  ação para cada carta de iniciativa de lacaio na sequência  de iniciativa, um por vez.  Avance a carta na sequência de  iniciativa o equivalente ao que sair na rolagem de dados,    Confrontos Cada vez que o rato explora uma área ainda não  explorada durante o capítulo, haverá um confronto para  os ratos. Saque uma carta do monte de confrontos, a  menos que indicado o contrário no capítulo do momento.  Cada carta de confronto tem confrontos potenciais  múltiplos, dependendo do progresso no capítulo. Use o  confronto que corresponde ao espaço de página que o  marcador de ampulheta ocupa no tabuleiro de controle  da história. Coloque os novos lacaios usando as regras de  colocação abaixo, depois determine a ordem de iniciativa.  Assim que posicionados, coloque a carta de confrontos,  virada para cima, sobre o monte de confrontos. Se ainda  houver cartas de confrontos anteriores, descarte-as. Essa  nova carta de confronto agora determinará o próximo  efeito de onda não especíﬁ  ca ao capítulo.    Colocando os lacaios no tabuleiro Ao colocar novos lacaios no tabuleiro  por conta de um confronto ou de uma  regra especíﬁ  ca do capítulo, coloque-os  nos espaços de entrada de lacaios.   Esses espaços são marcados com o  símbolo mostrado à direita. Para colocar  novos lacaios no tabuleiro, siga este  procedimento: 1.   Coloque todos os lacaios pequenos com ataque a  distância, nas entradas mais distantes possíveis  dos ratos. Se houver múltiplas opções disponíveis,  os jogadores escolhem qual espaço querem usar.  Se houver um espaço de área especial limitado em  vermelho com um espaço de entrada de lacaio,  em vez disso, coloque lá os lacaios que atacam a  distância. Se o espaço escolhido ﬁ  car cheio (consulte  2 :  Tunnel Entrance 2 :  Tunnel Entrance 
+Movimento de um lacaio miniatura, coloque um marcador embaixo da base do
+chefãopara diferenciá-lo dos outros lacaios do mesmo
+Todas as regras de movimento aplicáveis aos ratos tipo.
+tambémvalem para os lacaios, exceto que os lacaios
+sempre agirãode forma previsível eignoram os efeitos de Embora possam compartilhar otipo com outros lacaios,
+água, linhas vermelhas, amarelas eratoeiras. Consulte as os chefões nãosão afetados pelos poderes que afetam os
+regras de Movimento dos ratos , na página 8, para regras comuns. Por exemplo, ocapitão Vurst não é afetado por
+mais detalhadas de movimento. nenhuma regra ou poder que sóafeta as ratazanas.
+Movendo lacaios com ataque corporal
+Ao mover um lacaio com ataque corporal, role primeiro Brodie
+um dado de ação. Esse lacaio pode mover-se oequivalente Brodie é ogato desprezível
+ao número de espaços que sair na rolagem de dados (1-3). que patrulha as áreas comuns
+Os lacaios sempre farão ocaminho mais curto para odo castelo e é representado
+rato mais próximo em uma tentativa de mover-se para ono tabuleiro pelo marcador
+mesmo espaçodesse rato. Os lacaios nãopodem entrar da pata. Brodie nãoocupa
+em um espaçocom um rato que jáesteja cheio, mas, ainda espaço. Outras miniaturas
+assim, tentarão car omais próximo possível. Se um podem ser colocadas em cima
+lacaio começar oturno em um espaçocom um rato, ele do marcador de pata para
+nãose moverá. Se 2 ratos estiverem auma distância igual, compartilhar oespaço
+olacaio se moveráem direçãoao rato que estiver mais com Brodie.
+bem posicionado na sequência de iniciativa. Ao atacar ou defender com Brodie, nenhum queijo que sair
+na rolagem de dados é adicionado à roda dos lacaios.
+Movendo lacaios com ataque adistância
+Brodie nãose move ou age como outros lacaios. Em
+Os lacaios com ataque adistância sóse movem quando vez disso, ele tem 2 cartas de iniciativa que ofazem ter 2
+não hánenhum rato em seu campo de visãono bloco de turnos por rodada eagir de forma diferente acada turno.
+sala em que estão. Para mais detalhes sobre ocampo Essas sãoas regras de cada uma das cartas de iniciativa de
+de visão, consulte aseção Vendo oalvo , na página 11. Se Brodie:
+nãopuder ver nenhum rato, olacaio atacante usará omovimento necessário para arota mais curta até orato
+mais próximo. Logo que puder ver um rato, ele para de se Brodie agarra
+mover. Quando Brodie agarra, escolha oespaço no bloco de
+sala em que hámais miniaturas, inclusive lacaios, emova
+Brodie para esse espaço. Se mais de um espaçotiver
+Batalhando com um lacaio número igual de miniaturas, Brodie vai para aquele que
+Batalhar com um lacaio funciona como com um rato, tem aminiatura mais bem posicionada na sequência de
+exceto que olacaio atacaráum alvo especí co. Consulte ainiciativa. Façauma única rolagem de ataque para essa
+seção Batalhar , na página 10, para mais detalhes de como carta de iniciativa. Cada miniatura naquele espaçodeve
+batalhar. defender-se separadamente contra esse ataque. Brodie
+pode agarrar-se ao espaçoem que estáse amaioria das
+Depois de mover-se, olacaio ataca 1 rato, se conseguir, miniaturas estiver nele ou se nãohouver miniaturas em
+seguindo estas regras: outro espaço.
+1. Se puder atacar mais de 1 rato, olacaio atacará omais
+próximo que ainda nãofoi atacado durante oturno. Brodie persegue
+2. Se mais de 1 daqueles ratos igualmente próximos Quando Brodie persegue, role 2 dados de ação esome
+nãotiver sido atacado, ou se todos foram neste os números. Oresultado será adistância que Brodie se
+turno, olacaio atacará orato que estiver mais bem moveráneste turno. Mova Brodie pelo caminho mais
+posicionado na sequência de iniciativa. curto em direçãoao rato que estiver mais perto, exceto
+oque jáestiver no espaçode Brodie. Se 2 ou mais ratos
+Lacaios-Chefões estiverem auma distância igual, Brodie vai se mover em
+direçãoao que estiver mais bem colocado na sequência
+Àsvezes, um capítulo no livro de histórias indicaráque os de iniciativa. Se houver vários caminhos mais curtos, os
+ratos devem confrontar um lacaio-chefão. Os lacaios- jogadores podem decidir qual Brodie tomará. Se todos os
+-chefões sãonormalmente uma forma mais forte de ratos ativos estiverem no mesmo espaçoem que Brodie
+algum outro lacaio que jáestáno jogo. Use aminiatura quando começar aperseguição, ogato nãose moverá.
+da contraparte similar do chefãopara representá-lo no Se Brodie tiver algum ponto de movimento sobrando ao
+tabuleiro do jogo. Se houver lacaios comuns com amesma alcançar orato mais próximo, continue movendo Brodie
+16
 
-  Compartilhar Ao executar uma ação de compartilhar, o rato pode  livremente trocar cartas de busca e/ou marcadores de  queijo com outro rato que esteja no mesmo ou em um  espaço adjacente.   Equipar Ao executar uma ação de equipar, o rato pode mover  cartas das áreas de equipamento para a mochila ou da  mochila para as áreas de equipamento.  Observe que, a  qualquer momento, um rato só pode ter até 3 cartas que  não sejam de truque na mochila.  Se, em algum momento,  o rato superar esse limite, o(a) jogador(a) deve escolher  e descartar 1 carta que não seja de truque da mochila do  rato. As cartas na mochila devem ser colocadas em uma  pilha virada para baixo na frente do rato. Lembre-se:  cartas de truque não se somam ao limite da mochila.  As cartas equipadas devem ser colocadas viradas para  cima na frente do rato.  Não é permitido ao rato ter 2  cartas equipadas ocupando a mesma área, exceto as áreas  de pata (já que cada rato tem 2 áreas de pata). Observe  que alguns itens ocupam as duas áreas de pata.   Subindo de nível Ao executar a ação de subir o nível do rato, o(a) jogador(a)  pode trocar 6 marcadores de queijo por 1 nova carta de  habilidade de escolha.  A carta de habilidade deve ser  compatível com a classe do rato. Escolha com cuidado as  cartas de habilidade, já que os ratos podem usar apenas 1  carta de habilidade por turno, mesmo se uma habilidade  puder ser usada em momentos diferentes no turno.    Turno de um lacaio O turno de um lacaio consiste de 2 partes: 1.  Movimento  2.  Batalha  Quando uma carta de iniciativa de lacaio aparece na  ordem do turno, cada lacaio daquele tipo vai se mover e  atacar. Os turnos dos lacaios são representados pelo(a)  jogador(a) que controla o rato pior posicionado na  sequência de iniciativa. Os lacaios sempre atuam de um  modo muito especíﬁ  co, como detalhado a seguir.  Quando  a carta de um lacaio subir na sequência de iniciativa, será  o turno de todas as miniaturas no tabuleiro daquele tipo  de lacaio, que começa com os lacaios mais próximos dos  ratos, seguindo para os mais distantes. colocando para baixo as cartas ultrapassadas por ela.  As emboscadas não afetam as ondas de lacaios para a  respectiva carta.   Baratas Gananciosas Alguns confrontos incluem “baratas gananciosas”. Essas  usam a mesma carta de iniciativa que as baratas normais.  Quando uma barata gananciosa é colocada em jogo,  todas as baratas no jogo tornam-se baratas gananciosas.  Quando uma barata gananciosa rouba queijo de um rato,  esse queijo será colocado na roda de queijo dos lacaios no  tabuleiro de controle da história.   Ondas Cada vez que 1 ou mais símbolos  de queijo saírem na rolagem de  dados ao atacar ou defender-se  de um lacaio, adicione 1 marcador  de queijo à roda de queijo dos  lacaios para cada queijo que  sair.  Quando não houver mais  nenhum lacaio no tabuleiro e  terminar o turno do último rato  na sequência de iniciativa, adicione um marcador de  queijo à roda de queijo dos lacaios.  Quando a roda de queijo dos lacaios encher com 6 ou mais marcadores  de queijo, acontece uma onda. Siga estes passos para  resolver o efeito: 1.  Avance em uma página o marcador de ampulheta, em  direção ao marcador de ﬁ  nal do capítulo no tabuleiro  de controle da história. 2.  Conﬁ  ra as instruções do capítulo. Se houver uma  regra especial de onda para a sala em que os ratos  estão no momento, siga as instruções.  3.  Se não houver nenhuma instrução de onda especíﬁ  ca  para o capítulo, siga o efeito de onda na carta de  confronto virada para cima no monte de confrontos;  em seguida, descarte essa carta.  4.  Se não houver nenhuma regra de onda especíﬁ  ca  para o quarto e nenhuma carta de confronto virada  para cima, essa onda não coloca nenhum lacaio em  jogo, mas o marcador de ampulheta ainda se move. 5.   Depois de resolver a onda, retire todo o queijo da roda  de queijo dos lacaios.   Se uma onda exigir que sejam colocadas miniaturas de  lacaios e não houver o suﬁ  ciente disponível delas, coloque o  máximo possível e ignore o resto.    Ações livres dos ratos Além de efetuar ou escolher não efetuar uma ação, o  rato pode executar alguma das seguintes ações livres, a  qualquer momento durante seu turno: Cada ação livre  só pode ser executada uma vez durante o turno do rato.   Ações livres não podem ser executadas no meio de outra  ação. 
+em direçãoao próximo rato mais próximo seguindo todas Efeitos negativos
+as regras acima. Assim que Brodie encerrar omovimento,
+role oequivalente em dados ao valor de batalha na carta Atordoado epreso por teia
+de iniciativa Brodie persegue. Todas as miniaturas nos Quando atordoado ou preso por teia, coloque omarcador
+espaços que Brodie avançou neste turno (inclusive ocorrespondente na carta do rato.
+começo e o mdo movimento) sãoafetadas pelo ataque.
+(Apenas 1 rolagem para ataque é feita acada vez que
+Brodie persegue etodas as miniaturas afetadas devem
+defender-se separadamente contra amesma rolagem.)
+Rato capturado
+Quando um rato estiver ferido, indique as feridas na
+carta de heróido rato. Se as feridas do rato forem iguais
+ou superiores ao seu respectivo valor de vida, ele será Um rato atordoado pode se mover normalmente, mas sócapturado. Deixe acarta de iniciativa do rato capturado pode executar uma açãode recuperar.
+na sequência de iniciativa, mas retire aminiatura
+correspondente do tabuleiro do jogo, descarte todos os Orato preso por teia nãopode se mover ou usar ações
+marcadores de queijo etodas as cartas de busca equipadas de fuga atéque use uma açãode recuperar para retirar ocom orato no momento (os equipamentos iniciais emarcador de teia.
+qualquer item na mochila estãoseguros enão precisam
+ser descartados), retire todas as feridas, feridas por veneno Derrubado
+eoutros marcadores negativos da carta do rato eavance Quando uma miniatura for derrubada, coloque-ade
+omarcador de ampulheta 1 página mais próximo do lado. Aminiatura derrubada gasta seu movimento
+marcador de nal do capítulo na sequência do capítulo. inteiro para se levantar. Miniaturas grandes nãopodem
+ser derrubadas. Miniaturas derrubadas podem atacar e
+Resgatando um rato defender normalmente.
+Se um rato for capturado, ele seráautomaticamente
+resgatado no próximo turno, assim que nãohouver mais Encantado
+lacaios no tabuleiro. Coloque-ono mesmo espaçoou em Quando encantado, coloque um marcador de encanto na
+um espaçoadjacente aoutro rato. Se ainda houver lacaios carta do rato.
+no tabuleiro no turno do rato capturado, ele nãopode ser
+resgatado edeve pular oturno. No turno do rato encantado, trate-ocomo um lacaio durante um turno,
+No turno em que for resgatado, oresgate ocupa todo omovendo-o eatacando como um
+turno do rato que estava capturado. lacaio de ataque corporal. Ratos
+encantados usam apenas as
+informações indicadas na carta de
+iniciativa enão recebem nenhum
+bônus de cartas de busca ou de habilidades equipadas.
+Assim que terminar oturno, retire omarcador de encanto
+da carta do rato encantado.
+Envenenado
+Algumas feridas podem ser por veneno.
+Ao colocar um marcador de ferida por
+veneno, coloque-ocom olado verde para
+cima. Os marcadores de ferida por veneno
+nãopodem ser curados por feitiços de
+cura epergaminhos normais. Eles exigem
+antídotos especiais ou feitiços de cura.
+17
 
-16 miniatura, coloque um marcador embaixo da base do  chefão para diferenciá-lo dos outros lacaios do mesmo  tipo. Embora possam compartilhar o tipo com outros lacaios,  os chefões não são afetados pelos poderes que afetam os  comuns. Por exemplo, o capitão Vurst não é afetado por  nenhuma regra ou poder que só afeta as ratazanas.   B rodie Brodie é o gato desprezível  que patrulha as áreas comuns  do castelo e é representado  no tabuleiro pelo marcador  da pata.  Brodie não ocupa  espaço.  Outras miniaturas  podem ser colocadas em cima  do marcador de pata para  compartilhar o espaço  com Brodie. Ao atacar ou defender com Brodie, nenhum queijo que sair  na rolagem de dados é adicionado à roda dos lacaios. Brodie não se move ou age como outros lacaios.  Em  vez disso, ele tem 2 cartas de iniciativa que o fazem ter 2  turnos por rodada e agir de forma diferente a cada turno.   Essas são as regras de cada uma das cartas de iniciativa de  Brodie:   Brodie agarra Quando Brodie agarra, escolha o espaço no bloco de  sala em que há mais miniaturas, inclusive lacaios, e mova  Brodie para esse espaço.  Se mais de um espaço tiver  número igual de miniaturas, Brodie vai para aquele que  tem a miniatura mais bem posicionada na sequência de  iniciativa.  Faça uma única rolagem de ataque para essa  carta de iniciativa.  Cada miniatura naquele espaço deve  defender-se separadamente contra esse ataque.  Brodie  pode agarrar-se ao espaço em que está se a maioria das  miniaturas estiver nele ou se não houver miniaturas em  outro espaço.    Brodie persegue Quando Brodie persegue, role 2 dados de ação e some  os números.  O resultado será a distância que Brodie se  moverá neste turno.  Mova Brodie pelo caminho mais  curto em direção ao rato que estiver mais perto, exceto  o que já estiver no espaço de Brodie. Se 2 ou mais ratos  estiverem a uma distância igual, Brodie vai se mover em  direção ao que estiver mais bem colocado na sequência  de iniciativa. Se houver vários caminhos mais curtos, os  jogadores podem decidir qual Brodie tomará. Se todos os  ratos ativos estiverem no mesmo espaço em que Brodie  quando começar a perseguição, o gato não se moverá.  Se Brodie tiver algum ponto de movimento sobrando ao  alcançar o rato mais próximo, continue movendo Brodie    Movimento de um lacaio Todas as regras de movimento aplicáveis aos ratos  também valem para os lacaios, exceto que os lacaios  sempre agirão de forma previsível e ignoram os efeitos de  água, linhas vermelhas, amarelas e ratoeiras.  Consulte as  regras de  Movimento dos ratos , na página 8, para regras  mais detalhadas de movimento.     Movendo lacaios com ataque corporal Ao mover um lacaio com ataque corporal, role primeiro  um dado de ação.  Esse lacaio pode mover-se o equivalente  ao número de espaços que sair na rolagem de dados (1-3).  Os lacaios sempre farão o caminho mais curto para o  rato mais próximo em uma tentativa de mover-se para o  mesmo espaço desse rato. Os lacaios não podem entrar  em um espaço com um rato que já esteja cheio, mas, ainda  assim, tentarão ﬁ  car o mais próximo possível.  Se um  lacaio começar o turno em um espaço com um rato, ele  não se moverá.  Se 2 ratos estiverem a uma distância igual,  o lacaio se moverá em direção ao rato que estiver mais  bem posicionado na sequência de iniciativa.   Movendo lacaios com ataque a distância Os lacaios com ataque a distância só se movem quando  não há nenhum rato em seu campo de visão no bloco de  sala em que estão.  Para mais detalhes sobre o campo  de visão, consulte a seção  Vendo o alvo , na página 11.  Se  não puder ver nenhum rato, o lacaio atacante usará o  movimento necessário para a rota mais curta até o rato  mais próximo.  Logo que puder ver um rato, ele para de se  mover.   B atalhando com um lacaio Batalhar com um lacaio funciona como com um rato,  exceto que o lacaio atacará um alvo especíﬁ  co. Consulte a  seção  Batalhar , na página 10, para mais detalhes de como  batalhar.   Depois de mover-se, o lacaio ataca 1 rato, se conseguir,  seguindo estas regras:  1.  Se puder atacar mais de 1 rato, o lacaio atacará o mais  próximo que ainda não foi atacado durante o turno. 2.  Se mais de 1 daqueles ratos igualmente próximos  não tiver sido atacado, ou se todos foram neste  turno, o lacaio atacará o rato que estiver mais bem  posicionado na sequência de iniciativa.   Lacaios-Chefões Às vezes, um capítulo no livro de histórias indicará que os  ratos devem confrontar um lacaio-chefão.  Os lacaios- -chefões são normalmente uma forma mais forte de  algum outro lacaio que já está no jogo.  Use a miniatura  da contraparte similar do chefão para representá-lo no  tabuleiro do jogo.  Se houver lacaios comuns com a mesma  
+à reserva do grupo. Se os ratos saírem do bloco de sala
+Itens de grupo deixando omarcador nele, retire omarcador do tabuleiro 9 : O Laboratório de Alquimia
+(nãocolocado na reserva do grupo) emisture acarta de
+Algumas cartas de busca sãolistadas como itens de Barbante & Anzol no monte de busca.
+grupo. Os itens de grupo sãoitens que podem ser usados
+livremente por qualquer rato no grupo. Quando um
+rato recebe um item de grupo, coloque acarta perto do
+tabuleiro de controle da história equalquer marcador que
+possa se associar àquele item na área de reserva do grupo
+do tabuleiro de controle da história.
+Disfarces
+Os disfarces sãopeças de roupas de
+ratazanas descartadas que podem ser Disfarces
+vestidas para enganar esses roedores.
+Ao revelar uma carta de confronto,
+os jogadores podem descartar omarcador de Disfarces da reserva do de disfarces à reserva do grupo. Descarte Para sacar esta carta, adicione omarcador
+osurgimento de Guerreiros Ratazanas em que uma carta de confronto provocaria
+omarcador de disfarces na próxima vez
+grupo para ignorar todos os guerreiros Ratazana. no tabuleiro. Nãocoloque os Guerreiros
+ratazanas daquele confronto. hábito. Coloque todos os outros lacaios como de
+Coloque todos os outros lacaios desse
+confronto como de costume. Se omarcador de Disfarces for descartado
+alguma vez, acarta dos Disfarces é
+misturada de volta no monte de busca.
+Oefeito de onda nãopode ser ignorado
+usando Disfarces.
+Garfo de jantar
+O Garfo de jantar tem vários usos. Ele
+Barbante & Anzol pode ajudar os ratos achegar aáreas Garfo de Jantar
+Barbante & Anzol permite aos ratos do tabuleiro difíceis ou impossíveis
+Barbante & Anzol acessar áreas do tabuleiro difíceis de acessar de outra forma, pode
+ou normalmente impossíveis de arrombar armadilhas eatémesmo
+alcançar. Em qualquer momento do ser transformado em uma catapulta marcador do garfo de jantar à reserva Para sacar esta carta, adicione odo grupo.
+turno de um rato, o(a) jogador(a) que lança-uva! Em qualquer momento do para mais detalhes de como usar o Consulte apágina 18 do livro de regras
+Ao sacar esta carta, adicione um ocontrola pode retirar omarcador turno de um rato, o(a) jogador(a) que
+garfo de jantar.
+marcador de barbante eanzol à reserva do grupo. ocontrola pode retirar omarcador de
+Consulte apágina 18 do livro de regras de Barbante & Anzol da reserva para mais detalhes de como usar
+barbante eanzol . do grupo ecolocá-lo no tabuleiro. Garfo de jantar da reserva do grupo
+Colocar omarcador em jogo não ecolocá-lo no tabuleiro. Colocar ocusta uma ação. marcador em jogo nãocusta uma ação.
+Omarcador de Barbante & Anzol sempre Omarcador de Garfo de jantar sempre
+é colocado de modo que uma ponta seja é colocado no espaçoocupado pelo rato que ousa. Oocupada pelo rato que ousa. Aoutra marcador nãopode ser colocado em um espaçode água.
+ponta deve ser colocada para que que
+claramente dentro de outro espaçono Em seu turno, orato que compartilha oespaço com Garfo de
+mesmo bloco de sala. Pelo menos uma ponta do jantar pode usar uma açãopara catapultar qualquer outro
+marcador deve estar em um espaçoque nãoesteja na rato no mesmo espaço aqualquer espaçoalvo no mesmo
+água. bloco. Orato catapultado deve ser capaz de ver oespaço-
+-alvo. Consulte Vendo oalvo , na página 11 das regras
+Uma vez colocado, qualquer rato pode usar omovimento
+normal para mover-se entre os espaços em qualquer das Um rato no mesmo espaçoque omarcador pode usar
+pontas como se fossem espaços adjacentes normais. uma açãopara retirá-lo edevolvê-lo à reserva do grupo.
+Se os ratos saírem do bloco de sala deixando omarcador
+Orato no mesmo espaçoque uma das pontas do nele, retire omarcador do tabuleiro (nãocolocado na
+marcador pode usar uma açãopara retirá-lo edevolvê-lo reserva do grupo) emisture acarta de Garfo de jantar no
+monte de busca.
+18
 
-17   Efeitos negativos   Atordoado e    preso por teia Quando atordoado ou preso por teia, coloque o marcador  correspondente na carta do rato.   Um rato atordoado pode se mover normalmente, mas só  pode executar uma ação de recuperar. O rato preso por teia não pode se mover ou usar ações  de fuga até que use uma ação de recuperar para retirar o  marcador de teia.    Derrubado Quando uma miniatura for derrubada, coloque-a de  lado.  A miniatura derrubada gasta seu movimento  inteiro para se levantar.  Miniaturas grandes não podem  ser derrubadas.  Miniaturas derrubadas podem atacar e  defender normalmente.    Encantado Quando encantado, coloque um marcador de encanto na  carta do rato.  No turno do rato encantado, trate-o  como um lacaio durante um turno,  movendo-o e atacando como um  lacaio de ataque corporal. Ratos  encantados usam apenas as  informações indicadas na carta de  iniciativa e não recebem nenhum  bônus de cartas de busca ou de habilidades equipadas.  Assim que terminar o turno, retire o marcador de encanto  da carta do rato encantado.   Envenenado Algumas feridas podem ser por veneno.   Ao colocar um marcador de ferida por  veneno, coloque-o com o lado verde para  cima.  Os marcadores de ferida por veneno  não podem ser curados por feitiços de  cura e pergaminhos normais.  Eles exigem  antídotos especiais ou feitiços de cura. em direção ao próximo rato mais próximo seguindo todas  as regras acima. Assim que Brodie encerrar o movimento,  role o equivalente em dados ao valor de batalha na carta  de iniciativa Brodie persegue.  Todas as miniaturas nos  espaços que Brodie avançou neste turno (inclusive o  começo e o ﬁ  m do movimento) são afetadas pelo ataque.  (Apenas 1 rolagem para ataque é feita a cada vez que  Brodie persegue e todas as miniaturas afetadas devem  defender-se separadamente contra a mesma rolagem.)   Rato capturado Quando um rato estiver ferido, indique as feridas na  carta de herói do rato.  Se as feridas do rato forem iguais  ou superiores ao seu respectivo valor de vida, ele será  capturado.  Deixe a carta de iniciativa do rato capturado  na sequência de iniciativa, mas retire a miniatura  correspondente do tabuleiro do jogo, descarte todos os  marcadores de queijo e todas as cartas de busca equipadas  com o rato no momento (os equipamentos iniciais e  qualquer item na mochila estão seguros e não precisam  ser descartados), retire todas as feridas, feridas por veneno  e outros marcadores negativos da carta do rato e avance  o marcador de ampulheta 1 página mais próximo do  marcador de ﬁ  nal do capítulo na sequência do capítulo.    Resgatando um rato Se um rato for capturado, ele será automaticamente  resgatado no próximo turno, assim que não houver mais  lacaios no tabuleiro.  Coloque-o no mesmo espaço ou em  um espaço adjacente a outro rato. Se ainda houver lacaios  no tabuleiro no turno do rato capturado, ele não pode ser  resgatado e deve pular o turno. No turno em que for resgatado, o resgate ocupa todo o  turno do rato que estava capturado.  
+Uva
+Vitória ederrota
+A Uva tem vários usos. Pode ser usada
+como isca para barata e, àsvezes, Uva Ao jogar Mice and Mystics, os jogadores escolherãoum
+como arma. capítulo do livro de histórias para jogar. Cada capítulo
+tem as próprias condições de vitória. Para ganhar ojogo,
+Uva usada como isca os jogadores devem concluir as condições de vitória antes
+de barata Consulte apágina 19 do livro de regras
+marcador de uva à reserva do grupo. Ao sacar esta carta, adicione oque omarcador de ampulheta alcance omarcador de
+para mais detalhes de como usar auva. nal do capítulo na sequência do capítulo localizada no
+Em qualquer momento do turno tabuleiro de controle da história. Recomendamos que os
+de um rato, o(a) jogador(a) que ojogadores joguem os capítulos na ordem.
+controla pode retirar omarcador
+de Uva da reserva do grupo ecolocá-lo
+em um espaçovazio. Enquanto a Uva
+estiver no tabuleiro, durante oturno de Jogando Mice and
+uma barata, qualquer barata farátodo omovimento em direção à uva, parando como de costume
+se entrar no espaçode um rato. Se uma ou várias baratas Mystics como campanha
+terminarem omovimento no espaçocom auva, não Jogar uma campanha permite aos jogadores conservar
+atacarão e, em vez disso, se fartarãodela. Descarte o oprogresso dos ratos de um capítulo para oseguinte.
+marcador de uva equalquer barata que encerrar oturno Recomenda-se seguir as orientações abaixo para jogar
+sobre ela. Misture acarta de uva no monte de busca. Mice and Mystics como campanha:
+1. Os ratos mantêm ohistórico de conquistas na história
+Uva usada como arma ehabilidades obtidas nos capítulos anteriores.
+Se dividir um espaçocom o Garfo de jantar, 2. Os ratos podem manter apenas 1 carta de busca que
+um rato pode usar uma açãode batalha tinham no mdo capítulo anterior. Soma-se esta
+para retirar auva da reserva do grupo ecarta àsde equipamentos iniciais. Os ratos sempre
+lançá-lo aos lacaios. Escolha um lacaio começarãoum novo capítulo com as cartas dos
+para atacar. Orato atacante nãoprecisa equipamentos iniciais.
+conseguir ver olacaio escolhido para 3. Os ratos nãomantêm nenhum item de grupo,
+lançar auva nele. Todas as miniaturas conquistas individuais ou queijos de capítulos
+anteriores.
+no mesmo espaçoque olacaio escolhido
+tambémserão afetadas pelo ataque.
+Lance omarcador de uva como se fosse
+uma moeda. Se omarcador cair virado Conquistas
+com olado esmagado para cima, olacaio
+escolhido etodas as outras miniaturas no mesmo espaço Em todas as partes de um livro de histórias, os ratos
+recebem um golpe automático. Role os dados para podem obter várias conquistas de história. Estas
+defender normalmente com cada miniatura afetada. conquistas eos respectivos efeitos sãodescritos nos
+Descarte omarcador de uva emisture acarta de uva no capítulos em que sãoobtidos.
+monte de busca. Se omarcador cair no lado
+da uva, as miniaturas afetadas cam Alémdisso, os jogadores tambémpodem decidir jogar
+derrubadas. Coloque omarcador de uva com conquistas individuais. Ojogo inclui os marcadores
+abaixo das miniaturas derrubadas. Isso destas conquistas. Alémdisso, acapa traseira deste
+tornará auva uma isca instantânea de livro de regras descreve uma diversidade de conquistas
+barata ou uma arma que pode ser usada individuais que um rato pode ganhar no curso dos
+por uma ratazana. As miniaturas grandes capítulos.
+nãosão afetadas pela uva.
+Se um ratazana começar oturno compartilhando um
+espaçocom auva, ela nãose moverá. Em vez da açãode
+batalha normal, ele faráum ataque adistância no espaçoque tiver amaioria dos ratos. Se houver mais de 1 espaçocom um número igual de ratos, escolha oespaço com orato mais bem posicionado na sequência de iniciativa.
+Siga as mesmas regras indicadas para usar auva como
+arma. Uma ratazana nãopode usar auva como arma se
+estiver ocupando um espaçocom um ou vários ratos.
+19
 
-18 à reserva do grupo.  Se os ratos saírem do bloco de sala  deixando o marcador nele, retire o marcador do tabuleiro  (não colocado na reserva do grupo) e misture a carta de  Barbante & Anzol no monte de busca.    G  arfo de jantar O Garfo de jantar tem vários usos.  Ele  pode ajudar os ratos a chegar a áreas  do tabuleiro difíceis ou impossíveis  de acessar de outra forma, pode  arrombar armadilhas e até mesmo  ser transformado em uma catapulta  lança-uva!  Em qualquer momento do  turno de um rato, o(a) jogador(a) que  o controla pode retirar o marcador de  Garfo de jantar da reserva do grupo  e colocá-lo no tabuleiro. Colocar o  marcador em jogo não custa uma ação. O marcador de Garfo de jantar sempre  é colocado no espaço ocupado pelo rato que o usa.  O  marcador não pode ser colocado em um espaço de água.   Em seu turno, o rato que compartilha o espaço com Garfo de  jantar pode usar uma ação para catapultar qualquer outro  rato no mesmo espaço a qualquer espaço alvo no mesmo  bloco. O rato catapultado deve ser capaz de ver o espaço- -alvo. Consulte  Vendo o alvo , na página 11 das regras Um rato no mesmo espaço que o marcador pode usar  uma ação para retirá-lo e devolvê-lo à reserva do grupo.   Se os ratos saírem do bloco de sala deixando o marcador  nele, retire o marcador do tabuleiro (não colocado na  reserva do grupo) e misture a carta de Garfo de jantar no  monte de busca. 9 : O Laboratório de Alquimia  G  arfo de Jantar Para sacar esta carta, adicione o  marcador do garfo de jantar à reserva  do grupo.   Consulte a página 18 do livro de regras  para mais detalhes de como usar o  garfo de jantar.   Itens de grupo Algumas cartas de busca são listadas como itens de  grupo.  Os itens de grupo são itens que podem ser usados  livremente por qualquer rato no grupo.  Quando um  rato recebe um item de grupo, coloque a carta perto do  tabuleiro de controle da história e qualquer marcador que  possa se associar àquele item na área de reserva do grupo  do tabuleiro de controle da história.    D isfarces Os disfarces são peças de roupas de  ratazanas descartadas que podem ser  vestidas para enganar esses roedores.  Ao revelar uma carta de confronto,  os jogadores podem descartar o  marcador de Disfarces da reserva do  grupo para ignorar todos os guerreiros  ratazanas daquele confronto.   Coloque todos os outros lacaios desse  confronto como de costume. Se o  marcador de Disfarces for descartado  alguma vez, a carta dos Disfarces é  misturada de volta no monte de busca.   O efeito de onda não pode ser ignorado  usando Disfarces.   Barbante & Anzol Barbante & Anzol permite aos ratos  acessar áreas do tabuleiro difíceis  ou normalmente impossíveis de  alcançar.  Em qualquer momento do  turno de um rato, o(a) jogador(a) que  o controla pode retirar o marcador  de Barbante & Anzol da reserva  do grupo e colocá-lo no tabuleiro.  Colocar o marcador em jogo não  custa uma ação. O marcador de Barbante & Anzol sempre  é colocado de modo que uma ponta seja  ocupada pelo rato que o usa.  A outra  ponta deve ser colocada para que ﬁ  que  claramente dentro de outro espaço no  mesmo bloco de sala.  Pelo menos uma ponta do  marcador deve estar em um espaço que não esteja na  água.   Uma vez colocado, qualquer rato pode usar o movimento  normal para mover-se entre os espaços em qualquer das  pontas como se fossem espaços adjacentes normais. O rato no mesmo espaço que uma das pontas do  marcador pode usar uma ação para retirá-lo e devolvê-lo  D isfarces Para sacar esta carta, adicione o marcador  de disfarces à reserva do grupo.  Descarte  o marcador de disfarces na próxima vez  em que uma carta de confronto provocaria   o surgimento de Guerreiros Ratazanas  no tabuleiro.  Não coloque os Guerreiros  Ratazana.     Coloque todos os outros lacaios como de  hábito. Ao sacar esta carta, adicione um  marcador de barbante e anzol à reserva  do grupo.  Consulte a página 18 do livro de regras  para mais detalhes de como usar  barbante e anzol . Barbante & Anzol 
+Créditos de jogo
+Designer do jogo eescritor:
+Jerry Hawthorne
+Escritor e Editor:
+M r. Bistro
+Produtor:
+Colby Dauch
+Ilustrador:
+John Ariosa
+Escultor:
+Chad Hoverter
+Designers Gráficos Responsáveis:
+David Richards
+Designers Gráficos Assistentes:
+John Ariosa Peter Wocken
+Editores:
+Chris Dupuis Nate Rethorn Peter Miller David Moody
+Testadores do jogo:
+Mark Pruett Chris Schenck Todd Carlson David Nolan
+Vernon Dickson Tony Jensen, Jr. Chad Hoverter
+Galápagos Jogos:
+Thiago Brito, Fernando Cabuto, Yuri Fang, David Preti e Renato Sasdelli
+Tradução:
+Thiago Araujo
+20
 
-19   Uva A Uva tem vários usos.  Pode ser usada  como isca para barata e, às vezes,  como arma.     Uva usada como isca  de barata Em qualquer momento do turno  de um rato, o(a) jogador(a) que o  controla pode retirar o marcador  de Uva da reserva do grupo e colocá-lo  em um espaço vazio. Enquanto a Uva  estiver no tabuleiro, durante o turno de  uma barata, qualquer barata fará todo o  movimento em direção à uva, parando como de costume  se entrar no espaço de um rato. Se uma ou várias baratas  terminarem o movimento no espaço com a uva, não  atacarão e, em vez disso, se fartarão dela.  Descarte o  marcador de uva e qualquer barata que encerrar o turno  sobre ela.  Misture a carta de uva no monte de busca.   Uva usada como arma Se dividir um espaço com o Garfo de jantar,  um rato pode usar uma ação de batalha  para retirar a uva da reserva do grupo e  lançá-lo aos lacaios.  Escolha um lacaio  para atacar.  O rato atacante não precisa  conseguir ver o lacaio escolhido para  lançar a uva nele.  Todas as miniaturas  no mesmo espaço que o lacaio escolhido  também serão afetadas pelo ataque.   Lance o marcador de uva como se fosse  uma moeda.  Se o marcador cair virado  com o lado esmagado para cima, o lacaio  escolhido e todas as outras miniaturas no mesmo espaço  recebem um golpe automático. Role os dados para  defender normalmente com cada miniatura afetada.  Descarte o marcador de uva e misture a carta de uva no  monte de busca.  Se o marcador cair no lado  da uva, as miniaturas afetadas ﬁ  cam  derrubadas.  Coloque o marcador de uva  abaixo das miniaturas derrubadas. Isso  tornará a uva uma isca instantânea de  barata ou uma arma que pode ser usada  por uma ratazana. As miniaturas grandes  não são afetadas pela uva. Se um ratazana começar o turno compartilhando um  espaço com a uva, ela não se moverá.  Em vez da ação de  batalha normal, ele fará um ataque a distância no espaço  que tiver a maioria dos ratos.  Se houver mais de 1 espaço  com um número igual de ratos, escolha o espaço com o  rato mais bem posicionado na sequência de iniciativa.   Siga as mesmas regras indicadas para usar a uva como  arma.  Uma ratazana não pode usar a uva como arma se  estiver ocupando um espaço com um ou vários ratos. Uva Ao sacar esta carta, adicione o  marcador de uva à reserva do grupo.  Consulte a página 19 do livro de regras  para mais detalhes de como usar a uva. Vitória e derrota Ao jogar Mice and Mystics, os jogadores escolherão um  capítulo do livro de histórias para jogar.  Cada capítulo  tem as próprias condições de vitória.  Para ganhar o jogo,  os jogadores devem concluir as condições de vitória antes  que o marcador de ampulheta alcance o marcador de  ﬁ  nal do capítulo na sequência do capítulo localizada no  tabuleiro de controle da história. Recomendamos que os  jogadores joguem os capítulos na ordem.   Jogando ‘Mice and  Mystics’ como campanha Jogar uma campanha permite aos jogadores conservar  o progresso dos ratos de um capítulo para o seguinte.   Recomenda-se seguir as orientações abaixo para jogar  Mice and Mystics como campanha: 1.  Os ratos mantêm o histórico de conquistas na história  e habilidades obtidas nos capítulos anteriores. 2.  Os ratos podem manter apenas 1 carta de busca que  tinham no ﬁ  m do capítulo anterior. Soma-se esta  carta às de equipamentos iniciais. Os ratos sempre  começarão um novo capítulo com as cartas dos  equipamentos iniciais. 3.  Os ratos não mantêm nenhum item de grupo,  conquistas individuais ou queijos de capítulos  anteriores.   Conquistas Em todas as partes de um livro de histórias, os ratos  podem obter várias conquistas de história. Estas  conquistas e os respectivos efeitos são descritos nos  capítulos em que são obtidos.  Além disso, os jogadores também podem decidir jogar  com conquistas individuais.  O jogo inclui os marcadores  destas conquistas. Além disso, a capa traseira deste  livro de regras descreve uma diversidade de conquistas  individuais que um rato pode ganhar no curso dos  capítulos. 
+Ìndice
+Acessórios 2 Jogando Mice and Mystics como campanha 19
+Ações dos ratos 10 Lacaios com ataque adistância 11
+Ações livres dos ratos 15 Lacaios-chefões 16
+Armadura 2 Linhas amarelas 8
+Armas 2 Linhas vermelhas 8
+Ataque corporal 10 Livro de histórias 5
+Atordoado 17 Marcadores de lacaio 14
+Áreas negras eparedes 9 Movendo lacaios com ataque adistância 16
+Área reversa 4 Movendo lacaios com ataque corporal 16
+Baratas Gananciosas 15 Movendo um lacaio 16
+Barbante & Anzol 18 Movendo-se por ratoeiras 10
+Batalha 10 Movendo-se na água 10
+Batalhando com um lacaio 16 Movimento dos ratos 8
+Blocos de salas 4 Objetivo do capítulo 5
+Brodie 16 Objetivo do jogo 1
+Brodie agarra 16 Ondas 15
+Brodie persegue 16 Organizaçãoda partida 6
+Buscar 12 Organizaçãodo capítulo 5
+Características do tabuleiro 9 Outros marcadores 3
+Cartas de busca 2 Preso por teia 17
+Cartas de confronto 3 Rato capturado 17
+Cartas de habilidade 3 Ratoeiras 14
+Cartas de habilidade dos ratos 7 Recuperando-se do atordoamento 12
+Cartas de iniciativa 1 Recuperando-se da teia 12
+Cartas de iniciativa dos chefões 7 Recuperar 12
+Cartas dos heróis-ratos 1 Regras de bloco de salas 5
+Colocando lacaios no tabuleiro 14 Regras especiais do capítulo 5
+Compartilhando espaços 10 Resgatando um rato 17
+Compartilhar 15 Rodada do jogo 7
+Confrontos 14 Saídas 4
+Conquistas 19 Seta de orientação 4
+Dados de ação 2 Subindo de nível 15
+Derrota 5 Tabuleiro de controle da história 4
+Derrubado 17 Texto de história 5
+Determinando aordem de iniciativa 7 Truques 2
+Disfarces 18 Turno de um lacaio 15
+Efeitos negativos 17 Turnos de um herói-rato 7
+Emboscadas 14 Uva 18
+Encantado 17 Uva usada como arma 19
+Envenenado 17 Uva usada como isca de barata 18
+Equipar 15 Vendo oalvo 11
+Espaços adjacentes 8 Vitória 5
+Espaços de áreas especiais 8
+Espaços de ratoeira 4
+Eventos 2
+Explorando uma área reversa 13
+Explorando uma saída 12
+Feridas em lacaios-chefões 11
+Feridas em lacaios que nãosão chefões 11
+Fugir 10
+Garfo de Jantar 18
+História continua, A 5 Importado edistribuído no Brasil por ILHAS GALÁPAGOS COMÉRCIO DE BRINQUEDOS, ARTIGOS RECREATIVOS E SERVIÇOS, LTDA.
+Infligindo feridas 11 Rua Augusto Perroni, 217,
+Itens 2 Butantã 05539-020 - São Paulo - SP
+Itens de grupo 2, 18 CNPJ: 15.605.065/0001-38 contato@galapagosjogos.com.br
+21
 
-20 Créditos de jogo Designer do jogo e escritor: Jerry Hawthorne Escritor e Editor: M r.  B istro Produtor:  C  olby  D auch Ilustrador: J ohn Ariosa Escultor:  C  had Hoverter Designers Gráficos Responsáveis: D avid Richards Designers Gráficos Assistentes: J ohn Ariosa  •  Peter Wocken Editores:  C  hris  D upuis  •   N ate Rethorn  •  P eter Miller  •   D avid Moody Testadores do jogo: M ark Pruett  •    C  hris Schenck  •   T odd Carlson  •   D avid Nolan V ernon  D ickson  •   T ony Jensen, Jr.  •    C  had Hoverter Galápagos Jogos: Thiago Brito, Fernando Cabuto, Yuri Fang, David Preti e Renato Sasdelli Tradução: Thiago Araujo 
-
-21 Ìndice Acessórios — 2  Ações dos ratos — 10 Ações livres dos ratos — 15 Armadura — 2 Armas — 2 Ataque corporal — 10 Atordoado — 17 Áreas negras e paredes — 9 Área reversa — 4 Baratas Gananciosas — 15 Barbante & Anzol — 18 Batalha — 10 Batalhando com um lacaio — 16 Blocos de salas — 4 Brodie — 16 Brodie agarra — 16 Brodie persegue — 16 Buscar — 12 Características do tabuleiro — 9 Cartas de busca — 2 Cartas de confronto — 3 Cartas de habilidade — 3 Cartas de habilidade dos ratos — 7 Cartas de iniciativa — 1 Cartas de iniciativa dos chefões — 7 Cartas dos heróis-ratos — 1 Colocando lacaios no tabuleiro — 14 Compartilhando espaços — 10 Compartilhar — 15 Confrontos — 14 Conquistas — 19 Dados de ação — 2 Derrota — 5 Derrubado — 17 Determinando a ordem de iniciativa — 7 Disfarces — 18 Efeitos negativos — 17 Emboscadas — 14 Encantado — 17 Envenenado — 17 Equipar — 15 Espaços adjacentes — 8 Espaços de áreas especiais — 8 Espaços de ratoeira — 4 Eventos — 2 Explorando uma área reversa — 13 Explorando uma saída — 12 Feridas em lacaios-chefões — 11 Feridas em lacaios que não são chefões — 11 Fugir — 10 Garfo de Jantar — 18 História continua, A — 5 Infligindo feridas — 11 Itens — 2 Itens de grupo — 2, 18 Jogando Mice and Mystics como campanha — 19 Lacaios com ataque a distância — 11 Lacaios-chefões — 16 Linhas amarelas — 8 Linhas vermelhas — 8 Livro de histórias — 5 Marcadores de lacaio — 14 Movendo lacaios com ataque a distância — 16 Movendo lacaios com ataque corporal — 16 Movendo um lacaio — 16 Movendo-se por ratoeiras — 10 Movendo-se na água — 10 Movimento dos ratos — 8 Objetivo do capítulo — 5 Objetivo do jogo — 1 Ondas — 15 Organização da partida — 6 Organização do capítulo — 5 Outros marcadores — 3 Preso por teia — 17 Rato capturado — 17 Ratoeiras — 14 Recuperando-se do atordoamento — 12 Recuperando-se da teia — 12 Recuperar — 12 Regras de bloco de salas — 5 Regras especiais do capítulo — 5 Resgatando um rato — 17 Rodada do jogo — 7 Saídas — 4 Seta de orientação — 4 Subindo de nível — 15 Tabuleiro de controle da história — 4 Texto de história — 5 Truques — 2 Turno de um lacaio — 15 Turnos de um herói-rato — 7 Uva — 18 Uva usada como arma — 19 Uva usada como isca de barata — 18 Vendo o alvo — 11 Vitória — 5 Importado e distribuído no Brasil por ILHAS GALÁPAGOS COMÉRCIO DE  BRINQUEDOS, ARTIGOS RECREATIVOS E SERVIÇOS, LTDA. Rua Augusto Perroni, 217, Butantã 05539-020 - São Paulo - SP CNPJ: 15.605.065/0001-38 contato@galapagosjogos.com.br 
-
-Conquistas individuais Mestre dos Queijos O primeiro rato que conseguir 3 ou mais queijos em 1 rolagem de ataque ou defesa recebe  o marcador de conquista Mestre dos Queijos. Efeito: Avance o marcador de ﬁ  nal do capítulo em uma página na sequência do capítulo.   Cada vez que o Mestre dos Queijos conseguir 1 ou mais queijos na rolagem de defesa, dê 1  queijo para cada rato ativo. Mestre das Baratas O primeiro rato que derrotar 4 baratas em um único confronto recebe o marcador de  conquista Mestre das Baratas. Efeito: Avance o marcador de ﬁ  nal do capítulo em uma página na sequência do capítulo.  Para o resto do capítulo, as baratas no mesmo bloco que o Mestre das Baratas não são  consideradas gananciosas.  Mestre dos Venenos O primeiro rato que for capturado com, pelo menos, 1 ferida por veneno não curada recebe  o marcador de conquista Mestre dos Venenos. Efeito: Pelo resto do capítulo, se o Mestre dos Venenos fosse receber uma ferida de veneno,  em vez disso, ele recebe uma ferida normal.  Fugitivo O primeiro rato que for capturado duas vezes em um capítulo recebe o marcador de  conquista de Fugitivo. Efeito: Avance o marcador de ﬁ  nal do capítulo em uma página na sequência do capítulo.  Se o  Fugitivo for capturado uma terceira vez, ele é imediatamente resgatado e não perde nenhuma  das cartas de busca equipadas. Todas as outras regras de capturado ainda têm efeito, como  retirar todos os queijos e as feridas. Domador de Gatos O primeiro rato que derrotar Brodie ganha o marcador de conquista Domador de Gatos. Efeito: Pelo resto do capítulo, todos os lacaios grandes rolam um dado a menos ao defender-se  de um ataque do Domador de Gatos. www.plaidhatgames.com www.GalapagosJogos.com.br 
-
+Conquistas individuais
+Mestre dos Queijos
+Oprimeiro rato que conseguir 3 ou mais queijos em 1 rolagem de ataque ou defesa recebe
+omarcador de conquista Mestre dos Queijos.
+Efeito: Avance omarcador de nal do capítulo em uma página na sequência do capítulo.
+Cada vez que o Mestre dos Queijos conseguir 1 ou mais queijos na rolagem de defesa, dê 1
+queijo para cada rato ativo.
+Mestre das Baratas
+Oprimeiro rato que derrotar 4 baratas em um único confronto recebe omarcador de
+conquista Mestre das Baratas.
+Efeito: Avance omarcador de nal do capítulo em uma página na sequência do capítulo.
+Para oresto do capítulo, as baratas no mesmo bloco que o Mestre das Baratas nãosão
+consideradas gananciosas.
+Mestre dos Venenos
+Oprimeiro rato que for capturado com, pelo menos, 1 ferida por veneno nãocurada recebe
+omarcador de conquista Mestre dos Venenos.
+Efeito: Pelo resto do capítulo, se o Mestre dos Venenos fosse receber uma ferida de veneno,
+em vez disso, ele recebe uma ferida normal.
+Fugitivo
+Oprimeiro rato que for capturado duas vezes em um capítulo recebe omarcador de
+conquista de Fugitivo.
+Efeito: Avance omarcador de nal do capítulo em uma página na sequência do capítulo. Se o
+Fugitivo for capturado uma terceira vez, ele é imediatamente resgatado enão perde nenhuma
+das cartas de busca equipadas. Todas as outras regras de capturado ainda têmefeito, como
+retirar todos os queijos eas feridas.
+Domador de Gatos
+Oprimeiro rato que derrotar Brodie ganha omarcador de conquista Domador de Gatos.
+Efeito: Pelo resto do capítulo, todos os lacaios grandes rolam um dado amenos ao defender-se
+de um ataque do Domador de Gatos.
+www.plaidhatgames.com www.GalapagosJogos.com.br

@@ -1,0 +1,934 @@
+RULEBOOK
+
+TABLE OF CONTENTS
+ACTIONS .................................................................................... 14 OVERVIEW
+Gain Followers ..................................................................... 17 Ankh: Gods of Egypt is acompetitive game for 2 5 players set in
+ancient mythical Egypt during the transition from polytheism
+Unlock Ankh Power ........................................................... 18 to monotheism.
+Each player controls an ancient Egyptian god, and their goal is
+EVENTS ....................................................................................... 19 to gather enough Devotion to become the only god of Egypt.
+Devotion is gained by having Monuments in your honor and
+engaging in conflicts with the other gods for dominion over the
+Camel Caravan ..................................................................... 21 kingdom. To do so you will need to gather Followers , sacrificing
+them to build Monuments or increase your god s Ankh powers .
+Domination ....................................................................... 22 As time advances, monuments may become associated with
+different gods, mythical Guardians will join the conflict,
+Battle .................................................................................. 23 regions of Egypt will be redivided by camel caravans, and two
+Merging Gods ..................................................................... 25 gods may even merge into anew divine being, but only one
+(or perhaps none) will rise in the end as the only God of Egypt!
+FREE DIGITAL CONTENT
+GET IT
+The Guardians of Mankind ............................................ 31 HERE!
+Ankh - Gods of Egypt CMON.COM/Q/ANK001/R
+2
+
+Introduction
+In ancient times, along the mighty Nile, the people had grown strong, fed
+by its waters and nourished by its blessings. As the people flourished,
+so too did their gods. The people built monuments, made sacrifices,
+and venerated their deities. In turn, the gods granted them knowledge,
+tools, and wealth. But some gods fared better than others.
+Those receiving constant devotion grew mighty, potent, and influential.
+They could stretch forth their hand and change the world at awhim.
+Those whose names no longer graced the people slips, their forms
+withered, their steps faltered, and their powers diminished. Change Gods of Egypt - Ankh
+had come to the land of the Nile. And with change came war.
+The gods had never been creatures of brotherhood amongst themselves,
+and now, with their very existence threatened, the mightiest deities of
+Egypt gather their strength, marshal their devoted, and march to war.
+In the end, when the sand settles, the blood dries, and the
+winds becalm to gentle breezes, only one god will emerge
+triumphant in the new age of monotheism. Who will it be?
+3
+
+COMPONENTS
+1x Anubis God 6x Anubis 1x Amun God 6x Amun 1x Osiris God 6x Osiris
+Warrior Warrior Warrior
+10x Large Base
+(2 per God)
+1x Isis God 6x Isis 1x Ra God 6x Ra 10x Small Base
+Warrior Warrior (2 per God)
+3x Mummy 2x Giant Scorpion
+2x Apep
+2x Androsphinx
+Ankh - Gods of Egypt 3x Satet 3x Cat-Mummy 30x Camel
+4
+
+1 Devotion
+Dashboard
+1 Game Board
+1 Central
+Dashboard
+5 God Dashboards
+Gods of Egypt - Ankh
+5 Merged God Dashboards
+5 Player Aid Cards 35 Battle Cards (7 per God)
+5
+
+6 Guardian Reference Cards
+1 Plastic Event
+75 Ankh Tokens 5 Plastic Ankh 70 Follower Tracker
+(15 per god) Tokens (1 per god) Tokens
+4 Action Markers
+10 Pyramid Tokens 10 Temple Tokens 10 Obelisk Tokens
+4 Action Marker
+Plastic Bases
+1 Amun Token
+8 Conflict Order 3 Sun Tokens
+Tokens
+2 City Tokens
+Ankh - Gods of Egypt 1 Battle Tiebreaker 3 Underworld 1 Scenario
+Token Tokens Book 1 Rulebook
+6
+
+BASIC CONCEPTS
+GAME BOARD on the game board consists of hexagon-shaped spaces ,
+which may be either Fertile (green) or Desert (yellow).
+The game board in Ankh: Gods of Egypt depicts ancient Each space can be either empty or occupied by exactly 1
+Egypt, where the mighty Nile river divides the land into figure or Monument at atime. The blue spaces are Water
+three distinct regions : the Nile Delta, East Egypt, and West and cannot normally be occupied. Water spaces count as
+Egypt. Some game scenario setups, as well as in-game part of each region they are adjacent to and are considered
+events, will place Camel Caravans that subdivide these adjacent to all spaces surrounding them. Throughout the
+regions into two or more smaller regions which can greatly game, Conflicts will take place in each region as the gods
+alter the balance of power amongst the gods. Each region struggle to become the only God of Egypt.
+River
+Nile Delta
+Region
+Fertile
+Space
+Desert
+Space
+Water
+East Egypt Space
+Region
+Map
+Edge
+Gods of Egypt - Ankh
+West Egypt
+Region
+7
+
+ADJACENCY
+Figures and Monuments are adjacent to each other if they
+occupy spaces that share ahex border and are both in the
+same region . Spaces divided by ariver or camel are not
+adjacent. This applies to ALL cases where the term adjacent
+is used. Warriors: Each god has apersonal army of 6 Warriors that
+can fight battles and control strategic areas.
+Guardians: There are many legendary creatures and minor
+deities that will serve any god that displays sufficient power.
+Each Guardian has aunique ability and also provides strength
+in battle. Players can gain control of these Guardians by
+unlocking Ankh powers (see page 18).
+Example: The Warrior is adjacent to the Pyramid, but not
+to the Giant Scorpion, which is in adifferent region. Camel caravans are used to divide the game board into
+different regions. It simportant to note that even though
+camels are represented with sculpted plastic pieces, they
+FIGURES are not considered figures for the purpose of game rules,
+and they are not controlled by any player.
+Each God of Egypt is represented by alarge figure and is
+accompanied by its own group of Warriors. During the MONUMENTS
+game, players can also gain control of mythical beings called
+Guardians. When not in use, your figures are kept in your Egyptian gods draw power from monuments, and controlling
+pool next to your God dashboard. monuments attracts agod more Followers, which are vital
+for further increasing agod spower. There are 3 types of
+Each figure has abasic strength of 1 , but individual Monuments: Obelisks, Temples, and Pyramids. A Monument
+Guardian abilities, God powers, or Ankh powers might is controlled by agod if it has one of that god s Ankh tokens
+increase this amount. attached to it. Each Monument can only be controlled by one
+god at atime. A Monument without any Ankh token on it is aneutral Monument.
+Obelisk Pyramid Temple
+Gods: The Gods of Egypt are powerful immortals, each with
+unique abilities. GODS CAN NEVER BE KILLED! Even if an
+effect indicates that all figures are killed, God figures are Players use their Ankh tokens to mark
+exempt from that. which Monuments they control.
+Ankh - Gods of Egypt
+8
+
+CENTRAL DASHBOARD Note: The starting position of each Action marker is dependent
+on the number of players at the beginning of the game. For
+During the game, players take turns performing actions example, in a 3-player game, set up each Action marker on
+including moving their figures on the board to seize control the 3 space, as shown in the diagram below. Whenever an
+of key territory, summoning Warriors and Guardians to battle Action marker reaches the end of its Action track, an event is
+their opponents, gaining new Followers, and unlocking new triggered and the Action marker resets to its starting position.
+Ankh powers. The 4 possible actions are depicted on the top Tip: To help avoid mistakes, you may use the Ankh tokens of
+half of the Central Dashboard as separate Action tracks , an unused god to cover the leftmost spaces that can tbe used.
+each with their own Action marker. Each time aplayer
+performs aparticular action, that Action marker is moved 1 The Event track is the other feature of the Central
+space to the right along its track. The actions are explained Dashboard, and it serves as the game stimeline. When afully on page 14. When an Action marker reaches the end of player schosen action triggers an event, the Event marker
+its track, an event is triggered. is advanced 1 space along the Event Track, which triggers aspecific event. These are explained in detail on page 19.
+Action marker
+starting positions
+for 5, 4, 3, or
+2-player games
+Control Monument
+Event
+Gods of Egypt - Ankh
+Conflict Event
+Camel Caravan
+Event
+9
+
+GOD DASHBOARD Ankh powers are grouped into 3 levels and arranged
+accordingly into 3 columns on the God dashboard. Agod
+Every god of Egypt has its own dashboard that describes may have up to 2 Ankh powers unlocked in each column (two
+its divine nature. Each god has aunique God ability that is level 1 powers, two level 2 powers, and two level 3 powers).
+available from the start of the game. As the game progresses Unlocking Ankh powers can also attract the service of
+and the gods acquire new Followers, they can unlock Ankh legendary Guardians (see page 18).
+powers that grant them new capabilities. The 12 possible
+Unlocked Ankh Power Locked Ankh Power
+God Ability Guardian Ankh Power
+Symbol Level
+Ankh - Gods of Egypt
+10
+
+DEVOTION If multiple Ankh tokens are stacked on
+the same space of the Devotion track,
+Devotion is the measure of how much agod is worshipped the order of the stack from top to bottom
+by the people of Egypt. Each god scurrent Devotion level indicates which god has more devotion
+is marked with an Ankh token on the Devotion dashboard. than the others sharing that space, with
+Each god begins the game at the bottom of the Devotion the token on top of the stack representing
+track (the lowest red space), and as they earn more Devotion, the most Devotion and the one of the bottom representing
+their Ankh token is moved up the track. If agod reaches the the least Devotion in that space. When agod s Ankh token
+top space on the Devotion track, they immediately win the enters aspace occupied by other tokens, the new token
+game. On the other hand, any god who fails to earn enough always goes on the top of the stack.
+Devotion to move beyond the red spaces by the end of the
+4 th Conflict event will be forgotten and eliminated from the IMPORTANT: Whenever multiple players would gain or lose
+game. Devotion at the same time, start with the player with the least
+Devotion and proceed in ascending order until the player with
+the most Devotion.
+BATTLE CARDS
+Each player uses their own set of 7 Battle cards. These
+cards are used during Conflict events and provide abonus
+to aplayer sbattle strength along with aspecial effect. The
+players don tget back their used Battle cards automatically.
+They remain faceup on the table for all players to see, so
+choosing the right card at the right moment is pivotal.
+Card Title
+Battle
+Strength
+Bonus
+Gods of Egypt - Ankh
+Effect
+11
+
+SETUP
+6
+7
+11 9
+5
+10 3
+1
+2
+ 1 Each player chooses one of the mighty gods of Egypt 1. 3 Each player places 6 of their Ankh tokens on their god
+from among those available and takes the following dashboard in the spaces along the bottom row below
+components belonging to that god: the locked Ankh powers. They keep their remaining Ankh
+ God figure tokens near them, forming apersonal Ankh token pool.
+ 6 Warrior figures
+ God dashboard
+ Merged God dashboard
+ Ankh tokens
+ Set of 7 Battle cards
+ Player Aid card
+ If aplayer has Ra, they take the 3 Sun tokens. If aplayer has Osiris, they take the 3 Underworld tokens.
+If aplayer has Amun, they take the Amun token.
+ 2 Each player starts with 1 Follower token. Set the remaining
+Follower tokens aside in ageneral supply where all players
+can reach them.
+IMPORTANT: Followers are not limited. If you run out of them,
+Ankh - Gods of Egypt you can use any replacement.
+12
+
+ 4 Randomly determine afirst player (or assign it to the WINNING THE GAME
+player who owns the most cats). Other players will follow
+in clockwise seating order around the table.
+ 5 I nreverse player order, starting with the last player, each There are 3 ways to become the only God of Egypt and win
+player places their plastic Ankh token on the bottom the game:
+space of the Devotion track, forming astack. In this way,
+the first player s Ankh token should be on top, starting Aplayer wins immediately when their Ankh token
+with the most Devotion. reaches the top space of the Devotion track.
+ Aplayer wins immediately if they are the only god
+ 6 Place the 4 Action markers on the Action tracks of the left in play after the 4 th Conflict event. (If no gods are
+central dashboard in the starting spaces matching the left in play at this stage, the game ends in adraw and
+number of players in the game. Egypt becomes atheistic.)
+ If neither of the previous conditions are met, the
+ 7 Plac ethe Event marker on the first space of the Events track. game is won by the player with the most Devotion
+after the last Event on the track is resolved.
+ 8 Choose ascenario from the scenario book (either agreed
+upon by all players or picked randomly). Each scenario lists
+possible player counts. Make sure the chosen scenario is GAMEPLAY
+possible with the number of players.
+ 9 Pl ace Monuments (Pyramids, Temples, and Obelisks),
+Conflict Order tokens, and Camels on the board as Ankh is played in turns. During their turn, aplayer performs
+shown in the scenario setup diagram (not all scenarios 1 or 2 actions. Sometimes, aplayer saction will also trigger
+will require you to place camels). Set the remaining an event. After fully resolving the player saction(s) and the
+Monuments, Conflict Order tokens, Battle Tiebreaker event (if one was triggered), the current player sturn ends
+token, and Camels aside in the general supply. and the next player in clockwise order takes their turn.
+Note: Conflict Order tokens don tbelong to aspecific space on
+the board. They are assigned to an entire region.
+10 Pl ace your figures and Ankh tokens (on your controlled
+Monuments) on the board as shown in the scenario setup.
+The first player is player #1 in the scenario setup, the
+player to their left is player #2, and so on.
+ 11 Choose (either agreed upon by all players or picked
+randomly) one Level 1, one Level 2 and one Level 3
+Guardian card and place them near the game board. Then,
+Gods of Egypt - Ankh
+place anumber of their Guardian figures next to the cards
+according to the number of players:
+ 2 Players: Use 1 Guardian figure of each type
+ 3 Players: Use 2 Guardian figures of each type
+ 4 or 5 Players : Use all available Guardian figures of
+each type (3 for small-base Guardians, 2 for largebase Guardians).
+12 Follow any Additional Setup Rules as dictated in the
+scenario book.
+You are ready to play!
+13
+
+ACTIONS First, completely resolve the player action that triggered the event.
+Then, resolve the event itself by advancing the Event marker 1
+space to the right on the Event track. After resolving the event,
+return the Action marker to its starting position on its Action track
+There are 4 possible actions aplayer can take during their turn: (the space that matches the number of players in the game at the
+ Move Figures start of the game). Events are fully explained on page 19.
+ Summon Figure
+ Gain Followers IMPORTANT: If aplayer triggers an event with their first
+ Unlock Ankh Power action, they are not allowed to take asecond action.
+Each action is displayed as atrack on the central dashboard. After performing their first action, if the player did not trigger
+To choose an action, the player slides the corresponding an event, they must choose asecond action. The second
+Action marker 1 space to the right on its track, then performs action must be in alower line of the central dashboard than
+that action in its entirety. Aplayer is allowed to choose an the first chosen action.
+Action even if they cannot resolve it.
+NOTE: Even if they cannot resolve their second action for some
+If the chosen Action marker reaches the rightmost space of reason, the player must still move its Action marker. The only
+its track (white background), an event is triggered. cases in which aplayer moves asingle marker on their turn is if
+they trigger an event with their first action, if their first action is
+Unlock Ankh Power, or if they are Merged (see page 25).
+Example: The Amun player choses
+Summon Figure as their first action and
+moves that Action marker 1 space to the
+right 1 . As their second action, they
+can choose either Gain Followers 2 or
+Unlock Ankh Power 3 , but they cannot
+choose Move Figures, since that action
+is above Summon Figure. They also
+1 cannot choose Summon Figure again. If
+they choose Unlock Ankh Power, after
+resolving it, they will trigger a Conflict
+event 4 .
+2
+3
+4
+Ankh - Gods of Egypt
+14
+
+MOVE FIGURES Figures can move across spaces occupied by figures
+belonging to any player or by Monuments or any other
+Positioning your figures correctly is vital if you are going to tokens, across Water spaces, or cross Rivers and Camel
+take full advantage of each region. Many situations in the game Caravans, but they must end their movement in an empty
+require figures to be adjacent to another figure or Monument. space that is not a Water space. Each space on the board can
+Other times, it can be very advantageous to simply occupy aonly be occupied by 1 figure or 1 Monument at atime.
+space so that your opponents may not do so.
+Note: Monuments do not change control because of
+When performing the Move Figures action, the player may movement. Players gain (or lose) control of Monuments during
+move each of their figures on the board 1, 2, or 3 spaces. Control Monument events.
+2
+1
+4 3
+Gods of Egypt - Ankh
+Example: The Amun player performs a Move Figures 3 The player would like to move their Warrior to aaction and 1 moves their God figure 3 spaces, through space adjacent to the neutral Temple, but Ra sfigures
+one of their Warriors, and ending adjacent to the neutral are blocking the destination spaces, so they only move
+Obelisk. Then, 2 they move a Warrior 3 spaces, ending their Warrior 2 spaces, moving over a Ra Warrior and
+adjacent to the neutral Pyramid. The Warrior is allowed to the River. Finally, 4 they decides not to move their last
+move through the Water space and through the Pyramid Warrior at all.
+because it ended its movement in an empty space.
+15
+
+SUMMON FIGURE The Summon Figure action allows aplayer to choose 1 figure
+from their pool (Warrior or Guardian) and place it on the game
+The gods wield immense power, but even they need support board. This figure must be placed in an empty, non-Water space
+from Warriors and Guardians to spread their domain across adjacent to one of that player sfigures already on the board, or
+the land. adjacent to a Monument that player controls (remember that
+adjacency requires them to be in the same region).
+2
+3
+2
+2
+3
+2 2
+2
+1
+2
+Example: The Amun player performs a Summon Figure and adjacent to other Amun figures or to the Temple
+action and places a Mummy from their pool into an controlled by Amun . They couldn tchoose the spaces
+empty space adjacent to the Temple they control 1 . The marked 3 because they are not in the same region as
+Amun player could have chosen any space marked 2 the Warrior, and so not adjacent to it.
+in the diagram above because those spaces are empty
+Ankh - Gods of Egypt
+16
+
+GAIN FOLLOWERS When performing a Gain Followers action, the player gains
+anumber of Followers equal to the number of Monuments
+Every divine being needs Followers to do their bidding. (either under their control or neutral) they have any figures
+Followers are key to building new Monuments to honor the adjacent to. They take that number of Follower tokens from
+gods and for unlocking Ankh powers. the general supply and add them to their pool.
+4
+2
+5
+1
+6
+3
+Gods of Egypt - Ankh
+Example: In the diagram above, the Isis player performs again a Follower from the Pyramid they control 4 as
+Gain Followers action and gains atotal of 3 Followers from they have no figures adjacent to it; nor from the neutral
+the following Monuments: The Obelisk they control 1 , Pyramid 5 , since their Warrior is in adifferent region,
+the neutral Temple adjacent to their Warrior 2 , and the and so not adjacent to it. They also do not gain a Follower
+neutral Pyramid adjacent to their Warrior 3 . They don tfrom 6 , because that Obelisk is controlled by Amun .
+17
+
+UNLOCK ANKH POWER Controlling Guardians
+Aplayer s God dashboard shows all of the possible Ankh Sometimes when aplayer performs an Unlock
+powers available. Ankh powers can only be used after they Ankh Power action, they reveal a Guardian
+have been unlocked by performing the Unlock Ankh Power symbol on their God dashboard. This signifies
+action. Ankh powers are divided into 3 levels and displayed that the god has acquired sufficient power to
+on the God dashboard in 3 columns. At most, each god may attract a Guardian into its service.
+have 2 Ankh powers unlocked in each level.
+When aplayer uncovers a Guardian symbol on the Level 1
+The Ankh tokens used to mark unlocked Ankh powers sit in acolumn of their God dashboard, they gain control of 1 figure
+row at the bottom of the God dashboard, with 2 Ankh tokens from the Level 1 Guardian card and adds it to their pool.
+in each column. Each time aplayer performs an Unlock Ankh Likewise, when they uncover the Level 2 Guardian symbol,
+Power action, they move the leftmost Ankh token in this they gain control of a Level 2 Guardian, and so on. In each
+bottom row up to the Ankh power of their choice within the case, if there are no more figures available on that Guardian
+same column. This means two Level 1 Ankh powers must be card, the player gains nothing.
+unlocked before a Level 2 power can be unlocked, and so on.
+Each time an Ankh power is unlocked, the player must When aplayer adds a Guardian figure
+sacrifice anumber of their Followers equal to the level of to their pool, they attach one of their
+the Ankh power they are unlocking (1, 2, or 3). Sacrificed color bases of the appropriate size
+Followers are taken from aplayer spool and returned to the to that figure. This will make it clear
+general supply. which player controls aspecific
+Guardian when it is on the board. If
+If aplayer doesn thave enough Followers, or has already the player doesn thave aspare base
+unlocked all of their Ankh Powers, they may still take this of the appropriate size, they can ttake
+action, moving the Action marker but gaining no benefit the Guardian figure. Guardians in afrom it (without sacrificing any Followers). player spool can be summoned to the
+board with the Summon Figure action.
+Example: The Amun player performs an Unlock Ankh leftmost Ankh token up to that space. By doing so, they
+Power action. The leftmost Ankh token at the bottom reveal a Guardian symbol, which gives them control of
+of their God Dashboard is in the Level 1 column, so they a Level 1 Guardian figure. They add this newly-acquired
+sacrifice 1 of their Followers to unlock a Level 1 Ankh figure to their pool, with acolor base attached.
+Power. They choose to unlock Inspiring and move the
+Ankh - Gods of Egypt
+18
+
+EVENTS When an Action marker reaches the rightmost space in its
+track, after resolving the action, an event is triggered. Move
+the Event marker to the next space on the Event track. Then,
+resolve the event depicted in that space. There are two
+As the struggle between the gods unfolds, momentous types of event spaces: individual events (round spaces) and
+events mark the passage of time. Monuments are erected, conflicts (square spaces). Individual events only involve the
+caravans divide the land, and violent conflicts change the player that triggered the event. Conflicts, on the other hand,
+balance of power. All of these events are represented on the will involve all players.
+Event track, which serves as the game stimeline.
+After the event is resolved, the Action marker resets to the
+space matching the number of players that started the game.
+1
+3
+2
+Gods of Egypt - Ankh
+Example: As their first action, the Isis player performs resolving the event, the Gain Followers Action marker is
+Gain Followers, which moves that Action marker to the returned to its starting position on the Action track (in
+rightmost space on its Action track 1 . After completely this case, the space corresponding to a 3-player game)
+resolving the Gain Followers action, the Isis player 3 . The player can tperform asecond action since an
+moves the Event marker 1 space along the Event track, event was triggered, so their turn is over.
+which triggers a Control Monument event 2 . After
+19
+
+CONTROL MONUMENT If there are no neutral Monuments left on the board
+when this event is triggered, the player gains control of a
+Monuments are key strategic features on Monument controlled by another player instead. The player
+the game board. They are the main source who triggered the event must still have at least 1 figure
+for gaining Followers, they help the gods adjacent to the Monument they wish to control. If they
+establish footholds around the land, and may do, they remove that other player s Ankh token from the
+be bolstered by Ankh powers. monument (returning it to that player spool) and replace it
+with one of their own.
+When aplayer triggers a Control Monument event, they gain
+control of 1 neutral Monument of their choice, as long as If the player is not adjacent to avalid Monument, or if they
+they have at least 1 figure adjacent to that Monument. The don thave any Ankh tokens in their pool, they don tgain any
+player places one of their Ankh tokens from their pool on the benefit from resolving this event (though the Event tracker
+Monument to indicate their control. is still moved).
+4
+1
+2
+3
+Example: The Isis player has triggered a Control adjacent. They also cannot choose to gain control of
+Monument event. They have a Warrior adjacent to athe Obelisk controlled by Ra 3 because there are still
+neutral Temple 1 so they can choose to gain control of neutral Monuments on the board. The Isis player takes
+it. They cannot choose the neutral Pyramid 2 because control of the neutral Temple and places an Ankh token
+it is in adifferent region than their figure and so not from their pool on it 4 .
+Ankh - Gods of Egypt
+20
+
+CAMEL CARAVAN two of the following features on the game board: Rivers,
+Water spaces, other Camels, or external map borders. Both
+By deploying grand caravans of camels, the new regions created by this division must be at least 6
+gods are able to redraw the borders that spaces in size (not counting Water spaces).
+divide the land. The Camel Caravan event
+allows aplayer to split aregion into 2 new After splitting aregion into two new regions, the player
+smaller regions, shifting the balance of power chooses one of the new regions to keep the Conflict Order
+and disrupting their opponents plans. token from the original region. The player must then take
+the Conflict Order token from the supply with the lowest
+The player that triggered the Camel Caravan event can place number and place it in the new region without atoken.
+aline of up to 6 camels , from the general supply, onto the Finally, the player may swap the Conflict Order token from
+board. Camels are placed on the lines that separate the one of the two new regions with any Conflict Order token
+spaces, 1 Camel per hexagon side (not on Rivers or Water already on the board. This will change the order in which the
+spaces). The player must place aline of Camels connecting regions resolve during conflicts (see next page).
+B
+C
+A
+Gods of Egypt - Ankh
+Example: The Ra player triggers a Camel Caravan event. token, and the Ra player chooses to move that token to
+They choose to divide the Nile Delta region and place 5 the smallest of the new regions B . They then take the 4
+Camels as shown above A . The smallest of the newly Conflict Order token from the general supply (the lowest
+created region is 6 spaces in size (the minimum allowed) number available) and place it in the other new region C .
+and the Camels they placed extend from a Water space They could then swap one of the tokens from the new
+to a River. The original region had the 1 Conflict Order regions with another on the board, but choose not to.
+21
+
+CONFLICT Domination
+During a Conflict event, if all figures in aregion belong to a
+In the divine struggle for immortality, conflict is as bloody single player, that player automatically dominates the region.
+as it is inevitable. Having one sforces ready and in position First, they gain 1 Devotion for each Monument majority they
+when a Conflict erupts is key to ultimate victory. Conflict is ahave. To have amajority, they need to control more Monuments
+global event that affects all regions and involves all players. of aspecific type in the region than any opponents. Second,
+Besides determining when it takes place, the player who they gain 1 Devotion for dominating the region.
+triggers the Conflict event is also given aspecial advantage
+in case of atie in battle.
+The Battle Tiebreaker token is claimed at Bthe start of each Conflict event by the player
+who triggered the event, keeping it faceup.
+It can be used to win 1 tied Battle during the
+event (see Battle Resolution on page 24).
+Once used, the token is flipped facedown
+to indicate it can no longer be used in that Conflict event.
+After the event has been fully resolved, the Battle Tiebreaker
+token is returned to the general supply.
+When a Conflict event is triggered, each region on the
+game board is resolved in order, following the Conflict Order
+tokens from lowest to highest number:
+ Regions with no figures are ignored.
+ If aregion has figures belonging to only 1 player, that
+player Dominates that region (see next).
+ If aregion has figures belonging to 2 or more players,
+a Battle is fought (see next page).
+A
+A
+Example: During a Conflict event, the Amun player
+dominates region 3, where they control 2 Obelisks
+and 1 Pyramid. Amun gains 1 Devotion for dominating
+the region, plus 1 Devotion for controlling amajority
+of Obelisks A , for atotal of 2 Devotion. They gain no
+Devotion from their Pyramid B , as the Isis player also
+controls 1 in the region, so nobody has amajority. The
+Isis player controls amajority of Temples in the region
+(1 of them), but since they don tnot have any figures in
+the region, they gain no Devotion.
+Ankh - Gods of Egypt
+22
+
+Battle
+During a Conflict event, a Battle takes place in each region
+where at least 2 players each have at least 1 figure present.
+The following steps are performed, in order, to resolve each
+Battle during a Conflict event:
+1. Select and Reveal Cards
+Each player with at least 1 figure in the region secretly chooses
+1 of their Battle cards from their hand and places it facedown in
+front of them. All chosen cards are revealed simultaneously.
+2. Build Monument
+Resolve all revealed Build Monument Battle cards in
+ascending order on the Devotion track starting with the
+player with the least Devotion. Battle card effects are fully 4. Monument Majority
+explained on page 29. First, determine which players have Monument majorities
+for each type of Monument. To have amajority, they need
+3. Resolve Plague to control more Monuments of aspecific type in the region
+Resolve all revealed Plague of Locusts Battle cards. Battle than any opponents. Then, award to each player (in reverse
+card effects are fully explained on page 29. Devotion order) 1 Devotion per majority they have.
+Gods of Egypt - Ankh
+Example: During a Battle, the Isis player controls 2 The Amun player is tied with the Ra player for Temples (1
+Pyramids, the Amun player controls 1 Temple and 1 each), so Amun gains no Devotion. The Ra player controls
+Pyramid, and the Ra player controls 1 Temple and 1 Obelisk. amajority of Obelisks, but they have no figures in the
+The Isis player gains 1 Devotion for controlling amajority region, so they don tgain any Devotion.
+of the Pyramids in the Battle region.
+23
+
+5. Battle Resolution
+All players with figures in the region calculate their total The token is flipped facedown and may not be used again in
+strength in the Battle. Each figure provides 1 strength, but any remaining Battles that occur during this Conflict event.
+individual Guardian abilities, God powers, or Ankh powers
+might increase this amount. Each Battle card also has a If 2 or more players are tied and the Battle Tiebreaker token
+bonus strength value which is added to that player stotal is not used, all players lose the battle. All figures in the region
+(as long as they have any figures in the region). are killed (again, except for Gods).
+The player with the highest total strength wins the Battle. Killed figures are returned to their players pools.
+They gain 1 Devotion and kill all enemy figures in the region
+(Warriors and Guardians, since Gods can never be killed). IMPORTANT: All Battle cards aplayer has used must remain
+faceup on the table next to them, clearly visible to the other players.
+If 2 or more players tie for the highest total strength and one Which cards aplayer has already used is open information for
+of the tied players holds the Battle Tiebreaker token faceup, opponents to consider when trying to outguess each other.
+that player may use it to break the tie and win the battle.
+Example: In this Battle, the Isis player has 4 figures Amun s Drought card still provides a +1 strength bonus,
+present and they have played the Flood card, giving them for atotal strength of 4. The battle is tied! However, the
+4 Followers due to their 4 figures on Fertile spaces. The Isis player hasn tused the Battle Tiebreaker token in
+Amun player has 3 figures present and has played the their possession yet and decides to spend it, winning the
+Drought card, whose special effect will be wasted here as battle. Isis gains 1 Devotion. The Amun player s Warriors
+there are no figures in Desert spaces. are killed and returned to their pool, though their God
+Isis Flood card provides no strength bonus, for atotal remains untouched as Gods can tbe killed.
+battle strength of 4.
+Ankh - Gods of Egypt
+24
+
+MERGING GODS Only in agame with 3 or more players , at the end of the
+3 rd Conflict, the 2 gods with the least Devotion (the ones in
+the bottom 2 positions in the Devotion track) are at risk of
+being forgotten by the people of Egypt. To avoid that fate,
+those 2 gods merge into asingle divine entity. The players
+controlling these 2 gods now play as ateam for the rest of
+the game, winning or losing together.
+Once the 3 rd Conflict event has been fully resolved, perform
+the following steps in order:
+1. Determine the 2 gods that will merge: the god in the
+second-lowest position on the Devotion track is the
+higher-merging god and the god in the lowest position on
+the Devotion track is the lower-merging god.
+2. Destr oy all Monuments controlled by the lower-merging
+god, returning them to the general supply. Also remove the
+God figure, Warriors, Battle cards, and pool of Ankh tokens
+belonging to the lower-merging god from the game. Give
+all of that god s Followers to the higher-merging god. The
+higher-merging god may gain control of any Guardians that
+belonged to the lower-merging god, even if they already have
+it or didn tunlock the corresponding Ankh yet. If the player
+doesn thave enough color bases of the corresponding size
+available, they must choose which Guardians to control and
+the others are removed from the game.
+3. O nthe Devotion track, move the higher-merging god s
+Ankh token and place it on top of the lower-merging god s
+Ankh token. Those 2 Ankh tokens move together on the
+Devotion track as asingle entity for the rest of the game.
+4. The lo wer god player attaches one of their large color
+bases to the higher god figure to represent that they are
+now asingle god.
+5. The lower-merging god adjusts their Ankh powers to
+match those of the higher-merging god (possibly unlocking
+Gods of Egypt - Ankh
+more or less than they originally had).
+6. The Merged god has the special god abilities of both gods.
+Both players exchange their Merged God dashboards,
+placing them next to their God dashboard so they each
+have both god abilities visible.
+7. Both players controlling the merged god share the pool
+of Warriors, Guardians, and Followers that originally
+belonged to the higher god.
+25
+
+Example: It is the end of the 3 rd Conflict event and the two gods in the lowest positions
+on the Devotion track are Amun and Ra . They will now merge into asingle divine being
+( Amun-Ra ). Since Ra is in the lowest position, Ra is considered the lower-merging
+god and Amun is considered the higher-merging god. The Ra player destroys all of
+their Monuments and removes from the game all of their Battle cards, Ankh tokens,
+and figures, except for their Guardian, which receives an Amun color base. All of Ra s
+Followers are put together with Amun spool. The Ra player adjusts their Ankh powers
+to match those of the Amun player. The Ra player takes the Merged with Amun dashboard
+and the Amun player takes the Merged with Ra dashboard. On the Devotion track, the
+Amun player moves their Ankh token down and places it on top of the Ra player s Ankh
+token. Those Ankh tokens will now move together for the rest of the game.
+Merged God Gameplay For the remainder of the game, the two players who had
+The merging of two immortal gods into asingle entity is atheir gods merge continue taking turns as normal, with the
+key moment that changes the dynamic of the rest of the exception that each player takes only asingle action per
+game. The merged god has access to both god abilities turn, but they now share and control the same common pool
+simultaneously and is controlled by both players, each limited of figures, Follower tokens, and Ankh tokens. They can both
+to taking asingle action on their own turns. Additionally, the use both God abilities on their turn, as well as their identical
+two players are not obliged to take different actions between Ankh powers.
+them. For example, one player could summon figures, and
+then the next player could summon figures again, which has Important: The players controlling the merged god must
+major implications for triggering events! always keep the Ankh powers on their God dashboards in sync
+with each other. If one merged player unlocks an Ankh power,
+the other merged player must immediately update their God
+dashboard (though all powers and effects still only apply once
+to the merged god).
+If one of the players gains control of anew Guardian, it receives
+one of the higher god scolor bases and is placed in their
+collective pool of figures to be summoned by either player.
+Decisions during Battles are made by both players using the
+higher god s Battle cards. If there is adisagreement between
+the two players, the higher god player decides.
+As their Ankh tokens are joined on the Devotion track as asingle entity, both players will either win or lose together.
+Ankh - Gods of Egypt
+26
+
+FORGOTTEN GODS
+Gods of Egypt - Ankh
+Towards the end of the game, at the end of the 4 th Conflict
+event, any gods with their Ankh token still in the red section
+of the Devotion track are forgotten by the people of Egypt Example: It is the end of the 4 th Conflict event in aand eliminated from the game. Remove the forgotten gods 4-player game. The Amun player is still in the red section
+figures (God, Warriors, and Guardians) from the game. of the Devotion track. Amun has failed to earn enough
+Destroy all of their Monuments, returning them to the Devotion and will be forgotten by the people of Egypt.
+supply, and return all of their Followers to the supply. All of their figures are removed from the game and all
+ If, at this point, there are still 2 or more gods in play, of their Monuments and Followers are returned to the general supply. Since there are still 2 gods remaining in
+the game continues. the blue section of the Devotion track ( Osiris and the
+ If there is only 1 god left, that god becomes the only merged Isis - Ra ), the game continues until either one
+God of Egypt and their player wins the game. god reaches the top of the Devotion track, or until the
+ If all gods are forgotten, Egypt becomes an atheistic end of the 5 th Conflict event.
+civilization and all players lose.
+27
+
+CARDS AND POWERS Level 3
+Glorious
+Each time this player wins a Battle and their strength is 3
+ANKH POWERS or more higher than the next strongest enemy, they gain 3
+Devotion instead of 1.
+Level 1
+Note: Players with no figures left during Battle Resolution
+Commanding count as having strength 0 (ignoring any bonuses).
+Each time this player wins a Battle Resolution, they gain 3 Followers
+from the supply. This power doesn tapply for Dominance. Magnanimous
+Each time this player loses a Battle where they have at
+Inspiring least 2 figures during the Battle Resolution step, they gain
+Each time this player resolves a Build Monument card during 2 Devotion.
+a Battle, the cost to build that Monument is free. They don tneed to sacrifice any Followers. Note: Resolve this after the winner gains Devotion. If multiple
+players have this power, resolve it in reverse Devotion order.
+Omnipresent
+At the start of each Conflict Event (before resolving any Bountiful
+Battles), this player gains 1 Follower for each Region where While this player is in the red section of the Devotion track,
+they have at least 1 figure. each time they gain any amount of Devotion, they gain 1
+extra Devotion. If aplayer is at the last red space of the track
+Revered and gains Devotion, they still gain 1 extra Devotion.
+Each time this player performs a Gain Followers action, they
+gain 1 additional Follower. Note: Winning a Battle or Dominating aregion counts as asingle instance of Devotion gain, even if there are multiple
+Level 2 effects changing the amount gained. Likewise, all Monument
+majorities won in aregion count as asingle instance of
+Resplendent Devotion gain. In each of these instances, the player gains
+If this player controls atotal of 3 or more Monuments of the just +1 Devotion from Bountiful. So, normally, aplayer can
+same type anywhere on the board, their God figure has base gain up to 2 extra Devotion from Bountiful in each region: 1
+strength 3 instead of 1. for dominating or winning the Battle, and 1 for winning any
+Monument majorities.
+Obelisk Attuned
+At the start of a Battle where this player has at least 1 figure, Worshipful
+they may move any number of their figures from anywhere After each Battle this player participated in (played a Battle
+on the board to empty spaces adjacent to Obelisks they card in), they may sacrifice 2 Followers to gain 1 Devotion.
+control in the Battle region. If multiple players use this power, resolve them in reverse
+Devotion order (starting with the one with the least
+Note: If multiple players have this power, they use it in reverse Devotion). Any Miracle cards played should be resolved first.
+Devotion order, each moving 1 figure at atime until they can tanymore, or wish to stop moving figures.
+Temple Attuned
+Each of this player s Temples in aregion grants them +2
+strength there as long as there is at least 1 of their figures
+adjacent to it. Having more figures adjacent to a Temple
+doesn tincrease this bonus, and figures whose strength
+might be neutralized still count.
+Pyramid Attuned
+When this player performs a Summon Figures action, they
+may summon an additional figure adjacent to each Pyramid
+they control. Players may chain summon by first summoning
+these additional figures and then summoning their regular
+figure from the action adjacent to one of them.
+Ankh - Gods of Egypt
+28
+
+BATTLE CARDS
+Plague of Locusts Cycle of Ma at
+Each player with at least 1 figure in After Battle Resolution, the player
+the region performs ablind bid of reclaims all of their used Battle cards
+Followers to sacrifice. Each player (including Cycle of Ma at), placing
+secretly places any number of their them back in their hand. Playing this
+Follower tokens in their closed fist, card is the only way for aplayer to
+hiding their remaining pool with the retrieve their used Battle cards.
+other hand. Then, all players reveal
+their bid simultaneously. All Followers
+bid in this way are sacrificed and
+returned to the supply.
+All Warriors and Guardians in the
+region are killed, except for those belonging to the player Drought
+who sacrificed the single most Followers. If 2 or more players If the player who revealed this card
+are tied for the highest bid, then nobody sfigures are spared. wins the Battle, their Devotion
+reward for winning is increased by 1
+IMPORTANT: Note that if aplayer loses all their figures in Devotion for each of their figures in athe Battle region, they may still benefit from the effects of Desert (yellow) space in that region.
+Worshipful or having played a Cycle of Ma at or Miracle card,
+though they can no longer gain any Devotion when Monument Note: Since this bonus is part of the
+Majority is determined, nor win the Battle (their strength winning a Battle Devotion reward,
+ignores any bonuses and is considered 0). it does not trigger Bountiful an
+additional time.
+Build Monument
+When this card is resolved, the player
+may sacrifice 3 of their Followers. If Flood
+they do so, they build a Monument As soon as aplayer reveals this card,
+of their choice (Obelisk, Temple, or they gain 1 Follower for each of their
+Pyramid, as long as there are still figures in a Fertile (green) space in
+tokens left in the supply) in any the region. Also, those figures cannot
+empty non-Water space in the Battle be killed during Battle Resolution
+region. The Monument is taken from (they can still die from the Plague of
+the supply and placed on the board, Locusts card).
+attached to one of the player s Ankh
+tokens from their pool. If there sno empty space in the region, no
+Gods of Egypt - Ankh
+Monument tokens in the supply, or no Ankh tokens left in
+the player spool, they can tbuild a Monument.
+Miracle
+Chariots After Battle Resolution, the player
+The player gains +3 strength during gains 1 Devotion for each of their
+the Battle Resolution (if they still figures killed in the course of the
+have any figures left in the region). Battle (including due to a Plague of
+The card has no additional effect. Locusts card).
+Note: If multiple players have played
+this card, they resolve it in reverse
+Devotion order (starting with the one
+with the least Devotion).
+29
+
+THE GODS OF EGYPT
+AMUN OSIRIS
+Mysterious Forms Gateway to the Underworld
+In 1 Battle per Conflict event, the Amun The Osiris player starts with 3 Underworld
+player may announce that they intend tokens next to their God dashboard.
+to play 2 Battle cards. This must be done
+before opponents have committed to their Whenever the Osiris player loses a Battle,
+card choices. The Amun player receives all they can place (if out of the board) or
+the benefits of both cards, adding together relocate (if already on the game board) 1
+any strength bonuses and resolving both Underworld token into any empty noneffects. The player must flip their Amun Water space in the same region where
+token facedown to indicate the ability has the Battle occurred. When relocating,
+been used. Once the Conflict event is over, any figure that was on the space remains
+the token is flipped back up. where it was.
+ANUBIS When the Osiris player performs a Summon Figure action,
+Judge of the Dead they can summon 1 additional figure from their pool into any
+Any time enemy Warriors are killed, the space where an Underworld token is, provided there is no
+Anubis player can trap 1 of them on one of figure there already. The player may chain summon by first
+the available slots on their God dashboard. summoning this additional figure and then summoning their
+During Battle Resolution, the Anubis God regular figure from the action adjacent to it.
+figure has +1 strength per trapped Warrior,
+up to amaximum of +3 strength. Note that Figures belonging to other gods cannot end their movement
+Plague of Locusts and Battle Resolution are in the space where an Underworld token is located and
+separate moments, so Anubis may trap 1 Monuments can tbe built in those spaces.
+Warrior in each of them.
+The space where an Underworld token is located is not
+Aplayer can free their Warriors trapped by Anubis. Each considered either Desert or Fertile.
+trapped Warrior may be summoned instead of a Warrior
+from that player spool by paying 1 Follower to Anubis when If Osiris is forgotten, all Underworld tokens are removed
+summoning afigure. from the game.
+When removing figures from alower-merging or forgotten god, RA
+their Warriors are also removed from Anubis slots. If Anubis is Radiance
+the lower-merging god, any trapped Warriors from the higher- The Ra player starts with 3 Sun tokens on
+merging god returns to their pool. Also, if Anubis is forgotten, their God dashboard.
+any trapped Warriors are returned to their respective pools.
+When the Ra player summons any figure
+ISIS (be it Warrior or Guardian), they can choose
+Protectress to assign a Sun token to that figure, placing
+Each figure belonging to the Isis player that it next to it or on its base. Any figure with aoccupies aspace adjacent to an enemy Sun token is considered Radiant.
+figure is considered Protected. During Battle
+Resolution, if any Protected figure would be The player s Devotion reward for Dominating or winning
+killed, Isis may choose to keep it alive. a Battle in aregion with 1 or more of their Radiant figures
+is increased by 1. Since this bonus is part of the winning
+Protected figures can still be killed by a Battle Devotion reward, it does not trigger Bountiful an
+effects outside Battle Resolution, such as additional time.
+Plague of Locusts.
+If a Radiant figure is killed, the Sun token returns to the Ra
+If an Isis figure would die at the same time as the adjacent dashboard.
+enemy figure, they are still considered Protected.
+Figures in Water spaces that are adjacent to an enemy figure
+are considered Protected in all regions they are participating,
+Ankh - Gods of Egypt even if the enemy figure is not in the region.
+30
+
+THE GUARDIANS OF MANKIND
+CAT-MUMMY MUMMY
+If the Cat-mummy is killed by any effect, ALL players in If killed, the Mummy is immediately re-summoned adjacent
+the game, except its owner, immediately lose 1 Devotion. If to its owner s God. If there are no empty spaces adjacent
+this happens during a Battle Resolution, it'sresolved after to the God, the Mummy can tbe re-summoned and returns
+players gained Devotion from winning or losing the Battle, to the owner spool. This effect is considered asummon,
+but before effects that happen after Battle Resolution. which means it triggers effects that happen when figures
+are summoned (like Radiance).
+SATET
+During a Move Figures action, Satet may end her move in an GIANT SCORPION
+enemy sspace, moving the enemy 1 space. If the enemy can t When summoned or moved (under any circumstances), the
+be moved (because of Water or occupied spaces), Satet is owner must point its claws at 2 spaces. Those spaces must be
+not allowed to move into that space. Satet can tmove into 1 space away from the Scorpion and 1 space away from each
+Water spaces, even if there s afigure there. other. At the start of a Conflict Event (before resolving any
+Battles), destroy all adjacent Monuments the Giant Scorpion
+APEP may be pointing at (note that they must be in the Scorpion's
+Apep may be summoned in any Water space on the board region). The destroyed Monument and any Ankh tokens are
+(there doesn'tneed to be one of the player'sfigures or returned to their respective pools.
+Monuments adjacent to it). It can also be summoned
+normally. Note that, like other figures, Apep can'tmove into ANDROSPHINX
+Water spaces. Enemy figures adjacent to the Androsphinx don tcount
+their strength during Battles. If Androsphinx is adjacent to
+Note: Apep can only count as an extra summon from Pyramid afigure in a Water space, that figure doesn tcount their
+Attuned if it is actually summoned adjacent to one of your strength in any Battle they participate in. Adjacent enemy
+Pyramids, otherwise it counts as your regular summon. Androsphinxes cancel each other sstrength.
+CREDITS
+Game Design: Eric M. Lang Miniatures Photography: Jean-Baptiste Guiton
+Art: Adrian Smith Playtesting:
+Lead Producer: Thiago Aranha Adriano Trotta, Ahmed Khalifa, Ale Veiga, Aleksandra Geron,
+Production: Marcela Fabreti, Vincent Fontaine, Raquel Alessandro Notte, Alexandre Milagres, Alexandre Najjar, Andre
+Gods of Egypt - Ankh
+Fukuda, Guilherme Goulart, Rebecca Ho, Isadora Leite, Albuquerque, Anthony Walker, Beatrice Sgaravatto, Bernardo
+Aaron Lurie, Shafiq Rizwan, and Kenneth Tan Khater, Bogdan Tudose, Bruna Santos, Bruno Pinduca, Caio
+Art Director: Mathieu Harlaut Quinta, Daniel Serafim, Eduardo Vilela, Fábio Cury, Felipe
+Graphic Design: Marc Brouillon, Fabio de Castro, Louise Galeno, Felipe Souza, Fernando Costa, Fernando Mesentier,
+Combal, Max Duarte, and Júlia Ferrari Flávio Oota, Gabriel Dias, Hadrien Ingrassia, Helena Dutt-
+Miniatures Directing: Mike McVey Ross, Ivo Rafael, James Wilkinson, Jeff Fraser, João José Gois,
+Sculpting: David Camarasa, Yannick Hennebo, Michael Jordy Adan, José Martins, Lucas Martini, Luís Siqueira, Luiz
+Jenkins, Aragorn Marks, Patrick Masson, Thierry Masson, Coelho, Marco Aurélio Vieira, Mare Tine, Matheus Almeida,
+Jose Roig, Remy Tremblay, and RN Estudio Murilo Pinho, Norman Ingrassia, Pam Yumi, Pati Brolezzi, Paulo
+Game Board and Card Art: Nicolas Fructus Andrade, Pedro Ferreira, Pedro Youkai, Pierluca Zizzi, Rafael
+Lead Developer: Marco Portugal Baldam, Remo Turchetti, Renan Lushon, Robert Coelho, Rod
+Development: Leo Almeida Mendes, Rodrigo Denicol, Rodrigo Sonnesso, Rodrigo Canaan,
+Rules: Michael Hurley Safuan Tay, and Silvio C Martins
+Proofreading: Jason Koepp Publisher: David Preti
+ 2021 CMON Global Limited, all rights reserved. No part of this product may be reproduced without specific permission. Guillotine Games and the
+Guillotine Games logo are trademarks of Guillotine Press Ltd. Ankh: Gods of Egypt, CMON, and the CMON logo are trademarks of CMON Global Limited.
+Actual components may vary from those shown. Figures and plastic components included are pre-assembled and unpainted. Made in China.
+THIS PRODUCT IS NOT A TOY. NOT INTENDED FOR USE BY PERSONS 13 YEARS OF AGE OR YOUNGER.
+31
+
+RULES SUMMARY
+TURN SEQUENCE EVENTS
+ Players take turns performing 1 or 2 actions per turn. Control Monument:
+Gain control of 1 neutral Monument you have
+ Choose your first action, advance its Action marker, afigure adjacent to. If there are no neutral
+resolve the action. Monuments on the board, gain control of an
+Event triggered: Advance the Event marker, resolve the opponent sadjacent Monument instead.
+event, end your turn.
+No event triggered: Perform asecond action. Camel Caravan:
+Place up to 6 Camels to divide aregion into 2
+ Choose your second action from aline lower than the new regions at least 6 spaces in size. Place the
+first action , advance its Action marker, resolve the next Conflict Order token in one of the new
+action. regions. Then, may swap the token from one
+Event triggered: Advance the Event marker, resolve the of the two new regions with any other token.
+event, end your turn.
+No event triggered: End your turn. Conflict:
+The player who triggered the event takes the
+Note: You must advance asecond marker if possible, even if Battle Tiebreaker token. Then, check each
+you can tor don twant to perform asecond action. region in order:
+ Domination (One Player): Gain 1 Devotion for each
+ACTIONS Monument majority you have. Then, gain 1 Devotion for
+dominating the region.
+Move Figures: Battle (Multiple Players): Disregard players, figures,
+Move each of your figures up to 3 spaces. and Monuments that are not in the region.
+1. Select and Reveal Cards: All players choose and
+reveal a Battle card.
+2. Build Monument: In reverse Devotion order,
+Summon Figure: resolve any Build Monument cards that were
+Place 1 figure from your pool on the board adjacent played.
+to one of your figures or controlled Monuments. 3. Resolve Plague: Resolve each Plague of Locusts
+card that was played.
+4. Monument Majority: In reverse Devotion order,
+Gain Followers : each player gains 1 Devotion for each Monument
+Gain 1 Follower for each Monument (yours or Majority they have.
+neutral) that you have any figures adjacent to. 5. Battle Resolution: The player with the most
+strength wins the Battle, gains 1 Devotion, and kills
+all enemy figures. In case of atie, all players lose
+Unlock Ankh Power: and have their figures killed. The Battle Tiebreaker
+Sacrifice Followers equal to the level of the next Ankh token may be used once per Conflict to win atie.
+power you can unlock. Gain control of a Guardian (3+ Player Game) After Third Conflict Event: Merge the
+figure of the same level if its symbol is revealed. two last gods on the Devotion track.
+ After Fourth Conflict Event: Eliminate any gods in the
+red Devotion section.
+Important reminders: VICTORY
+GODS CAN NEVER BE KILLED Reach the top space of the Devotion track.
+FIGURES AND MONUMENTS IN DIFFERENT Only god in play after fourth Conflict event.
+REGIONS ARE NOT ADJACENT TO EACH OTHER Highest Devotion after fifth Conflict event.

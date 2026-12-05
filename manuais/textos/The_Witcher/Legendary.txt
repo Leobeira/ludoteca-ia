@@ -1,16 +1,376 @@
-The Witcher: Old World – Legendary Hunt Dear friend, I hope this letter reaches you in good health... Are you  still having boils? The witch doctor lady that I recom - mended in the last letter has undoubtedly seen worse  t hings before, her lousy husband’s face at the top of  that list. How much this man has made my blood boil is  a topic for a completely different occasion. I believe that  I will be able to tell you this over a pint of harder liquor. Meanwhile, I need to share some disturbing information  with you. As I travel through the northern lands, I hear  more and more often about grime, the very thought  of which makes the hair curl on the back of my neck.  Being on the trail for years, I have seen a lot - ghouls,  drowners, and once I even had the chance to encounter  an ekimmara! However, what I am writing about today  seems to be much worse. The monsters that many believed were only legends  - fairytales - designed to frighten naughty children,  turned out to be real... Terrifyingly real! Almost every  day, I hear rumors of more travelers who have stumbled  upon one of these mighty beasts. Yesterday, I received information that forced me to  reach to you, my friend. These legendary beasts are  getting bolder. They recently crushed the cities of Poviss  and Kovir to dust; the local population lost their homes,  and was forced to flee to Kaedwen. However, it is only  a matter of time until it is no longer safe there as well. Fortunately, I also heard that the witchers already know  everything. They will have to abandon vampire and  necrophage assignments for a while to deal with these -  more pressing - matters. The lesser evils can wait. The world will not be at peace until the witchers deal  with this issue. I sincerely believe they can do it; how - ever, if something happened to me, I also send you the  k ey to a bank locker, in an envelope. There you will find  further instructions. Hopefully, you won’t have to use them. May Melitele  protect you. Sincerely devoted,   Benno Collected works by Benno Kobart, supplement, selection  of letters 
+The Witcher: Old World Legendary Hunt
+Dear friend,
+Ihope this letter reaches you in good health... Are you Yesterday, Ireceived information that forced me to
+still having boils? The witch doctor lady that Irecom - reach to you, my friend. These legendary beasts are
+mended in the last letter has undoubtedly seen worse getting bolder. They recently crushed the cities of Poviss
+things before, her lousy husband sface at the top of and Kovir to dust; the local population lost their homes,
+that list. How much this man has made my blood boil is and was forced to flee to Kaedwen. However, it is only
+atopic for acompletely different occasion. Ibelieve that amatter of time until it is no longer safe there as well.
+Iwill be able to tell you this over apint of harder liquor.
+Fortunately, Ialso heard that the witchers already know
+Meanwhile, Ineed to share some disturbing information everything. They will have to abandon vampire and
+with you. As Itravel through the northern lands, Ihear necrophage assignments for awhile to deal with these -
+more and more often about grime, the very thought more pressing - matters. The lesser evils can wait.
+of which makes the hair curl on the back of my neck.
+Being on the trail for years, Ihave seen alot - ghouls, The world will not be at peace until the witchers deal
+drowners, and once Ieven had the chance to encounter with this issue. Isincerely believe they can do it; how -
+an ekimmara! However, what Iam writing about today ever, if something happened to me, Ialso send you the
+seems to be much worse. key to abank locker, in an envelope. There you will find
+further instructions.
+The monsters that many believed were only legends
+- fairytales - designed to frighten naughty children, Hopefully, you won thave to use them. May Melitele
+turned out to be real... Terrifyingly real! Almost every protect you.
+day, Ihear rumors of more travelers who have stumbled Sincerely devoted,
+upon one of these mighty beasts. Benno
+Collected works by Benno Kobart, supplement, selection
+of letters
 
-0+ 0 0 1 2 3 2 -1 1 2-5 -1 The Player takes 5 Damage. The Monster performs its   1st Special Attack . 12345 11234 0 17 The Monster performs its   3rd Special Attack . The Player discards 3 cards  from  their deck  (empty deck: from   their hand). 12345 22344 2 18 gaunter o’dimm Gaunter O’Dimm, Master Mirror, Man of Glass. A creature known    by many names, but all just as terrifying. He spreads an aura of dark  magic around him, and where he appears, people begin to disappear.  Children in the streets sing songs in which they call him the devil  incarnate -they don’t even know how close to the truth they are... ice giant It was said to have emerged from a snowstorm - that it came with  a blizzard - bloodcurdling even the bravest townspeople. Those who  managed to escape spoke of the frost-covered club, the armor bristling  with sharp icicles, and the breath that turned into ice. They probably  exaggerated, but there is a grain of truth in every story. unseen elder The only thing that higher vampires fear are the unseen elders - the  oldest and most powerful representatives of this species, those who act  as the leaders of their race. They usually stay aloof, avoiding the outside  world. That is why the first rumors about the activity of the unseen elder  caught the attention of the witchers. The monster hunters know they  probably won’t be able to kill this creature. There is hope that at least  it will be chased away... golem Recently, there is more and more talk of a magical being traversing  the Continent. Fire and destruction go with it. Created from magic and  combined elements, the golem is fearful. Some say it carries out the  orders of a mighty magician. Others - that it is out of control. Everyone  agrees on one thing - only witchers can put an end to the danger. cyclops Wearing clothes, and being able to use makeshift weapons, is not  enough to consider a cyclops human. He’s a monster - a witless ogre.  However, it does not have to be intelligent to pose mortal danger.  Unrestrained aggression and powerful arms, which are capable    of uprooting a tree, are enough for that. toad Ratcatchers report disturbing footprints in city sewers, and suspicious  slime began to appear on the walls. Those who stayed in its vicinity for  too long soon suffered from severe diseases. Some have mentioned  the strange and enormous shape seen in the dark at the corner of the  corridors. No human has dared come closer. When earthquakes and landslides began occuring in the cities,   the witchers were finally called. frightener ‘The frightener...’  - even the wizard cannot hide their fear. His voice  trembles.  -’This is one of the nasties things magic has ever made.    A killing machine - a creature almost fearless. Do not ask me to take  care of this, only a madman would attempt to kill a frightener.  Give it to the witchers.’ 2 7 Legendary Monster Miniatures 20 Special Fight Cards 12 Legendary Monster  Movement Cards 7 Large Legendary Monster Cards 1 Large Help Card 24 Destruction Tokens components 
+components
+7 Legendary Monster Miniatures 24 Destruction Tokens
+0
+0 The Player discards 3 cards
+their deck 0 The Player takes 5 Damage. their hand). (empty deck: from from 2
+1 17
+2-5 -1 18
+1 2 -1 2 The Monster performs its . The Monster performs its 3rd Special Attack
+0+ 1st Special Attack . 12345 12345
+11234 22344
+3
+1 Large Help Card 20 Special Fight Cards 12 Legendary Monster
+Movement Cards
+toad frightener unseen elder
+Ratcatchers report disturbing footprints in city sewers, and suspicious The frightener... - even the wizard cannot hide their fear. His voice slime began to appear on the walls. Those who stayed in its vicinity for trembles. - This is one of the nasties things magic has ever made.
+too long soon suffered from severe diseases. Some have mentioned Akilling machine - acreature almost fearless. Do not ask me to take the strange and enormous shape seen in the dark at the corner of the care of this, only amadman would attempt to kill afrightener. caught the attention of the witchers. The monster hunters know they world. That is why the first rumors about the activity of the unseen elder as the leaders of their race. They usually stay aloof, avoiding the outside
+oldest and most powerful representatives of this species, those who act The only thing that higher vampires fear are the unseen elders - the
+cyclops corridors. No human has dared come closer. Give it to the witchers. When earthquakes and landslides began occuring in the cities, probably won tbe able to kill this creature. There is hope that at least
+the witchers were finally called. it will be chased away...
+It was said to have emerged from asnowstorm - that it came with ice giant
+managed to escape spoke of the frost-covered club, the armor bristling ablizzard - bloodcurdling even the bravest townspeople. Those who
+Wearing clothes, and being able to use makeshift weapons, is not with sharp icicles, and the breath that turned into ice. They probably enough to consider acyclops human. He s amonster - awitless ogre. exaggerated, but there is agrain of truth in every story.
+However, it does not have to be intelligent to pose mortal danger.
+golem Unrestrained aggression and powerful arms, which are capable by many names, but all just as terrifying. He spreads an aura of dark
+Gaunter O Dimm, Master Mirror, Man of Glass. Acreature known gaunter o dimm
+of uprooting atree, are enough for that. Children in the streets sing songs in which they call him the devil magic around him, and where he appears, people begin to disappear.
+incarnate -they don teven know how close to the truth they are...
+Recently, there is more and more talk of amagical being traversing the Continent. Fire and destruction go with it. Created from magic and 7 Large Legendary Monster Cards
+combined elements, the golem is fearful. Some say it carries out the orders of amighty magician. Others - that it is out of control. Everyone
+agrees on one thing - only witchers can put an end to the danger.
+2
 
-14 frightener During the entire Fight:  the Player may only use up to  3 different types of cards  in each Fight Turn. Each Turn,  the 3 types may be different. knockdown The Player takes Damage  equal to the number of  Potions and Bombs  they possess, multiplied  by 2 (minimum 1 Damage). keeping at bay The Player takes 3 Damage.  The next Player’s Combo  deals 2 Damage less. sharp ticks The Player discards all  Dodge (green) cards  from their hand. If they are  unable to discard at least 1,  they take 2 Damage. Crushing Strength The Player takes 3 Damage  and discards 1 Dodge  (green) card from their  hand. If they are unable  to do so, they take  7 Damage instead. 0+ 0 0 1 2 3 2 -1 1 2-5 -1 0+ 0 0 1 2 3 2 -1 1 2-5 -1 3 First, setup the base game as normal.  After, proceed  to setup the Legendary Hunt as follows: 1.     A large help card   1  is placed near the Trophy track:    The first time you use the expansion, use the  “A”  side of the card. 2    Side “A” is the basic version of the expansion; but  if you decide you would prefer a  longer game , use  the  “B” side. 2.   Players choose (or randomly determine) a Legendary  Monster to use:    Place its  large card   3  near the Main Board.    Its  miniature   4  is placed on the  Location   5 shown on the large card.    The remaining Legendary Monster cards and min - iatures are returned to the box. 3.   Shuffle the  Special Fight cards   6  and place it near  the large Monster card. (These cards are only used  when fighting the Legendary Monster.) 4.   The Pla yer sitting to the right of the starting Player  (called the last Player in this rulebook) shuffles the  12 Legendary Monster Movement cards   7  togeth - er and places it as a face-down deck near themself.  (See Legendary Monster Movement below for what  to do with these cards.) 5.   Al l  Destruction tokens   8  are shuffled face-down  and kept near the Main Board. 1 2 3 6 8 7 4 14 frightener During the entire Fight:  the Player may only use up to  3 different types of cards  in each Fight Turn. Each Turn,  the 3 types may be different. knockdown The Player takes Damage  equal to the number of  Potions and Bombs  they possess, multiplied  by 2 (minimum 1 Damage). keeping at bay The Player takes 3 Damage.  The next Player’s Combo  deals 2 Damage less. sharp ticks The Player discards all  Dodge (green) cards  from their hand. If they are  unable to discard at least 1,  they take 2 Damage. Crushing Strength The Player takes 3 Damage  and discards 1 Dodge  (green) card from their  hand. If they are unable  to do so, they take  7 Damage instead. 5 game setup 
+game setup
+ Its miniature 4 is placed on the Location 5
+shown on the large card.
+First, setup the base game as normal. After, proceed The remaining Legendary Monster cards and min -
+to setup the Legendary Hunt as follows: iatures are returned to the box.
+1. Alarge help card 1 is placed near the Trophy track: 3. Shuffle the Special Fight cards 6 and place it near
+the large Monster card. (These cards are only used
+ The first time you use the expansion, use the A when fighting the Legendary Monster.)
+side of the card. 2
+4. The Pla yer sitting to the right of the starting Player
+ Side A is the basic version of the expansion; but (called the last Player in this rulebook) shuffles the
+if you decide you would prefer alonger game , use 12 Legendary Monster Movement cards 7 togeth -
+the B side. er and places it as aface-down deck near themself.
+2. Players choose (or randomly determine) a Legendary (See Legendary Monster Movement below for what
+Monster to use: to do with these cards.)
+ Place its large card 3 near the Main Board. 5. Al l Destruction tokens 8 are shuffled face-down
+and kept near the Main Board.
+8
+3
+6
+14 knockdown 14 knockdown The Player takes Damage The Player takes Damage equal to the number of
+5 by 2 (minimum 1 Damage). they possess, multiplied
+equal to the number of Potions and Bombs
+by 2 (minimum 1 Damage). they possess, multiplied
+Potions and Bombs
+keeping at bay
+The Player takes 3 Damage. The next Player s Combo keeping at bay deals 2 Damage less. The Player takes 3 Damage.
+The next Player s Combo deals 2 Damage less.
+sharp ticks
+from their hand. If they are The Player discards all unable to discard at least 1, Dodge (green) cards sharp ticks they take 2 Damage. The Player discards all
+Crushing Strength unable to discard at least 1, from their hand. If they are Dodge (green) cards
+the Player may only use up to During the entire Fight:
+frightener The Player takes 3 Damage they take 2 Damage.
+in each Fight Turn. Each Turn, 3 different types of cards
+During the entire Fight: frightener hand. If they are unable
+and discards 1 Dodge
+the 3 types may be different. (green) card from their 7 Damage instead. to do so, they take Crushing Strength
+the Player may only use up to
+in each Fight Turn. Each Turn, 3 different types of cards
+The Player takes 3 Damage
+(green) card from their and discards 1 Dodge
+the 3 types may be different. hand. If they are unable 7 Damage instead. to do so, they take
+1
+7 2
+0 4
+0
+0
+2-5 -1
+1
+1 2 -1 0
+0+ 2
+3
+1
+2-5 -1
+1 2 -1
+2
+0+
+3
+3
 
-4 While playing with the Legendary Hunt Expansion, the  overall gameplay remains the same with some changes  explained in this rulebook. The biggest change is the  win condition; now, to win the game, the Player needs  to kill a Legendary Monster. The first Player to do so  immediately wins the game. LEGENDARY MONSTER The Legendary Monster is present on the board from  the beginning of the game. Players may freely move onto and out of the Location  occupied by the Legendary Monster. Players are not  affected when the Legendary Monster moves into (or  through) their Location. Players may not use the Location Action of the Location  occupied by the Legendary Monster. To remember it,  place the Legendary Monster miniature on that Location  Action. LEGENDARY MONSTER MOVEMENT After the last Player takes their Turn, they reveal the top  card of the Movement deck to determine how the Leg - endary Monster moves. (This essentially occurs at the  end of the Round, after each Player has taken a Turn.)  Each Movement card has three pieces of information: Players execute all the Movements shown on the card  one by one:  1.   For each Movement, the Legendary Monster is  moved onto the neighboring Location that is clos - est to the main Location. The Legendary Monster  cannot be moved onto Destruction tokens during  Legendary Monster Movement!  2.   If there are 2 equally close Locations, the last Player  chooses which of the two Locations (without a De - struction token) the Monster moves onto. 3.   If the Legendary Monster is occupying the main Lo - cation on the card, it moves toward the secondary  Location, following steps 1 and 2. 4.   If all of the closest Locations each contain a Destruc - tion token, the last Player chooses any neighboring  Location (without a Destruction token) to move it to. 5.   If all neighboring Locations contain a Destruction  token, this Movement, and all consecutive Move - ments this Turn are ignored. A 2-Player Game Example 1.   The Pl ayer draws a Legendary Monster Movement  card. It’s a 2-Player game so the Legendary Monster  performs 2 Movements. 2.   The  Legendary Monster is occupying the main Lo - cation, so the last Player chooses the neighboring  Location closest to the secondary Location (18) and  moves the Legendary Monster to it.  3.   The last Player places 1 face-down Desctuction    token on Location the Legendary Monster moved  from. 4.   According to the Legendary Monster Movement  card, the Legendary Monster moves twice during  this Turn. The last Player repeats 2nd and 3rd steps,  moving the Legendary Monster to the next closest  Location (11). 12345 22344 2 18 The main Location,  depicted with a large  Location number. The secondary Location,  depicted with a small  Location number. The number of  Movements, depending  on the number of  Players in the game. gameplay 
+The main Location,
+gameplay 2 depicted with alarge
+Location number.
+The secondary Location,
+While playing with the Legendary Hunt Expansion, the 18 depicted with asmall
+overall gameplay remains the same with some changes Location number.
+explained in this rulebook. The biggest change is the
+win condition; now, to win the game, the Player needs
+to kill a Legendary Monster. The first Player to do so
+immediately wins the game. The number of
+12345 Movements, depending
+22344 on the number of
+LEGENDARY MONSTER Players in the game.
+1. For each Movement, the Legendary Monster is
+The Legendary Monster is present on the board from moved onto the neighboring Location that is clos -
+the beginning of the game. est to the main Location. The Legendary Monster
+cannot be moved onto Destruction tokens during
+Players may freely move onto and out of the Location Legendary Monster Movement!
+occupied by the Legendary Monster. Players are not
+affected when the Legendary Monster moves into (or 2. If there are 2 equally close Locations, the last Player
+through) their Location. chooses which of the two Locations (without a De -
+struction token) the Monster moves onto.
+3. If the Legendary Monster is occupying the main Lo -
+cation on the card, it moves toward the secondary
+Location, following steps 1 and 2.
+4. If all of the closest Locations each contain a Destruc -
+tion token, the last Player chooses any neighboring
+Location (without a Destruction token) to move it to.
+5. If all neighboring Locations contain a Destruction
+token, this Movement, and all consecutive Move -
+ments this Turn are ignored.
+Players may not use the Location Action of the Location A 2-Player Game Example
+occupied by the Legendary Monster. To remember it,
+place the Legendary Monster miniature on that Location 1. The Pl ayer draws a Legendary Monster Movement
+Action. card. It s a 2-Player game so the Legendary Monster
+performs 2 Movements.
+LEGENDARY MONSTER MOVEMENT 2. The Legendary Monster is occupying the main Lo -
+cation, so the last Player chooses the neighboring
+Location closest to the secondary Location (18) and
+moves the Legendary Monster to it.
+After the last Player takes their Turn, they reveal the top
+card of the Movement deck to determine how the Leg - 3. The last Player places 1 face-down Desctuction
+endary Monster moves. (This essentially occurs at the token on Location the Legendary Monster moved
+end of the Round, after each Player has taken a Turn.) from.
+Each Movement card has three pieces of information:
+4. According to the Legendary Monster Movement
+Players execute all the Movements shown on the card card, the Legendary Monster moves twice during
+one by one: this Turn. The last Player repeats 2nd and 3rd steps,
+moving the Legendary Monster to the next closest
+Location (11).
+4
 
-12345 22344 2 18 5 DRIVING THE LEGENDARY  MONSTER AWAY After performing at least one Movement in your Turn,  you may decide to drive the Legendary Monster away.  To do it, you must share the same Location with the  Legendary Monster, then perform the following steps  (in order) on your Turn: 1.   Disc ard any 1 card from your hand. 2.   Dra w and reveal the top Legendary Monster Move - ment card from the Movement deck. Perform only  1 Movement toward the main Location depicted on  the card. If the Monster is occupying the main Lo - cation, perform 1 Movement toward the secondary  Location. (Follow the normal Movement rules, dis - card it as normal, and place a face-down Destruction  token as normal). 3.   (Optional)  Immediately perform the Location Action  for your current Location. GAINING DESTRUCTION TOKENS If a Player ends Phase I of their Turn on a Location with  a Destruction token (before proceeding to Phase II)  they draw and reveal that Destruction token. They gain  the depicted bonus immediately, then they place the  token face down near their Player Board.  Destruction token bonuses:   Draw 2 Potions. Draw 1 Potion and during Phase III,  draw 1 additional card. Gain 2 Gold 0+ 0 0 1 2 3 2 -1 1 2-5 -1 0+ 0 0 1 2 3 2 -1 1 2-5 -1 Legendary Hunt   Movement Clarifications    Closest Location: a Location along a path  that would require the least number of  movement spaces to reach the marked  Location.     Each time the Legendary Monster leaves  a Location, place 1 face-down Destruction  token on the Location that the Monster just  left. Place it on the Location art, so the Lo - cation Action is still visible and available.    Multiple Destruction tokens may be placed  during the same Turn.    After completing the top-most Movement  shown on the card, the last Player performs  the next movement (if any), and so on.    If the deck of the Movement cards ever  runs out, shuffle its discard pile to create  a new deck. 
+Legendary Hunt
+Movement Clarifications
+ Closest Location: a Location along apath
+that would require the least number of
+movement spaces to reach the marked
+Location.
+ Each time the Legendary Monster leaves
+a Location, place 1 face-down Destruction
+token on the Location that the Monster just
+left. Place it on the Location art, so the Lo -
+cation Action is still visible and available.
+2 Multiple Destruction tokens may be placed
+during the same Turn.
+18 After completing the top-most Movement
+shown on the card, the last Player performs
+the next movement (if any), and so on.
+ If the deck of the Movement cards ever
+12345 runs out, shuffle its discard pile to create
+22344 anew deck.
+DRIVING THE LEGENDARY
+MONSTER AWAY GAINING DESTRUCTION TOKENS
+After performing at least one Movement in your Turn, If a Player ends Phase Iof their Turn on a Location with
+you may decide to drive the Legendary Monster away. a Destruction token (before proceeding to Phase II)
+To do it, you must share the same Location with the they draw and reveal that Destruction token. They gain
+Legendary Monster, then perform the following steps the depicted bonus immediately, then they place the
+(in order) on your Turn: token face down near their Player Board.
+0
+0
+0
+1. Disc ard any 1 card from your hand.
+0
+2. Dra wand reveal the top Legendary Monster Move - Destruction token bonuses:
+ment card from the Movement deck. Perform only 1
+1 Movement toward the main Location depicted on 2-5 Draw 2 Potions. -1
+the card. If the Monster is occupying the main Lo 1 -
+cation, perform 1 Movement toward the secondary
+2-5 -1 1 2 -1
+Location. (Follow the normal Movement rules, dis - Draw 1 Potion and during Phase III, 2
+card it as normal, and place aface-down Destruction draw 1 additional card. 0+
+1 2 -1
+token as normal). 2
+3. (Optional) Immediately perform the Location Action 0+ 3
+for your current Location. Gain 2 Gold
+3
+5
 
-6 . Gain 1 Gold and during Phase III, draw  1 additional card. Lower your Shield level by 1 and during  Phase III, draw 2 additional cards. Gain a 0-cost card (following the stan - dard rules); and, during Phase III, draw  1 less card. Gain 1 level of a Specific Attribute, (e.g.  Combat) shown on the token (if level - ing-up, do not draw cards); and, during  Phase III, draw 1 less card. Lower your Shield level to 0 and  gain 1 level of any Attribute  (if leveling-up, do not draw cards). After resolving a Destruction token, the Player completes  Phases II and III of their Turn as normal. FIGHTING THE LEGENDARY  MONSTER Players may decide to attack the Legendary Monster  just like any other Monster. If you have 1 or more face-down Destruction tokens,  you take the first Fight Turn. Otherwise, the Legendary  Monster takes the first Fight Turn. The Player controlling the Legendary Monster shuffles  all 20 Special Fight cards into a deck. Then, they put  away a number of cards equal to the number of Destruc - tion tokens that the attacking Player has.  The remaining cards are the Legendary Monster’s Life  Pool. The attacking Player keeps their Destruction tokens. The Legendary Monster has a Special Fight Ability that  is used during the Fight. The Legendary Monster has stronger attacks, as well  as 4 Special Attacks that may appear during the Fight.  If the chosen attack type (Charge or Bite) has a Special  Attack shown on it, then the Player reads the attack  description on the large Monster card. Legendary Monster Protection The Legendary Monster has a level of Monster Protec - tion that depends on the Player’s position on the Trophy  Track. It is shown on the large help card. For the  a  side, the level of Monster Protection is  3   /   2   /   1   /   0. F or the  b  side, it is 4   /   3   /   2   /   1   /   0. 8 golem During the entire Fight:   the Player may not deal  more than 5 Damage during  one Fight Turn. Crushing Strength The Player discards  1 Offensive Sign (purple)  card from their hand.  If they are unable to do so,  they take 4 Damage. Crushing the Armor The Player takes 3 Damage.  The Player may not play  any Defensive Sign (yellow)  cards during their next  Fight Turn. elemental power The Player takes 3 Damage.  The Player may not play  any Offensive Sign (purple)  cards during their next  Fight Turn. Unstoppable Attack The Player takes 2 Damage  and discards 1 Defensive  Sign (yellow) card from  their hand. If the Player   is unable to do so,  they take 6 Damage. The Monster Performs its   3rd Special Attack . The Player takes 5 Damage. 3 4 1 2 0+ 0 2 -1 1 2-5 -1 0+ 0 0 1 2 3 2 -1 1 2-5 -1 b a 
+. The Legendary Monster has a Special Fight Ability that
+Gain 1 Gold and during Phase III, draw is used during the Fight.
+1 additional card.
+Lower your Shield level by 1 and during The Legendary Monster has stronger attacks, as well
+Phase III, draw 2 additional cards. as 4 Special Attacks that may appear during the Fight.
+If the chosen attack type (Charge or Bite) has a Special
+Attack shown on it, then the Player reads the attack
+description on the large Monster card.
+Gain a 0-cost card (following the stan -
+dard rules); and, during Phase III, draw
+1 less card. Crushing Strength
+8
+1 Offensive Sign (purple) The Player discards
+If they are unable to do so, card from their hand. they take 4 Damage.
+Gain 1 level of a Specific Attribute, (e.g. Crushing the Armor
+The Player takes 3 Damage.
+Combat) shown on the token (if level - any Defensive Sign (yellow) The Player may not play
+ing-up, do not draw cards); and, during cards during their next Fight Turn.
+Phase III, draw 1 less card. The Monster Performs its . 3rd Special Attack elemental power
+The Player takes 3 Damage.
+any Offensive Sign (purple) The Player may not play cards during their next
+Fight Turn.
+Lower your Shield level to 0 and
+Unstoppable Attack
+gain 1 level of any Attribute
+golem The Player takes 2 Damage
+(if leveling-up, do not draw cards). and discards 1 Defensive
+more than 5 Damage during the Player may not deal
+During the entire Fight:
+The Player takes 5 Damage. their hand. If the Player
+Sign (yellow) card from
+they take 6 Damage. is unable to do so, one Fight Turn.
+After resolving a Destruction token, the Player completes
+Phases II and III of their Turn as normal.
+Legendary Monster Protection
+FIGHTING THE LEGENDARY
+The Legendary Monster has alevel of Monster Protec -
+MONSTER tion that depends on the Player sposition on the Trophy
+Track. It is shown on the large help card.
+Players may decide to attack the Legendary Monster For the aside, the level of Monster Protection is
+just like any other Monster. 3 / 2 / 1 / 0.
+If you have 1 or more face-down Destruction tokens, For the bside, it is 4 / 3 / 2 / 1 / 0.
+you take the first Fight Turn. Otherwise, the Legendary
+Monster takes the first Fight Turn. a b
+0 0
+The Player controlling the Legendary Monster shuffles
+all 20 Special Fight cards into adeck. Then, they put 0 1
+away anumber of cards equal to the number of Destruc -
+tion tokens that the attacking Player has. 1 2-5
+2-5 -1
+2
+-1
+The remaining cards are the Legendary Monster s Life 1 2 -1 1 2 -1
+2
+Pool. 0+
+3
+0+
+The attacking Player keeps their Destruction tokens. 3 4
+6
 
-7 The goal of the game is to hunt down the Legendary  Monster before it brings too much destruction to the  Continent. While playing with the Legendary Hunt expansion, the  overall solo gameplay remains the same as the standard  solo mode with some changes explained below. SETUP The setup follows the rules explained above with few  differences: Place 3 Monsters in the pool - a Level I Monster, a Level  II Monster, and a Level III Monster. Use the Solo help card that is part of the basic game  components.  The Player decides whether they use the “A” or “B” side  of the large help card. Create a pool of a face-down Legendary Monster Move - ment cards and put the remaining ones (without looking  at them) in the game box. The size of the pool depends  on the difficulty level you choose: GAMEPLAY The gameplay follows the rules explained above with  few differences:    If the Legendary Monster is unable to perform the  Movement, the Player draws 1 Legendary Mon - ster Movement card and places it on the top of the  Legendary Monster Movement cards discard pile.  They do not place the Destruction token on the  Game Board.    If the Player kills a Monster and gains the Trophy,  they do not replace it with another Monster. If they  drive the Monster away, they replace it with a new  Monster of the same level as the driven away Mon - ster.    If the Player drives the Legendary Monster away,  they do not draw a Legendary Monster Movement  card. Instead, they choose any connected Location  (without a Destruction token).    The Legendary Monster’s Life Pool is decsreaded  by 1 card per each 2 Destructions tokens the Player  possess (rounded down). The Player wins the game if they manage to kill the  Legendary Monster.  The Player loses the game if, at any point during the  game, they need to draw a Legendary Monster Move - ment card and the deck is empty. Easy Normal Hard 9 8 7 The Monster Protection level shows by how much Dam - age the Player’s attack is lowered during each Player’s  Fight Turn. It affects all Damage dealt to the Monster  (i.e. by Special Abilities, Potions, Combo, etc.). For example: (Playing on the “A” side) The Player has  1 Trophy, so the Monster has 2 Monster Protection. In  the Player’s Fight Turn, the Player uses their Specialty  that deals 1 Damage and it is cancelled by the Monster  Protection. Then, the Player plays a Combo that deals  3 Damage – the 1 remaining Monster Protection lowers  it by 1, so the Monster is actually dealt 2 Damage. In the Player’s next Fight Turn, the Monster Protection  goes back to 2. Fight Outcome If the Player kills the Legendary Monster, they win the  game. If the Player fails to kill the Legendary Monster, the Player  is defeated and draws 1 Destruction token from the pool,  gains its immediate bonus, and places it face down near  their Player Board. 0+ 0 0 1 2 3 2 -1 1 2-5 -1 solo mode 
+0
+The Monster Protection level shows by how much Dam - Fight Outcome
+age the Player sattack is lowered during each Player s 0
+Fight Turn. It affects all Damage dealt to the Monster If the Player kills the Legendary Monster, they win the
+(i.e. by Special Abilities, Potions, Combo, etc.). game.
+For example: (Playing on the A side) The Player has If the Player fails to kill the Legendary Monster, the Player 1
+1 Trophy, so the Monster has 2 Monster Protection. In is defeated and draws 1 Destruction token from the pool, 2-5 -1
+the Player s Fight Turn, the Player uses their Specialty gains its immediate bonus, and places it face down near
+that deals 1 Damage and it is cancelled by the Monster their Player Board. 1 2 -1
+Protection. Then, the Player plays a Combo that deals 2
+3 Damage the 1 remaining Monster Protection lowers 0+
+it by 1, so the Monster is actually dealt 2 Damage.
+In the Player snext Fight Turn, the Monster Protection
+3
+goes back to 2.
+solo mode
+The goal of the game is to hunt down the Legendary GAMEPLAY
+Monster before it brings too much destruction to the
+Continent.
+While playing with the Legendary Hunt expansion, the The gameplay follows the rules explained above with
+overall solo gameplay remains the same as the standard few differences:
+solo mode with some changes explained below.
+ If the Legendary Monster is unable to perform the
+Movement, the Player draws 1 Legendary Mon -
+SETUP ster Movement card and places it on the top of the
+Legendary Monster Movement cards discard pile.
+They do not place the Destruction token on the
+The setup follows the rules explained above with few Game Board.
+differences:
+ If the Player kills a Monster and gains the Trophy,
+Place 3 Monsters in the pool - a Level I Monster, a Level they do not replace it with another Monster. If they
+II Monster, and a Level III Monster. drive the Monster away, they replace it with anew
+Use the Solo help card that is part of the basic game Monster of the same level as the driven away Mon -
+components. ster.
+The Player decides whether they use the A or B side If the Player drives the Legendary Monster away,
+of the large help card. they do not draw a Legendary Monster Movement
+card. Instead, they choose any connected Location
+Create apool of aface-down Legendary Monster Move - (without a Destruction token).
+ment cards and put the remaining ones (without looking
+at them) in the game box. The size of the pool depends The Legendary Monster s Life Pool is decsreaded
+on the difficulty level you choose: by 1 card per each 2 Destructions tokens the Player
+possess (rounded down).
+Easy Normal Hard The Player wins the game if they manage to kill the
+Legendary Monster.
+9 8 7
+The Player loses the game if, at any point during the
+game, they need to draw a Legendary Monster Move -
+ment card and the deck is empty.
+7
 
-8 LEGENDARY HUNT    AND OTHER EXPANSIONS The Legendary Hunt may be combined with some  other Expansions. During the first game with this  Expansion, we suggest not to use any other Expan - sion. When Players are familiar with this Expansion,  they may use the Legendary Hunt Expansion with:    Mages Expansion    Monster Trail Expansion    Adventure Pack Expansion    Skellige Expansion If combining the Legendary Hunt and Skellige  Expansions: place the large help card nearby the  Game Board, below the Trophy Track. When a Player  fights the Legendary Monster, remember to check  the Legendary Monster’s Protection according to  the Player’s position on the Trophy Track. Game Design and Project Oversight Łukasz Woźniak Story Barnaba Drukała Translation Aleksander Janus Marketing Łukasz Simiński, Paweł Podgrudny Art Direction Dawid Bartłomiejczyk Graphic Design Dawid Bartłomiejczyk, Michał Długaj Miniature Design Tomasz Kalisz, Robert Kurek Map Art Damien Mammoliti Rulebook Jonathan Bobal, Katarzyna Fiebiger,  Łukasz Kempiński Game Developers Łukasz Szopka, Michał Gryń Lead Playtesters Łukasz Szopka, Michał Sprysak,  Przemysław Ciemniejewski,    Ola Woźniak, Michał Gryń,  Pamper Playtesting Group Marketing Video Tomasz Bar / Hexy Studio,  Maciej   Klimczak, Jan Szostakowski,  Liwia Klupś Game Development and Project  Oversight Rafał Jaki Story Editors Marcin Blacha, Tomasz Matera Copy Editors Marcin Łukaszewski, Robert  Malinowski, Ryan Bowd, Łukasz Gręda Cover Art Valeriy Vegera Logo Design Irina Moraru Miniature Design and Art Direction Paweł Maleńczuk, Dawid Kowal Graphic Design and Art Direction Przemysław Juszczyk Marketing Video Jacek Krogulski, Marcin Bawolski,  Grzegorz Michalak, Adam Dudek Video Producers Michał Krzemiński,  Magdalena   Darda-Ledzion Script and Voice Borys Pugacz-Muraszkiewicz Social Media and PR Marcin Momot, Radek Grabowski,  Alicja   Kozera Legal Kinga Palińska Illustrations Adrian Smith, Ala Kapustka,  Anna   Podedworna, Bartłomiej   Gaweł,  Bogna Gawrońska, Bryan   Sola,  Diego   De   Almeida P eres, Grafit   Studio,  Karol Bern, Katarzyna   Beus,  Katarzyna   Malinowska,  Lorenzo   Mastroianni,  Maciej   Łaszkiewicz, Manuel Castañón,  Marek Madej, Nemanja   Stankovic,  Sandra Chlewińska, Yama Orce CD PROJEKT®, The Witcher® are registered  trademarks of CD PROJEKT S.A. © 2021 CD  PROJEKT S.A. All rights reserved. All other  copyrights and trademarks are the property  of their respective owners.  CREDITS  
-
+LEGENDARY HUNT Mages Expansion
+ Monster Trail Expansion
+AND OTHER EXPANSIONS
+ Adventure Pack Expansion
+ Skellige Expansion
+The Legendary Hunt may be combined with some
+other Expansions. During the first game with this If combining the Legendary Hunt and Skellige
+Expansion, we suggest not to use any other Expan - Expansions: place the large help card nearby the
+sion. When Players are familiar with this Expansion, Game Board, below the Trophy Track. When a Player
+they may use the Legendary Hunt Expansion with: fights the Legendary Monster, remember to check
+the Legendary Monster s Protection according to
+the Player sposition on the Trophy Track.
+CREDITS
+Game Design and Project Oversight Game Development and Project
+ ukasz Wo niak Oversight
+Story Rafa Jaki
+Barnaba Druka a Story Editors
+Translation Marcin Blacha, Tomasz Matera
+Aleksander Janus Copy Editors
+Marketing Marcin ukaszewski, Robert
+ ukasz Simi ski, Pawe Podgrudny Malinowski, Ryan Bowd, ukasz Gr da
+Art Direction Cover Art
+Dawid Bart omiejczyk Valeriy Vegera
+Graphic Design Logo Design
+Dawid Bart omiejczyk, Micha D ugaj Irina Moraru
+Miniature Design Miniature Design and Art Direction
+Tomasz Kalisz, Robert Kurek Pawe Male czuk, Dawid Kowal
+Map Art Graphic Design and Art Direction Illustrations
+Damien Mammoliti Przemys aw Juszczyk Adrian Smith, Ala Kapustka,
+Rulebook Marketing Video Anna Podedworna, Bart omiej Gawe ,
+Jonathan Bobal, Katarzyna Fiebiger, Jacek Krogulski, Marcin Bawolski, Bogna Gawro ska, Bryan Sola,
+ ukasz Kempi ski Grzegorz Michalak, Adam Dudek Diego De Almeida Peres, Grafit Studio,
+Game Developers Video Producers
+Karol Bern, Katarzyna Beus,
+ ukasz Szopka, Micha Gry Micha Krzemi ski,
+Katarzyna Malinowska,
+Magdalena Darda-Ledzion Lorenzo Mastroianni,
+Lead Playtesters Maciej aszkiewicz, Manuel Castañón,
+ ukasz Szopka, Micha Sprysak, Script and Voice Marek Madej, Nemanja Stankovic,
+Przemys aw Ciemniejewski, Borys Pugacz-Muraszkiewicz Sandra Chlewi ska, Yama Orce
+Ola Wo niak, Micha Gry , Social Media and PR
+Marcin Momot, Radek Grabowski,
+Pamper Playtesting Group Alicja Kozera
+CD PROJEKT , The Witcher are registered
+Marketing Video Legal trademarks of CD PROJEKT S.A. 2021 CD
+Tomasz Bar / Hexy Studio, Kinga Pali ska PROJEKT S.A. All rights reserved. All other
+Maciej Klimczak, Jan Szostakowski, copyrights and trademarks are the property
+Liwia Klup of their respective owners.
+8

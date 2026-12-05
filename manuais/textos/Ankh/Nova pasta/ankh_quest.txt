@@ -1,0 +1,164 @@
+ANKH - DEUSES DO EGITO P: Onúmero de marcadores de seguidor que cada jogador
+Tradu ção: Maycky tem é uma informaçãoaberta?
+ESCLARECIMENTOS DE REGRAS R: Sim. Os seguidores estãoescondidos durante oleilão da
+P: Ações e Eventos no jogo sãoopcionais ou obrigatórios? Praga de Gafanhot os, mas os jogadores sãocapazes de
+R: Ações e Eventos no jogo sãoobrigatórios. Se vocêpode saber onúmero total de seguidores que qualquer outro
+fazê - lo, vocêdeve fazê - lo. No entanto, se um jogador nãojogador tem em todos os momentos.
+for capaz de executar uma Açãopor qualquer motivo (por
+exemplo, se ele nãotiver seguidores suficientes para P: Em que ordem os jogadores ganham devoçãodurante
+desbloquear um Poder Ankh), el eainda pode mover ouma Batalha?
+marcador de Açãocorrespondente sem efeito. Aqui está R: Esta é aordem para ganhar devoçãodurante uma
+uma lista mais detalhada de como resolver cada Evento e Batalha:
+Ação: 1 - Mai oria de Monumentos (+ Poder Ankh
+Eventos: Abundante)
+ Controle de Monumento : Vocêdeve ganhar o 2 - Vencedor da Batalha (+ Carta Seca + Poder
+controle de um Monumento, se possível. An kh Glorioso + Poder An kh Abundante )
+ Caravana de Camelos : Vocêdeve dividir uma região 3 - Poder An kh Magnânimo (+ Poder An kh
+em duas, se possível. Abundante )
+ Conflito : Vocêdeve sempre resolver todo o Conflito. 4 - Carta Milagre (+ Poder An kh Abundante )
+Ações: 5 - Poder Ankh Venerável (+ Poder An kh
+ Mover Miniatura: Para cada uma de suas miniaturas, Abundante )
+vocêdeve decidir movê - la ou não, até 3 espaços (você Cada um deles é um passo separado etoda devoçãopode acabar nãomovendo nenhuma fi gura). adquirida em um passo por um único jogador é concedida
+ Invocar Miniatura : Se vocêtiver mi niaturas , vocêdeve ao mesmo tempo. Abundante adiciona devoção acada
+convocar 1 de suas miniaturas ao selecionar Invocaçãopasso aplicável se vocêainda estiver em vermelho quando
+( Em Harmonia com Pirâmide s é opcional, conforme esse passo for resolvi do. (por exemplo, se vocêtem
+indicado no poder). Abundante em Vermelho, eganharia com maioria de
+pirâmide eobelisco, vocêganha 3 Devoçãona etapa 1.) Se
+ Ganhe seguidores: Vocênão pode optar por ganhar
+vários jogadores ganhariam devoçãono mesmo passo, eles
+menos seguidores do que deve ria nesta ação.
+ganham em ordem de devoçãoinversa.
+ Desbloqueie o Poder ankh: Se vocêtem um Poder
+Ankh disponível eseguidores suficientes para
+P: Posso sacrificar 2 seguid ores por adoraçãovárias vezes
+desbloqueá - lo, vocêdeve gastar os Seguidores ena mesma Batalha?
+desbloqueá - lo.
+R: Não. Você sópode usar Venerável uma vez por Batalha.
+P: Vocêprecisa de miniaturas para ganhar devoçãoda
+P: Um jogador que perdeu todas as suas miniaturas pode
+Maioria em monumentos?
+ganhar uma Batalha com apenas seus bônus de força?
+R: Sim. Vocêsempre é obrigado ater miniaturas em uma
+R: Não, um jogador sem miniaturas ignora qualquer bônus
+regiãopara ganhar devoçãode suas Maioria de
+etem 0 força.
+Monumentos. Se todas as suas miniaturas forem mortas
+pela Praga de Gafanhotos, vocênão pode ganhar devoção
+P: Se durante uma Batalha todos os jogadores perderem
+de maiorias.
+suas miniaturas, um jogador que segura otoken de
+desempate pode ativá - lo para ganhar a Batalha eganhar
+P: Ojogador com osegundo maior número de
+1 Devoção?
+Monumentos de um tipo em uma regiãoganha devoção
+R: Não. Um jogador precisa de miniaturas para ganhar uma
+da maioria se ojogador com amaioria dos Monumentos
+Batalha.
+nãotiver miniaturas lá?
+R: Se um jogador tem uma Maioria de Monumento em
+uma região, mas nãotem minuaturas lá, nenhum outro MESCLANDO DEUSES
+jogador pode ganhar Devoçãopara esse tipo de P: Após a Mesclagem, os jogadores mudam aordem de
+Monumento nessa região (porque apenas ojogador com aassentos para jogar voltas em sequência?
+maioria real pode ganhar Devoção edeve estar presente
+para ganhar).
+
+R : Não, aordem de turno nunca muda. Em alguns jogos, os R : Não. Ele pode terminar um movimento apenas em
+jogadores mesclados se revezam em sequência, em outros espaços não - aquáticos . Note, no entanto, que ele pode ser
+não. convocado em qualquer espaçoda água, ele nãoprecisa
+ser adjacente àssuas figuras ou monumentos.
+P: Ao se fundir, os jogadores podem escolher qualquer
+mistura de Guardiões de ambos os deuses? Cat - Múmia
+R : Não. O Deus Maior na fusão DEVE manter todos os seus P : Se os dois jogadores que controlam o Deus Fundido
+Guardiões epode ganhar ocontrole dos Guardiões d operderiam adevoção porque uma Múmia - Gato morreu,
+Deus Menor da fusão , desde que tenham bases de cores quanta devoçãoeles perdem?
+sobressalentes reservas . Eles nãopodem trocar seus R: O Deus Fundido é considerado um único deus/jogador
+Guardiões por aqueles do Deus Menor da fusão. para efeitos. Então, neste caso, eles perderiam apenas 1
+Devoção.
+P: Ao se fundir, guardiões que foram mantidos do Deus
+Menor da fusãopermanecem no tabuleiro? Escorpião Gigante
+R: O Deus Maior da fusãosimplesmente substitui as bases P : Oque significa afrase "Esses espaços devem estar a 1
+de co res dos Guardiões escolhidos, eeles ficam onde espaçodo Escorpião e a 1 espaçoum do outro"?
+estão. Se eles estavam no conselho, eles ficam lá, se eles R: Um Espaçofica a 1 espaçode distância do outro se eles
+estavam na reserva , eles ficam na reserva . compartilharem uma fronteira d ohex ágono , oque
+tambémsignifica que com 1 movimento, vocêpoderia ir
+P: Uma vez que ambos os jogadores fundidos têmum de um espaçopara ooutro. Em Ankh, isso é diferente de
+painel com omesmo conjunto de poderes Ankh, eles ser adjacente: dois espaços sãoadjacentes se estiverem apode musar seus poderes Ankh duas vezes? um espaçoum do outro ena mesma região. Como o
+R : Não. Os jogadores que fizeram afusão têmapenas 1 Escorpião Gigante é uma miniatura física, ele estásempre
+instância de cada Poder Ankh, embora eles mantenham oapontando para 2 espaços que estão a 1 es paçodele. Mas
+controle deles separadamente. Para todos os efeitos, oeles nãosão necessariamente adjacentes aele. Se háum
+Deus Fundido é considerado uma única entidade. rio ou camelo entre o Escorpião e o Monumento, o
+Quaisquer efeitos que se refira adeuses ou jogadores , Monumento não é adjacente e, portanto, nãopode ser
+considera - se o Deus Fundido como um único destruído.
+jogador/deus.
+Múmia
+CARTAS DE BATALHA P : Se uma múmia é morta várias vezes na mesma Batalha,
+Praga de Gafanhotos quantas vezes conta para ocartão Milagre?
+P : Oque acontece quando vários jogadores jogam acarta R : Cada vez que amúmia morre, é considerado um
+da Praga de Gafanhotos na mesma Batalha? exemplo diferente de uma figura sendo morta. Então, se
+R: Se várias cartas de Praga de Gafanhotos sãojogadas em uma múmia for morta duas vezes na mesma batalha, vocêuma Batalha, aquel aquantidade de leilões é resolvida em ganharia 2 devoçãode Milagre, 1 de cada vez que a Múmia
+sequência. Jogadores com pelo menos 1 miniatura na foi morta.
+regi ãoparticipam da resoluçãode TODOS os leilões , Satet
+mesmo que todos as suas miniaturas tenham sido mortas
+em um dos leilões anteriores . (Estar na regiãono início da P : Satet pode mover Sobek para um espaçoaquático?
+fase é suficiente para se qualificar para TODAS as R: Você sópode mover figuras inimigas para um espaçode
+resoluções da Praga d e Gafanhotos.) água se afigura for permitida aocupá - la (por exemplo,
+vocênão pode mover Apep para um espaçode água, mas
+DEUSE S E GUARDIÕES vocêpode mover Ammit ou Sobek).
+Anubis
+P : Anubis pode prender um Guerreiro morto em uma CENÁRIOS
+Batalha que ele nãoestáparticipando? Grande Reconstrução
+R : Sim. Anúbis pode prender um Guerreiro sempre que P : NOTA 1 diz que se um jogador resolveria um evento do
+guerreiros sãomortos, mesmo fora de uma Batalha. Controle de Monumento , mas nãotem tokens
+monumentais deixados em sua reserva , em vez de ganhar
+Apep ocontrole de um Monumento neutro adjacente, eles o
+P : O Apep pode se mover para espaço saquáticos? destroem eganham os 3 Seguidores. Mas a NOT A 2 diz
+
+que quando monumentos neutros sãodestruídos, os R : Não. Ahabilidade de Hathor sópode ser usada para
+Seguidores sãodescartados. Qual é amaneira correta de invocar mi niaturas para oconselho principal.
+resolver isso?
+R: NOTA 2 descreve oque acont ece quando OUTROS EXPANSÃO GUARDIANS SET
+efeitos, como odo Escorpião Gigante, destroem um Am - Heh
+Monumento. No caso de um Monumento ser destruído R : Vocêpode optar por acabar com omovimento de Am -
+porque ojogador nãotem mais tokens, ojogador ganha os Heh no mesmo espaçoque começou eainda ativar a
+Seguidores em vez de ser descartado. habilidade?
+R : Sim.
+Crepúsculo sobre o Novo Reino
+P : Oque acont ece primeiro, Venerável ou aperda de Ammit
+Devoçãode perder uma Batalha enquanto controla uma R : Vocêpode optar por acabar com omovimento de
+cidade? Ammit no mesmo espaçoque começou eainda ativar a
+R : Venerável dispara antes que ojogador que controla ahabilidade?
+cidade perca a Devoção. R : Sim.
+EXPANSÃO PANTHEON Shezmu
+Bastet P : Oque acontece se 2 Shezmus estiverem na mesma
+P : Sãotokens ou miniaturas os gatos de Bastet ? região?
+R: Bastet Cats sãotokens, nãominiatura s , oque significa R: Isso é muito raro, uma vez que um Shezmu nãopode
+que eles nãosão removidos pela Praga de Gafanhotos eentrar ou ser convocado na regiãode um inimigo shezmu.
+que Bastet precisa de pelo menos 1 miniatura na região Mas nos raros casos em que isso acontece, TODOS os
+durante a Resoluçãode Batalha para adicionar aforça do Guardiões da regiãoperdem suas forças ehabilidades
+Gato. (incluindo ambos Shezmus).
+Set
+TUMBA DAS MARAVILHAS (Kickstarter Apenas)
+P : Se um Guerreiro de Anubis con trolado por Set é morto, Babi
+Anubis pode prendê - lo? P : Pode Babi ser destruída pelo Escorpião Gigante?
+R : Anubis sópode manter guerreiros de outros jogadores. R: Esta é uma interaçãorara, jáque Babi e Escorpião
+Embora o Guerreiro seja considerado pertencente a Set Gigante sãoambos Guardiões nível 3. Mas Babi não é um
+quando morto (oque é relevante para Milagre), Anubis Monumento, entãoele nãopode ser destruído pelo
+nãopode manter esse Guerreiro preso. O Guer reiro Escorpião Gigante.
+retorna imediatamente à reserva de Anubis. Petsuchos
+P: Oque acontece se Set estácontrolando uma das figuras P : Petsuchos fica no tabuleiro se foi controlado por um
+de Osíris que estáem um aficha de submundo, jáque dos Deuses Fundidos?
+figuras inimigas nãopodem ocupar um espaçodo R: Petsuchos é resolvido após a Fusão, por isso, se foi
+Submundo? controlado por um dos Deuses Fundidos, ele permanece
+R : Aminiatura permanece na ficha de submundo , mas no tabulei ro.
+ainda pertence ao Set. Miniaturas nãopodem ser
+colocados lá, seja por invocaçãoou movimento, mas P: Se Ra faz Petsuchos Radiante eperde ocontrole dele,
+permanecem se jáestiver lá. removendo - odo tabuleiro, oque acontece com otoken
+Radiante?
+EXPANSÃO FARA Ó R: Quando o Radiant Petsuchos é removido do tabuleiro, o
+P : Resolver oefeito sala de guerra conta como atoken Radiante é devolvido a Ra.
+construçãode um Monumento? Ptah
+R : Não. Vocênão estáconstruindo o Monumen to, vocêestáapenas substituindo - o. P : Oque acontece se Anubis tem um Seguidor Exaltado e
+Ptah é esquecido?
+P: Hathor pode convocar um sacerdote para otabuleiro R: Se Ptah for esquecido, todos os Seguidores Exaltados na
+do Palácio em vez de uma miniatura no tabuleiro do posse de Anubis ficam com ele eainda podem ser gastos
+Egito ? como 2 Seguidores.

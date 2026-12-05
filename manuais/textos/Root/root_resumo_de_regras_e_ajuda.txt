@@ -1,4 +1,95 @@
-Ajuda de jogador Seja o legítimo governante da Floresta: Pontos : Alcance 30 pontos de vitória (PV); Domínio:  Complete uma carta de domínio. Jogo termina imediatamente em ambos os  casos! Preparação: 1. Escolha o mapa (coloque os naipes); 2. Escolha as facções; 3. Posicione os marcadores de pontos em 0; 4. Distribua as cartas comuns (3 por jog.); 5. Posicione as ruínas; 6. Suprimento de itens; 7. Posicione as facções (ordem alfabética). (2 jogadores: remova as cartas de domínio) Fluxo do jogo (em ordem) 1. Amanhecer; 2. Dia; 3. Anoitecer. Componentes Guerreiros (em clareiras) Construções (em locais) Marcadores (em clareiras) Obs: O malandro é um peão enão conta como guerreiro Clareiras: Possuem 1 naipe ( correspondente ):  Locais com ruína não podem ser utilizados  até que o Malandro explore; Governando uma clareira: Tenha o maior número  de guerreiros +  construções (marcadores não contam),  empates: ninguém governa. Movimento entre clareiras  (caminho) : Deve  governar a clareira de  origem  e/ou de  destino . Escolha um número de guerreiros de  origem -> destino Palavra  correspondente : Sempre se refere ao  naipe, pássaros são coringas. Cartas: Possuem 1 naipe:  Criando cartas: Ative peças artesanais (de acordo com a  facção) correspondentes na carta: Podem ser: Efeito imediato: Descarte para o seu efeito.  Cartas de itens não disponíveis no  suprimento não podem ser criadas. Efeito permanente: Guarde a carta e use-a  conforme a descrição; Apenas uma carta  de mesmo nome  é permitida por  jogador. Pássaro é coringa Ajuda de jogador Seja o legítimo governante da Floresta: Pontos : Alcance 30 pontos de vitória (PV); Domínio:  Complete uma carta de domínio. Jogo termina imediatamente em ambos os  casos! Preparação: 1. Escolha o mapa (coloque os naipes); 2. Escolha as facções; 3. Posicione os marcadores de pontos em 0; 4. Distribua as cartas comuns (3 por jog.); 5. Posicione as ruínas; 6. Suprimento de itens; 7. Posicione as facções (ordem alfabética). (2 jogadores: remova as cartas de domínio) Fluxo do jogo (em ordem) 1. Amanhecer; 2. Dia; 3. Anoitecer. Componentes Guerreiros (em clareiras) Construções (em locais) Marcadores (em clareiras) Obs: O malandro é um peão enão conta como guerreiro Clareiras: Possuem 1 naipe ( correspondente ):  Locais com ruína não podem ser utilizados  até que o Malandro explore; Governando uma clareira: Tenha o maior número  de guerreiros +  construções (marcadores não contam),  empates: ninguém governa. Movimento entre clareiras  (caminho) : Deve  governar a clareira de  origem  e/ou de  destino . Escolha um número de guerreiros de  origem -> destino Palavra  correspondente : Sempre se refere ao  naipe, pássaros são coringas. Cartas: Possuem 1 naipe:  Criando cartas: Ative peças artesanais (de acordo com a  facção) correspondentes na carta: Podem ser: Efeito imediato: Descarte para o seu efeito.  Cartas de itens não disponíveis no  suprimento não podem ser criadas. Efeito permanente: Guarde a carta e use-a  conforme a descrição; Apenas uma carta  de mesmo nome  é permitida por  jogador. Pássaro é coringa 
+Fluxo do jogo (em ordem) Clareiras: Cartas:
+1. Amanhecer; Possuem 1 naipe ( correspondente ): Possuem 1 naipe:
+2. Dia;
+Ajuda de jogador 3. Anoitecer. Locais com ruína nãopodem ser utilizados Pássaro é coringa
+atéque o Malandro explore;
+Seja olegítimo governante da Floresta: Componentes Governando uma clareira: Criando cartas:
+Tenha omaior número de guerreiros + Ative peças artesanais (de acordo com a
+Guerreiros (em clareiras)
+Pontos : Alcance 30 pontos de vitória (PV); construções (marcadores nãocontam), facção) correspondentes na carta:
+Domínio: Complete uma carta de domínio. empates: ninguémgoverna.
+Jogo termina imediatamente em ambos os Construções (em locais)
+casos! Movimento entre clareiras (caminho) :
+Deve governar aclareira de origem e/ou de
+Preparação: destino . Escolha um número de guerreiros de Podem ser:
+Marcadores (em clareiras)
+1. Escolha omapa (coloque os naipes); origem -> destino Efeito imediato: Descarte para oseu efeito.
+2. Escolha as facções; Cartas de itens nãodisponíveis no
+3. Posicione os marcadores de pontos em 0; Palavra correspondente : Sempre se refere ao suprimento nãopodem ser criadas.
+4. Distribua as cartas comuns (3 por jog.); naipe, pássaros sãocoringas. Efeito permanente: Guarde acarta euse-a
+5. Posicione as ruínas; conforme adescrição;
+6. Suprimento de itens; Apenas uma carta
+7. Posicione as facções (ordem alfabética). Obs: Omalandro é um peãode mesmo nome
+enãoconta como guerreiro é permitida por
+(2 jogadores: remova as cartas de domínio) jogador.
+Fluxo do jogo (em ordem) Clareiras: Cartas:
+1. Amanhecer; Possuem 1 naipe ( correspondente ): Possuem 1 naipe:
+2. Dia;
+Ajuda de jogador 3. Anoitecer. Locais com ruína nãopodem ser utilizados Pássaro é coringa
+atéque o Malandro explore;
+Seja olegítimo governante da Floresta: Componentes Governando uma clareira: Criando cartas:
+Tenha omaior número de guerreiros + Ative peças artesanais (de acordo com a
+Guerreiros (em clareiras)
+Pontos : Alcance 30 pontos de vitória (PV); construções (marcadores nãocontam), facção) correspondentes na carta:
+Domínio: Complete uma carta de domínio. empates: ninguémgoverna.
+Jogo termina imediatamente em ambos os Construções (em locais)
+casos! Movimento entre clareiras (caminho) :
+Deve governar aclareira de origem e/ou de
+Preparação: destino . Escolha um número de guerreiros de Podem ser:
+Marcadores (em clareiras)
+1. Escolha omapa (coloque os naipes); origem -> destino Efeito imediato: Descarte para oseu efeito.
+2. Escolha as facções; Cartas de itens nãodisponíveis no
+3. Posicione os marcadores de pontos em 0; Palavra correspondente : Sempre se refere ao suprimento nãopodem ser criadas.
+4. Distribua as cartas comuns (3 por jog.); naipe, pássaros sãocoringas. Efeito permanente: Guarde acarta euse-a
+5. Posicione as ruínas; conforme adescrição;
+6. Suprimento de itens; Apenas uma carta
+7. Posicione as facções (ordem alfabética). Obs: Omalandro é um peãode mesmo nome
+enãoconta como guerreiro é permitida por
+(2 jogadores: remova as cartas de domínio) jogador.
 
-Batalhando Em uma clareira com ao menos 1 guerreiro,  escolha uma facção para batalhar e: 1.Role os 2 dados:  Atacante causa como dano o maior valor  dos dados; Defensor causa como dano o menor valor  dos dados; Dano máximo = número de guerreiros; 2.Remova as peças: Ao mesmo tempo os jogadores removem as  peças de acordo com o dano recebido,  primeiro são removidos os guerreiros e  depois marcadores e construções (jogador  que recebeu o dano escolhe). Ao remover cada  marcador ou construção  de  outra facção, receba 1 PV. Dano adicional : Não estão limitados pelo  número de guerreiros. O atacante causa um  dano adicional se o defensor não tem  nenhum guerreiro (indefeso). Cartas Especiais: Emboscada: Antes de rolar os dados, o  defensor pode usar uma carta de emboscada   correspondente para causar 2 de dano ao  atacante imediatamente. Pode ser cancelada  por uma carta de emboscada do atacante  (também  correspondente ). Se uma  emboscada remove todos os guerreiros  atacantes, a batalha termina antes de lançar  os dados. Domínio:  Condição alternativa de vitória  (remove o marcador de pontos), deve ser  jogada durante o dia, mas a avaliação  somente ocorre ao amanhecer. Caso descartada ou gasta por qualquer  motivo, fica disponível para qualquer jogador. Malandro(s): Indefeso se sem espadas não danificadas; Uso de itens: virar para baixo (exaurir); Se tiver que remover todas as peças (ex.  revolta da aliança/carta) danifique 3 itens; O malandro escolhe os itens para danificar; Facção somente se torna hostil apenas  quando o malandro remove  guerreiros ; 2 Malandros: 2 ruínas por local (não pode  não receba 1 PV), compartilham as 3 tarefas  voltadas para cima; Coalizão do Malandro: Pode formar uma  coalizão com o jogador com menos PV (se  empate, pode escolher). O Malandro  remove seu marcador de pontos e coloca no  tabuleiro do jogador da coalizão. Se a facção  era hostil, ela passa para indiferente. O  Malandro compartilhará a vitória da facção. Aliados: Move-se sem restrições, pode  retirar guerreiros aliados quando levar dano,  mas se remover mais guerreiros do que  danificar itens, o aliado se tornará hostil. Marqueses: Torre de guarda pode ser removida; Outras facções podem mover para a torre; Madeira para construção deve seguir  caminho governado pelos marqueses; Dinastia das Rapinas: Se todos os líderes estiverem virados para  baixo, desvire todos; A ordem vertical nas fileiras não importa; Aliança da Floresta: Somente pode se revoltar em uma clareira  cuja base não esteja no mapa; Lagartos Cultistas: Cartas  gastas e  descartadas por todos os  jogadores vão para as Almas Perdidas; Companhia Ribeirinha: Mercenários: Apenas batalhar, comprador  leva os danos arredondados para cima (os  guerreiros ribeirinhos devem ser removidos  antes de construções  e marcadores). Batalhando Em uma clareira com ao menos 1 guerreiro,  escolha uma facção para batalhar e: 1.Role os 2 dados:  Atacante causa como dano o maior valor  dos dados; Defensor causa como dano o menor valor  dos dados; Dano máximo = número de guerreiros; 2.Remova as peças: Ao mesmo tempo os jogadores removem as  peças de acordo com o dano recebido,  primeiro são removidos os guerreiros e  depois marcadores e construções (jogador  que recebeu o dano escolhe). Ao remover cada  marcador ou construção  de  outra facção, receba 1 PV. Dano adicional : Não estão limitados pelo  número de guerreiros. O atacante causa um  dano adicional se o defensor não tem  nenhum guerreiro (indefeso). Cartas Especiais: Emboscada: Antes de rolar os dados, o  defensor pode usar uma carta de emboscada   correspondente para causar 2 de dano ao  atacante imediatamente. Pode ser cancelada  por uma carta de emboscada do atacante  (também  correspondente ). Se uma  emboscada remove todos os guerreiros  atacantes, a batalha termina antes de lançar  os dados. Domínio:  Condição alternativa de vitória  (remove o marcador de pontos), deve ser  jogada durante o dia, mas a avaliação  somente ocorre ao amanhecer. Caso descartada ou gasta por qualquer  motivo, fica disponível para qualquer jogador. Malandro(s): Indefeso se sem espadas não danificadas; Uso de itens: virar para baixo (exaurir); Se tiver que remover todas as peças (ex.  revolta da aliança/carta) danifique 3 itens; O malandro escolhe os itens para danificar; Facção somente se torna hostil apenas  quando o malandro remove  guerreiros ; 2 Malandros: 2 ruínas por local (não pode  não receba 1 PV), compartilham as 3 tarefas  voltadas para cima; Coalizão do Malandro: Pode formar uma  coalizão com o jogador com menos PV (se  empate, pode escolher). O Malandro  remove seu marcador de pontos e coloca no  tabuleiro do jogador da coalizão. Se a facção  era hostil, ela passa para indiferente. O  Malandro compartilhará a vitória da facção. Aliados: Move-se sem restrições, pode  retirar guerreiros aliados quando levar dano,  mas se remover mais guerreiros do que  danificar itens, o aliado se tornará hostil. Marqueses: Torre de guarda pode ser removida; Outras facções podem mover para a torre; Madeira para construção deve seguir  caminho governado pelos marqueses; Dinastia das Rapinas: Se todos os líderes estiverem virados para  baixo, desvire todos; A ordem vertical nas fileiras não importa; Aliança da Floresta: Somente pode se revoltar em uma clareira  cuja base não esteja no mapa; Lagartos Cultistas: Cartas  gastas e  descartadas por todos os  jogadores vão para as Almas Perdidas; Companhia Ribeirinha: Mercenários: Apenas batalhar, comprador  leva os danos arredondados para cima (os  guerreiros ribeirinhos devem ser removidos  antes de construções  e marcadores). 
-
+Batalhando Cartas Especiais: Malandro(s): Marqueses:
+Em uma clareira com ao menos 1 guerreiro, Emboscada: Antes de rolar os dados, o Indefeso se sem espadas nãodanificadas; Torre de guarda pode ser removida;
+escolha uma facçãopara batalhar e: defensor pode usar uma carta de emboscada Uso de itens: virar para baixo (exaurir); Outras facções podem mover para atorre;
+1.Role os 2 dados: correspondente para causar 2 de dano ao Se tiver que remover todas as peças (ex. Madeira para construçãodeve seguir
+Atacante causa como dano omaior valor atacante imediatamente. Pode ser cancelada revolta da aliança/carta) danifique 3 itens; caminho governado pelos marqueses;
+dos dados; por uma carta de emboscada do atacante Omalandro escolhe os itens para danificar; Dinastia das Rapinas:
+Defensor causa como dano omenor valor (tambémcorrespondente ). Se uma Facçãosomente se torna hostil apenas Se todos os líderes estiverem virados para
+dos dados; emboscada remove todos os guerreiros quando omalandro remove guerreiros ; baixo, desvire todos;
+Dano máximo = número de guerreiros; atacantes, abatalha termina antes de lançar 2 Malandros: 2 ruínas por local (nãopode Aordem vertical nas fileiras nãoimporta;
+2.Remova as peças: os dados. Aliançada Floresta:
+Ao mesmo tempo os jogadores removem as nãoreceba 1 PV), compartilham as 3 tarefas Somente pode se revoltar em uma clareira
+peças de acordo com odano recebido, Domínio: Condiçãoalternativa de vitória voltadas para cima; cuja base nãoesteja no mapa;
+primeiro sãoremovidos os guerreiros e (remove omarcador de pontos), deve ser Coalizãodo Malandro: Pode formar uma Lagartos Cultistas:
+depois marcadores econstruções (jogador jogada durante odia, mas aavaliação coalizãocom ojogador com menos PV (se Cartas gastas edescartadas por todos os
+que recebeu odano escolhe). somente ocorre ao amanhecer. empate, pode escolher). O Malandro jogadores vãopara as Almas Perdidas;
+Ao remover cada marcador ou construçãode Caso descartada ou gasta por qualquer remove seu marcador de pontos ecoloca no Companhia Ribeirinha:
+outra facção, receba 1 PV. motivo, fica disponível para qualquer jogador. tabuleiro do jogador da coalizão. Se afacção Mercenários: Apenas batalhar, comprador
+era hostil, ela passa para indiferente. Oleva os danos arredondados para cima (os
+Dano adicional : Nãoestão limitados pelo Malandro compartilhará avitória da facção. guerreiros ribeirinhos devem ser removidos
+número de guerreiros. Oatacante causa um Aliados: Move-se sem restrições, pode antes de construções emarcadores).
+dano adicional se odefensor nãotem retirar guerreiros aliados quando levar dano,
+nenhum guerreiro (indefeso). mas se remover mais guerreiros do que
+danificar itens, oaliado se tornaráhostil.
+Batalhando Cartas Especiais: Malandro(s): Marqueses:
+Em uma clareira com ao menos 1 guerreiro, Emboscada: Antes de rolar os dados, o Indefeso se sem espadas nãodanificadas; Torre de guarda pode ser removida;
+escolha uma facçãopara batalhar e: defensor pode usar uma carta de emboscada Uso de itens: virar para baixo (exaurir); Outras facções podem mover para atorre;
+1.Role os 2 dados: correspondente para causar 2 de dano ao Se tiver que remover todas as peças (ex. Madeira para construçãodeve seguir
+Atacante causa como dano omaior valor atacante imediatamente. Pode ser cancelada revolta da aliança/carta) danifique 3 itens; caminho governado pelos marqueses;
+dos dados; por uma carta de emboscada do atacante Omalandro escolhe os itens para danificar; Dinastia das Rapinas:
+Defensor causa como dano omenor valor (tambémcorrespondente ). Se uma Facçãosomente se torna hostil apenas Se todos os líderes estiverem virados para
+dos dados; emboscada remove todos os guerreiros quando omalandro remove guerreiros ; baixo, desvire todos;
+Dano máximo = número de guerreiros; atacantes, abatalha termina antes de lançar 2 Malandros: 2 ruínas por local (nãopode Aordem vertical nas fileiras nãoimporta;
+2.Remova as peças: os dados. Aliançada Floresta:
+Ao mesmo tempo os jogadores removem as nãoreceba 1 PV), compartilham as 3 tarefas Somente pode se revoltar em uma clareira
+peças de acordo com odano recebido, Domínio: Condiçãoalternativa de vitória voltadas para cima; cuja base nãoesteja no mapa;
+primeiro sãoremovidos os guerreiros e (remove omarcador de pontos), deve ser Coalizãodo Malandro: Pode formar uma Lagartos Cultistas:
+depois marcadores econstruções (jogador jogada durante odia, mas aavaliação coalizãocom ojogador com menos PV (se Cartas gastas edescartadas por todos os
+que recebeu odano escolhe). somente ocorre ao amanhecer. empate, pode escolher). O Malandro jogadores vãopara as Almas Perdidas;
+Ao remover cada marcador ou construçãode Caso descartada ou gasta por qualquer remove seu marcador de pontos ecoloca no Companhia Ribeirinha:
+outra facção, receba 1 PV. motivo, fica disponível para qualquer jogador. tabuleiro do jogador da coalizão. Se afacção Mercenários: Apenas batalhar, comprador
+era hostil, ela passa para indiferente. Oleva os danos arredondados para cima (os
+Dano adicional : Nãoestão limitados pelo Malandro compartilhará avitória da facção. guerreiros ribeirinhos devem ser removidos
+número de guerreiros. Oatacante causa um Aliados: Move-se sem restrições, pode antes de construções emarcadores).
+dano adicional se odefensor nãotem retirar guerreiros aliados quando levar dano,
+nenhum guerreiro (indefeso). mas se remover mais guerreiros do que
+danificar itens, oaliado se tornaráhostil.

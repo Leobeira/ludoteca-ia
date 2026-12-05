@@ -1,46 +1,57 @@
 import { useState, useRef, useEffect } from "react";
 
-// Dicionário de termos comuns de jogos de tabuleiro (PT <-> EN)
 const DICIONARIO_BG = {
-  setup: ["setup", "preparação", "preparacao", "início", "inicio"],
-  preparação: ["setup", "preparation", "components"],
-  preparacao: ["setup", "preparation", "components"],
-  componentes: ["components", "contents", "pieces"],
-  cartas: ["cards", "card", "deck", "hand"],
-  carta: ["card", "cards"],
-  mão: ["hand", "cards"],
+  setup: ["setup", "preparacao", "preparar", "configurar", "montar", "inicio"],
+  preparacao: ["setup", "preparation", "preparar", "configurar", "montar", "components"],
+  preparar: ["setup", "preparation", "preparacao", "configurar", "montar"],
+  configurar: ["setup", "preparation", "preparacao", "montar", "preparar"],
+  montar: ["setup", "preparation", "preparacao", "configurar", "preparar", "board"],
+  componentes: ["components", "contents", "pieces", "tokens"],
+  cartas: ["cards", "card", "deck", "hand", "regiao", "santuario"],
+  carta: ["card", "cards", "regiao", "santuario"],
   mao: ["hand", "cards"],
-  turno: ["turn", "round", "phase", "action"],
+  turno: ["turn", "round", "phase", "action", "explorar"],
   turnos: ["turns", "rounds"],
   rodada: ["round", "turn", "age", "era"],
   rodadas: ["rounds", "ages", "eras"],
-  ações: ["actions", "action", "turn"],
   acoes: ["actions", "action", "turn"],
-  ação: ["action", "actions"],
   acao: ["action", "actions"],
-  pontos: ["points", "score", "scoring", "victory", "glory"],
-  pontuação: ["scoring", "score", "points", "victory", "end of game"],
-  pontuacao: ["scoring", "score", "points", "victory", "end of game"],
-  vitória: ["victory", "win", "winner", "points"],
-  vitoria: ["victory", "win", "winner", "points"],
-  vencedor: ["winner", "win", "victory"],
-  fim: ["end", "game end", "final", "scoring"],
+  pontos: ["points", "score", "scoring", "victory", "pontuacao", "pontuacoes", "pontuando", "vencedor"],
+  pontuacao: ["scoring", "score", "points", "victory", "pontuacoes", "pontuando", "vencedor", "fim do jogo"],
+  pontuacoes: ["scoring", "score", "points", "victory", "pontuacao", "pontuando", "vencedor"],
+  pontuando: ["scoring", "score", "points", "victory", "pontuacao", "vencedor"],
+  vitoria: ["victory", "win", "winner", "points", "score", "vencedor"],
+  vencedor: ["winner", "win", "victory", "points", "vitoria"],
+  fim: ["end", "game end", "final", "scoring", "fim do jogo"],
   tabuleiro: ["board", "map", "area", "region"],
-  região: ["region", "area", "territory", "kingdom"],
-  regiao: ["region", "area", "territory", "kingdom"],
-  regiões: ["regions", "areas", "territories", "kingdoms"],
-  regioes: ["regions", "areas", "territories", "kingdoms"],
+  regiao: ["region", "area", "territory", "kingdom", "cartas"],
+  regioes: ["regions", "areas", "territories", "kingdoms", "cartas"],
   marcador: ["marker", "token", "piece", "control"],
   marcadores: ["markers", "tokens", "pieces"],
   fichas: ["tokens", "markers", "chips"],
-  jogadores: ["players", "player"],
+  jogadores: ["players", "player", "jogador"],
 };
 
 const normalizar = (str) =>
-  str
+  String(str || "")
     .toLowerCase()
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "");
+
+const limparLinha = (linha) =>
+  String(linha || "")
+    .replace(/\.{4,}\s*\d*\s*$/g, "")
+    .replace(/[ \t]+/g, " ")
+    .trim();
+
+const pareceTopico = (linha) => {
+  const l = linha.trim();
+  if (!l || l.length > 65) return false;
+  if (/[:]$/.test(l)) return true;
+  const palavras = l.split(/\s+/);
+  const tudoMaiusculo = l === l.toUpperCase() && /[A-ZÀ-Ü]/.test(l);
+  return tudoMaiusculo && palavras.length <= 5;
+};
 
 export default function ManualBusca({ manual }) {
   const [busca, setBusca] = useState("");
@@ -70,18 +81,28 @@ export default function ManualBusca({ manual }) {
 
   const expandirTermos = (termoBruto) => {
     const limpo = normalizar(termoBruto.trim());
-    const termos = new Set([limpo, termoBruto.trim().toLowerCase()]);
+    const palavras = limpo.split(/\s+/).filter((p) => p.length >= 2);
+    const termos = new Set([limpo, ...palavras]);
 
-    if (DICIONARIO_BG[limpo]) {
-      DICIONARIO_BG[limpo].forEach((t) => termos.add(normalizar(t)));
-    }
-    return Array.from(termos);
+    [limpo, ...palavras].forEach((chave) => {
+      if (DICIONARIO_BG[chave]) {
+        DICIONARIO_BG[chave].forEach((t) => termos.add(normalizar(t)));
+      }
+    });
+
+    return {
+      termoPrincipal: limpo,
+      termos: Array.from(termos).filter(Boolean),
+    };
   };
 
   const extrairTextosDoJson = (obj, prefixo = "") => {
     let lista = [];
     if (typeof obj === "string") {
-      lista.push({ secao: prefixo || "Regra", texto: obj });
+      const limpo = obj.trim();
+      if (limpo) {
+        lista.push({ secao: prefixo || "Regra", texto: limpo });
+      }
     } else if (Array.isArray(obj)) {
       obj.forEach((item, i) => {
         lista = lista.concat(extrairTextosDoJson(item, `${prefixo} (${i + 1})`));
@@ -95,6 +116,68 @@ export default function ManualBusca({ manual }) {
     return lista;
   };
 
+  const quebrarEmBlocosDeTopico = (texto, tituloSecaoPadrao) => {
+    const linhas = String(texto || "")
+      .split(/\r?\n/)
+      .map(limparLinha)
+      .filter(Boolean);
+
+    const blocos = [];
+    let subtituloAtual = tituloSecaoPadrao;
+    let linhasAtuais = [];
+
+    const flush = () => {
+      if (linhasAtuais.length === 0) return;
+      const corpo = linhasAtuais.join("\n").trim();
+      if (corpo.length > 10) {
+        blocos.push({
+          subtitulo: subtituloAtual,
+          conteudo: corpo,
+        });
+      }
+      linhasAtuais = [];
+    };
+
+    for (const linha of linhas) {
+      if (pareceTopico(linha) && linhasAtuais.length > 0) {
+        flush();
+        subtituloAtual = linha.replace(/:$/, "").trim();
+        linhasAtuais.push(linha);
+      } else {
+        if (pareceTopico(linha) && linhasAtuais.length === 0) {
+          subtituloAtual = linha.replace(/:$/, "").trim();
+        }
+        linhasAtuais.push(linha);
+
+        // Evita blocos gigantescos se o texto não tiver tópicos
+        const tamanhoAtual = linhasAtuais.join("\n").length;
+        if (tamanhoAtual > 1100 && /[.!?]$/.test(linha)) {
+          flush();
+        }
+      }
+    }
+
+    flush();
+    return blocos;
+  };
+
+  const contarOcorrencias = (textoNorm, termoNorm) => {
+    if (!termoNorm || !textoNorm) return 0;
+    let contador = 0;
+    let pos = textoNorm.indexOf(termoNorm);
+    while (pos !== -1) {
+      contador += 1;
+      pos = textoNorm.indexOf(termoNorm, pos + termoNorm.length);
+    }
+    return contador;
+  };
+
+  const montarPreviewCurto = (conteudo) => {
+    const linhaLimpa = conteudo.replace(/\s*\n\s*/g, " • ").trim();
+    if (linhaLimpa.length <= 180) return linhaLimpa;
+    return `${linhaLimpa.slice(0, 180).trim()}...`;
+  };
+
   const pesquisar = (termoDigitado) => {
     setBusca(termoDigitado);
 
@@ -103,70 +186,88 @@ export default function ManualBusca({ manual }) {
       return;
     }
 
-    const termosBusca = expandirTermos(termoDigitado);
-    const encontrados = [];
+    const { termoPrincipal, termos: termosBusca } = expandirTermos(termoDigitado);
+    const candidatos = [];
     const secoesExtraidas = extrairTextosDoJson(manual);
 
     secoesExtraidas.forEach(({ secao, texto }) => {
       const tituloSecao = secao
         .replace(/_/g, " ")
         .replace(/\b\w/g, (l) => l.toUpperCase());
+      const secaoNorm = normalizar(secao);
+      const blocos = quebrarEmBlocosDeTopico(texto, tituloSecao);
 
-      const blocos = texto.match(/[^.!?]+[.!?]+(?:\s|$)|.{1,600}/g) || [texto];
+      blocos.forEach((bloco, idx) => {
+        const subtituloNorm = normalizar(bloco.subtitulo);
+        const conteudoNorm = normalizar(bloco.conteudo);
+        let pontuacao = 0;
 
-      let blocoAtual = "";
-      const paragrafosAgrupados = [];
-
-      blocos.forEach((frase) => {
-        if ((blocoAtual + frase).length > 700) {
-          if (blocoAtual.trim()) paragrafosAgrupados.push(blocoAtual.trim());
-          blocoAtual = frase;
-        } else {
-          blocoAtual += " " + frase;
+        if (termoPrincipal && subtituloNorm.includes(termoPrincipal)) {
+          pontuacao += 22;
         }
-      });
-      if (blocoAtual.trim()) paragrafosAgrupados.push(blocoAtual.trim());
+        if (termoPrincipal && secaoNorm.includes(termoPrincipal)) {
+          pontuacao += 16;
+        }
+        if (termoPrincipal && conteudoNorm.includes(termoPrincipal)) {
+          pontuacao += 12;
+        }
 
-      paragrafosAgrupados.forEach((bloco, idx) => {
-        const blocoNorm = normalizar(bloco);
-        const secaoNorm = normalizar(secao);
+        termosBusca.forEach((termo) => {
+          const hitsSub = contarOcorrencias(subtituloNorm, termo);
+          const hitsSec = contarOcorrencias(secaoNorm, termo);
+          const hitsCont = contarOcorrencias(conteudoNorm, termo);
 
-        const deuMatch = termosBusca.some(
-          (t) => blocoNorm.includes(t) || (idx === 0 && secaoNorm.includes(t))
-        );
+          if (hitsSub > 0) pontuacao += hitsSub * 10;
+          if (hitsSec > 0) pontuacao += hitsSec * 7;
+          if (hitsCont > 0) pontuacao += Math.min(hitsCont, 4) * 4;
+        });
 
-        if (deuMatch) {
-          const palavras = bloco.split(/\s+/);
-          const resumoTitulo = palavras.slice(0, 6).join(" ") + "...";
+        if (pontuacao > 0) {
+          const tituloExibicao =
+            bloco.subtitulo &&
+            normalizar(bloco.subtitulo) !== normalizar(tituloSecao)
+              ? `${tituloSecao} — ${bloco.subtitulo}`
+              : bloco.subtitulo || tituloSecao;
 
-          encontrados.push({
-            chave: `${secao}-${idx}`,
-            titulo: `${tituloSecao} — ${resumoTitulo}`,
-            textoCompleto: bloco,
-            trecho: bloco.substring(0, 180) + "...",
+          candidatos.push({
+            chave: `${secao}-${bloco.subtitulo}-${idx}`,
+            titulo: tituloExibicao,
+            textoCompleto: bloco.conteudo,
+            trecho: montarPreviewCurto(bloco.conteudo),
             termosBuscados: termosBusca,
+            pontuacao,
           });
         }
       });
     });
 
-    setResultados(encontrados);
+    candidatos.sort((a, b) => b.pontuacao - a.pontuacao);
+
+    const melhorPontuacao = candidatos[0]?.pontuacao || 0;
+    const corteMinimo =
+      melhorPontuacao >= 16 ? Math.max(10, melhorPontuacao * 0.45) : 4;
+    const filtrados = candidatos
+      .filter((item) => item.pontuacao >= corteMinimo)
+      .slice(0, 5);
+
+    setResultados(filtrados.length > 0 ? filtrados : candidatos.slice(0, 3));
   };
 
   const destacarTexto = (texto, termos) => {
     if (!termos || termos.length === 0) return texto;
     const escapar = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    const regex = new RegExp(`(${termos.map(escapar).join("|")})`, "gi");
+    const ordenados = [...termos].sort((a, b) => b.length - a.length);
+    const regex = new RegExp(`(${ordenados.map(escapar).join("|")})`, "gi");
     const partes = texto.split(regex);
 
     return partes.map((parte, i) => {
-      const ehMatch = termos.some((t) => normalizar(parte) === normalizar(t));
+      const ehMatch = ordenados.some((t) => normalizar(parte) === normalizar(t));
       return ehMatch ? (
         <mark
           key={i}
           style={{
             backgroundColor: "#d4af37",
-            color: "#1a120b",
+            color: "#050505",
             padding: "0 4px",
             borderRadius: "4px",
             fontWeight: "bold",
@@ -196,39 +297,39 @@ export default function ManualBusca({ manual }) {
     >
       <input
         type="text"
-        placeholder="🔍 Pesquisar regras, setup, cards, pontos..."
+        placeholder="🔍 Pesquisar setup, montar, pontuação, cartas..."
         value={busca}
         onChange={(e) => pesquisar(e.target.value)}
         style={{
           width: "100%",
           padding: "14px 20px",
-          backgroundColor: "rgba(30, 20, 10, 0.85)",
+          backgroundColor: "rgba(12, 12, 14, 0.94)",
           backdropFilter: "blur(6px)",
-          border: "2px solid rgba(212, 175, 55, 0.7)",
+          border: "2px solid rgba(212, 175, 55, 0.75)",
           borderRadius: "12px",
-          color: "#f3f4f6",
+          color: "#f9fafb",
           fontSize: "1rem",
           outline: "none",
-          boxShadow: "0 8px 16px rgba(0,0,0,0.4)",
+          boxShadow: "0 8px 16px rgba(0,0,0,0.45)",
           boxSizing: "border-box",
           textAlign: "left",
           transition: "all 0.3s ease",
         }}
         onFocus={(e) => (e.target.style.borderColor = "#ffe894")}
-        onBlur={(e) => (e.target.style.borderColor = "rgba(212, 175, 55, 0.7)")}
+        onBlur={(e) => (e.target.style.borderColor = "rgba(212, 175, 55, 0.75)")}
       />
 
       {resultados.length > 0 && (
         <div
           style={{
             marginTop: "10px",
-            background: "rgba(20, 15, 10, 0.95)",
+            background: "rgba(8, 8, 10, 0.98)",
             backdropFilter: "blur(8px)",
-            border: "1px solid rgba(212, 175, 55, 0.4)",
+            border: "1px solid rgba(212, 175, 55, 0.45)",
             padding: "15px",
             borderRadius: "12px",
-            boxShadow: "0 10px 25px rgba(0,0,0,0.6)",
-            maxHeight: "320px",
+            boxShadow: "0 10px 25px rgba(0,0,0,0.75)",
+            maxHeight: "340px",
             overflowY: "auto",
             position: "absolute",
             top: "100%",
@@ -242,9 +343,9 @@ export default function ManualBusca({ manual }) {
               display: "flex",
               justifyContent: "space-between",
               alignItems: "center",
-              borderBottom: "1px solid rgba(212, 175, 55, 0.2)",
-              paddingBottom: "6px",
-              marginBottom: "10px",
+              borderBottom: "1px solid rgba(212, 175, 55, 0.25)",
+              paddingBottom: "8px",
+              marginBottom: "12px",
             }}
           >
             <h4
@@ -254,7 +355,7 @@ export default function ManualBusca({ manual }) {
                 fontSize: "1rem",
               }}
             >
-              📜 Trechos encontrados ({resultados.length})
+              📜 Trechos relevantes ({resultados.length})
             </h4>
 
             <button
@@ -276,7 +377,7 @@ export default function ManualBusca({ manual }) {
                 flexShrink: 0,
               }}
             >
-              ❌
+              ✕
             </button>
           </div>
 
@@ -287,15 +388,15 @@ export default function ManualBusca({ manual }) {
               style={{
                 marginBottom: "10px",
                 borderBottom: "1px solid rgba(255,255,255,0.08)",
-                paddingBottom: "8px",
-                paddingLeft: "6px",
-                paddingRight: "6px",
-                borderRadius: "6px",
+                paddingBottom: "10px",
+                paddingLeft: "8px",
+                paddingRight: "8px",
+                borderRadius: "8px",
                 cursor: "pointer",
                 transition: "background 0.2s",
               }}
               onMouseOver={(e) =>
-                (e.currentTarget.style.backgroundColor = "rgba(212, 175, 55, 0.15)")
+                (e.currentTarget.style.backgroundColor = "rgba(212, 175, 55, 0.14)")
               }
               onMouseOut={(e) =>
                 (e.currentTarget.style.backgroundColor = "transparent")
@@ -306,10 +407,10 @@ export default function ManualBusca({ manual }) {
               </strong>
               <p
                 style={{
-                  fontSize: "0.85rem",
-                  color: "#d1d5db",
-                  margin: "4px 0 0 0",
-                  lineHeight: "1.4",
+                  fontSize: "0.86rem",
+                  color: "#e5e7eb",
+                  margin: "5px 0 0 0",
+                  lineHeight: "1.45",
                 }}
               >
                 {destacarTexto(item.trecho, item.termosBuscados)}
@@ -328,7 +429,7 @@ export default function ManualBusca({ manual }) {
             left: 0,
             width: "100vw",
             height: "100vh",
-            backgroundColor: "rgba(0, 0, 0, 0.75)",
+            backgroundColor: "rgba(0, 0, 0, 0.92)",
             backdropFilter: "blur(5px)",
             display: "flex",
             justifyContent: "center",
@@ -341,15 +442,15 @@ export default function ManualBusca({ manual }) {
           <div
             onClick={(e) => e.stopPropagation()}
             style={{
-              backgroundColor: "#1a120b",
+              backgroundColor: "#050505",
               border: "2px solid #d4af37",
               borderRadius: "16px",
               width: "100%",
-              maxWidth: "700px",
-              maxHeight: "80vh",
+              maxWidth: "720px",
+              maxHeight: "82vh",
               display: "flex",
               flexDirection: "column",
-              boxShadow: "0 15px 35px rgba(0,0,0,0.8)",
+              boxShadow: "0 15px 40px rgba(0,0,0,0.95)",
               padding: "25px",
               boxSizing: "border-box",
             }}
@@ -361,7 +462,7 @@ export default function ManualBusca({ manual }) {
                 alignItems: "center",
                 borderBottom: "1px solid rgba(212, 175, 55, 0.3)",
                 paddingBottom: "12px",
-                marginBottom: "15px",
+                marginBottom: "16px",
               }}
             >
               <h3 style={{ color: "#ffe894", margin: 0, fontSize: "1.2rem" }}>
@@ -371,8 +472,8 @@ export default function ManualBusca({ manual }) {
                 type="button"
                 onClick={() => setSecaoAtiva(null)}
                 style={{
-                  background: "rgba(170, 59, 255, 0.2)",
-                  border: "1px solid #c084fc",
+                  background: "rgba(212, 175, 55, 0.16)",
+                  border: "1px solid #d4af37",
                   color: "#fff",
                   borderRadius: "50%",
                   width: "32px",
@@ -392,9 +493,9 @@ export default function ManualBusca({ manual }) {
             <div
               style={{
                 overflowY: "auto",
-                color: "#e5e7eb",
+                color: "#f3f4f6",
                 fontSize: "1.05rem",
-                lineHeight: "1.7",
+                lineHeight: "1.8",
                 textAlign: "left",
                 paddingRight: "10px",
                 whiteSpace: "pre-line",
@@ -409,7 +510,7 @@ export default function ManualBusca({ manual }) {
                 onClick={() => setSecaoAtiva(null)}
                 style={{
                   backgroundColor: "#d4af37",
-                  color: "#1a120b",
+                  color: "#050505",
                   border: "none",
                   padding: "10px 20px",
                   borderRadius: "8px",

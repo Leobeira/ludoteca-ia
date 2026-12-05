@@ -1,0 +1,964 @@
+AS LEIS DE
+Usando este Manual
+Root possui dois tipos de manuais: este manual de regras
+e oguia aprenda ajogar . Se vocêprefere um estilo mais
+coloquial echeio de exemplos, leia oguia aprenda ajogar .
+Se vocêprefere aprender com regras formais eestritamen -
+te definidas em um formato conciso, leia este livro. No guia
+ aprenda ajogar vocêtambém encontraráinstruções sobre
+ouso do mapa do inverno ecomo jogar com as diversas
+misturas de raças equantidades de jogadores.
+Quinta Versão (13/07/2020)
+1
+
+Textos em maiúsculas sãotermos-chave I Efeito Obrigatório. Quando vocêfor instruído apara ojogo. Textos em itálico sãodescartar ou entregar cartas de raposa, coelho ou
+lembretes eesclarecimentos. Ícones das rato, vocêdeve tratar suas cartas de pássaro como
+facções destacam regras que sãoalteradas sendo do naipe instruído.
+pelas Regras da Facção e Habilidades. II Substituição Reversa. Se vocêfor instruído agastar, descartar, tomar ou dar uma carta de pás -
+saro, vocênão pode substituí-la por outro naipe.
+1. Regras de Ouro 2.1.2 Comprar do baralho compartilhado. Sempre que
+1.1 Conflito de Regras vocêfor instruído acomprar uma carta, compre - -ado baralho compartilhado. Se nãoexistem mais
+1.1.1 Precedência. Se otexto de uma carta conflita com cartas deste baralho, embaralhe novamente omonte
+otexto nas Leis de Root, otexto da carta tem prece - de descarte formando um novo baralho de compra
+dência. Se otexto no guia aprenda ajogar conflitar compartilhado.
+com otexto nas Leis de Root, as Leis de Root tem
+precedência. Se vocêpuder seguir uma regra geral e 2.1.3 Gastar ou descartar. Sempre que vocêfor instruí -
+uma regra de facção, siga ambas; caso nãoseja possí - do adescartar ou gastar uma carta, coloque-avel, siga aregra da facção. no monte de descarte comum, amenos que seja
+1.1.2 Uso do nãopode . Qualquer regra que contenha uma carta de domínio (3.3). L Ltexto nãopode ou variações é absoluta. Ela não 2.1.4 Revelar Cartas. Sempre que vocêfor instruído are -
+pode ser substituída por nenhuma outra regra, exce - velar uma carta, coloque-aem sua área de jogo (2.6).
+to quando explicitamente instruído. 2.1.5 Cartas de Emboscada. Existem cinco cartas de
+1.1.3 Efeitos Simultâneos. Se dois efeitos ocorrerem simul - emboscada : um rato, um coelho, uma raposa edois
+taneamente, ojogador que tem avez no turno escolhe pássaros. Vocêpode usar uma carta de emboscada
+aordem de resolução, salvo explicitado contrário. pelo seu naipe, porémela nãopossui um efeito para
+1.1.4 Uso de Tratar Como . Se vocêfor instruido atratar ser criado. Vocêtambém pode usar uma destas car -
+alguma coisa como outra, aprimeira passa apossuir tas durante uma batalha para causar danos (4.3.1).
+todas as propriedades da segunda. (Por exemplo, caso 2.1.6 Cartas de Domínio. Existem quatro cartas de domínio,
+ojogador do Malandro trate guerreiros como seus quando uma para cada naipe. Vocêpode usar uma carta de do -
+se move para uma clareira simpática da aliança, então omínio pelo seu naipe, porémela nãopossui um efeito
+jogador do Malandro causa Ultraje eele deveráentregar para ser criado. Vocêtambém pode usar uma para al -
+acarta correspondente.) terar permanentemente suas condições de vitória (3.3).
+1.2 Informações Públicas e Privadas 2.2 Clareiras e Caminhos
+1.2.1 Mão. Os jogadores sópodem revelar cartas de Omapa da Floresta da Madeira é composto de diversas
+suas mãos se explicitamente instruídos desta for - clareiras ligadas por caminhos .
+ma, porém aquantidade de cartas em suas mãos é
+de conhecimento público. O O 2.2.1 Adjacência. Uma clareira é adjacente atodas as demais
+1.2.2 Descarte. Omonte de descarte pode ser verificado clareiras ligadas diretamente aela por um caminho. D D
+aqualquer momento do jogo. 2.2.2 Naipe. Cada clareira possui um naipe : rato, coelho
+ou raposa.
+1.3 Negociações e Acordos 2.2.3 Locais. Cada clareira possui uma quantidade de
+1.3.1 Acordos. Os jogadores estãolivres para discuti - locais , mostrados como caixas brancas. Sempre
+rem ojogo durante toda apartida, porémnenhum que um jogador posicionar uma construção, ela
+acordo firmado entre eles é obrigatório. ocuparáum local vazio. Vocênão pode posicionar
+1.3.2 Cartas. Os jogadores sópodem entregar cartas para uma construçãoem uma clareira sem locais vagos.
+outros jogadores quando explicitamente instruídos. 2.2.4 Ruínas. Locais demarcados com um pequeno
+ R começam apartida cobertos com ruínas. Ruí -
+1.4 Jogadores e Facções nas sópodem ser removidas pela açãode explora -
+Para fins de simplificação, a Lei se refere ajogadores, não ação dos Malandros (9.5.3).
+facções. Contudo, efeitos de jogo (como habilidades eefeitos
+contínuos) sãopropriedades das facções, nãodos jogadores. 2.3 Rios
+Quando controlar peças de uma facçãodiferente da sua, o Muitas clareiras sãoligadas por rios . Por definição,
+jogador deve seguir as regras daquela facção, exceto caso rios nãosão caminhos, mas podem ser tratados como
+explicitamente instruido de outra forma. sendo caso explicitamente instruído desta forma. Os
+rios nãodividem clareiras ou florestas. O O
+1.5 Estrutura do Jogo
+Cada turno é organizado em 3 fases: Amanhecer, Dia e Anoite - 2.4 Florestas
+cer. Assim que ojogador ativo completar estas 3 fases, opróxi - Áreas do mapa cercadas por caminhos eclareiras sãomo jogador, em sentido horário, começaseu turno, realizando chamadas de florestas.
+as mesmas 3 fases eassim por diante. Ojogo continua dessa
+forma atéque um dos jogadores alcance avitória (3.1). 2.4.1 Adjacência. Uma floresta é adjacente atodas as
+clareiras que encostam nela sem precisar cruzar
+uma estrada, etambém atodas as florestas separa -
+2. Termos Chave e Conceitos das dela por apenas um caminho.
+2.1 Cartas
+Cada carta possui um naipe: pássaro, raposa, coelho ou 2.5 Peças
+rato. Amaioria das cartas tambémpossui um efeito que Cada facçãopossui um conjunto de peças que encontra -
+pode se criar (4.1). -se listado no verso de seu tabuleiro de facção. Todas as
+2.1.1 Pássaros sãocuringas. Vocêsempre pode tratar peças estãolimitadas nas quantidades que vem com ojogo. Se vocêfor instruído aposicionar, tomar ou remo -
+2 uma carta de pássaro como uma carta de outro nai - pe, mesmo quando vocêgastar, tomar ou entregar ver uma peça, mas nãopuder fazê-lo, vocêdeve posicionar,
+múltiplas cartas do mesmo naipe. L Ltomar ou remover omáximo que consiga.
+
+2.5.1 Guerreiros. Se vocêfor instruído aposicionar um I Carta de domínio do rato, coelho ou raposa.
+guerreiro, pegue-ode seu suprimento. Se um de Vocêganha apartida imediatamente caso, no
+seus guerreiros for removido, retorne-opara seu Amanhecer de seu turno, vocêseja ogovernante
+suprimento. (Opeão do Malandro não é um guerreiro em 3 clareiras cujo naipe combine com acarta
+enão pode ser removido.) M M L Lde domínio ativada
+2.5.2 Construções. Se vocêfor instruído aposicionar uma
+construção, pegue aconstrução mais à esquerda da II Carta de domínio do pássaro. Vocêganha atrilha em seu tabuleiro de facção. Se uma de suas partida imediatamente caso, no Amanhecer de
+construções for removida, retorne-apara oespaço va - seu turno, vocêseja ogovernante em 2 clareiras
+zio mais à direita da trilha em seu tabuleiro de facção. em cantos opostos.
+2.5.3 Marcadores. Se vocêfor instruído aposicionar um mar - 3.3.2 Cartas Ativadas. Uma carta de domínio ativa nãocador, pegue-odo espaçomais à esquerda da respectiva conta no limite de cartas de mão enão pode ser
+trilha em seu tabuleiro de facção, caso haja, ou do seu
+suprimento. Se um de seus marcadores for removido, removida do jogo. Vocênão pode substituir uma
+retorne-opara oespaço livre mais à direita da sua res - carta de domínio ativa por outra.
+pectiva trilha, caso haja, ou para seu suprimento. M M O O 3.3.3 Gastando pelo Naipe. Uma carta de domínio pode ser
+2.5.4 Itens. Se vocêfor instruído apegar um item, pegue - gasta pelo seu naipe. Contudo, ela não é colocada no
+-odo suprimento compartilhado presente no mapa, descarte, mas sim, posicionada ao lado do mapa, mos -
+eposicione-ono espaçopara itens artesanais no seu trando que ela estádisponível para ser tomada. L Ltabuleiro de facção. Se vocêfor instruído aremover
+um item, retorne-opara acaixa do jogo. V V 3.3.4 Tomando Cartas Disponíveis. Durante o Dia de
+seu turno vocêpode tomar uma carta de domínio
+2.5.5 Outros. Se vocêfor instruido ausar quaisquer outras pe - disponível para sua mão, gastando uma carta de
+ças (peões, marcadores etc.) , siga as instruções explicitadas. mesmo naipe para fazê-lo.
+2.6 Área de Jogo
+Aárea de jogo de um jogador é aregião no entorno 4. Ações Chave
+do seu tabuleiro de facção. Cartas em sua área de jogo
+sópodem ser gastas, descartadas ou usadas para outros 4.1 Criando
+propósitos caso explicitamente instruido desta forma. Vocêpode criar amaioria das cartas direto de sua mãopara ganhar um efeito imediato ou um efeito permanente.
+2.7 Inimigos
+Inimigos referem-se aqualquer facçãoque nãoesteja 4.1.1 Custo. Para criar uma carta vocêdeve ativar peças ar -
+em coalizãocom você (9.2.8). tesanais dos naipes listados no canto inferior esquerdo
+2.8 Governante da mesma. Onaipe de uma peçaartesanal correspon -
+Ogovernante de uma clareira é ojogador com amaior de à sua clareira. Cada peçaartesanal pode ser ativada
+quantidade total de guerreiros econstruções nesta clareira apenas uma vez por turno. Uma interrogaçãoem 3 co -
+(marcadores epeões nãocontribuem para decidir ogovernante) . res denota uma peçaartesanal de qualquer naipe. V V O O
+Se existe um empate entre os jogadores em uma clareira,
+entãonão existe um governante nesta clareira. E E V V L L 4.1.2 Efeitos Imediatos. Quando vocêcria um efeito ime -
+diato, vocêdeve resolver este efeito edescartar acarta.
+Se ela mostra um item, pegue oitem correspondente
+3. Vitória
+do suprimento compartilhado eposicione-ono espa -
+3.1 Como Ganhar çopara itens artesanais de seu tabuleiro de facção. Se
+Oprimeiro jogador aconseguir 30 pontos de vitória acarta mostra um item nãodisponível no suprimento
+vence apartida imediatamente. Caso mais de um jogador compartilhado, entãoela nãopode ser criada. E E V Vconsiga 30 ou mais pontos de vitória simultaneamente, 4.1.3 Efeitos Permanentes. Quando vocêcria um efeito
+então ojogador que tem arodada atual é ovencedor. permanente, coloque-oem sua área de jogo. Você
+3.2 Ganhando Pontos de Vitória poderáusar estes efeitos do modo como estãodes -
+Cada facçãopossui uma forma única de ganhar pontos critos nas cartas.
+de vitória, porémtodas as facções podem receber PVs 4.1.4 Sem Repetição. Vocênão pode criar um efeito
+das seguintes formas. permanente no caso de você jápossuir um efeito
+3.2.1 Removendo Construções ou Marcadores. Sem - permanente idêntico na sua área de jogo.
+pre que vocêremover uma construçãoou marca -
+dor inimigo vocêrecebe 1 PV. 4.2 Movimento
+3.2.2 Criando Itens. Sempre que vocêcriar um item Quando vocêse move , vocêpode pegar uma quantidade
+(4.1) vocêrecebe tantos PVs quantos mostrados qualquer, maior que zero, de guerreiros seus, ou seu peão,
+na respectiva carta. E Eremovendo-os de uma clareira elevando-os para uma
+clareira adjacente.
+3.3 Cartas de Domínio
+Obaralho de cartas possui 4 cartas de domínio, as 4.2.1 Vocêdeve Governar. Para realizar um movimento,
+quais podem ser usadas para ganhar ojogo sem que ovocêdeve ser ogovernante da clareira de origem,
+jogador tenha atingido 30 PVs. da clareira de destino ou de ambas. V V O O C C
+3.3.1 Ativar. Durante o Dia, se vocêpossui pelo menos 4.2.2 Sem Limite de Movimentos. Uma peçapode ser
+10 PVs, vocêpode ativar uma carta de domínio movida uma quantidade qualquer de vezes duran -
+de sua mão, posicionando-aem sua área de jogo. te um turno. Se vocêfor instruído arealizar múl -
+Remova seu marcador de pontos da trilha de pon - tiplos movimentos, vocêpode mover omesmo
+tuação. Vocênão irámais receber PVs. V Vgrupo ou grupos separados de guerreiros. 3
+
+5. Preparação
+5.1 Preparação Padrão
+5.1.1 1 Passo: Atribuir Facções e Jogador Inicial. Atri -
+bua uma facçãopara cada jogador, por qualquer mé -
+todo que vocêescolha. As facções viáveis sãodepen -
+dentes da quantidade de jogadores eestão listadas em
+combinações de facções (Apêndice A). Determine
+ojogador inicial e aposição dos jogadores na mesa de
+forma aleatória. Cada jogador recebe otabuleiro de
+facçãoda facçãoque lhe foi atribuída etodas as peças
+listadas no verso de seu tabuleiro de facção.
+5.1.2 2 Passo: Posicione os Marcadores de Pontos.
+4.3 Batalha Cada jogador posiciona seu marcador de pontos na
+Quando vocêvai para abatalha , escolha uma clareira trilha de pontuação, sobre ovalor 0 (zero).
+onde vocêpossua guerreiros ou seu peãocomo aclarei -
+ra da batalha. Você é oatacante . Escolha outro joga - 5.1.3 3 Passo: Compre sua Mão Inicial. Se vocêestádor presente na clareira da batalha para ser odefensor . jogando uma partida com 2 jogadores, remova as
+4 cartas de domínio do jogo. Embaralhe as cartas
+4.3.1 1 Passo: Defensor pode Emboscar. Odefen - restantes. Cada jogador compra 3 cartas.
+sor pode jogar 1 carta de emboscada correspon -
+dente à clareira da batalha. Caso aemboscada 5.1.4 4 Passo: Posicionar Ruínas. Posicione uma ruína em
+nãotenha sido frustrada, odefensor causa 2 da - cada local do mapa que possua um R (4 locais no total).
+nos imediatamente. Depois, odefensor descarta
+acarta de emboscada. Caso nãosobre nenhum 5.1.5 5 Passo: Forme o Suprimento de Itens. Posicione
+guerreiro ou peãoatacante, abatalha termina. estes itens nos espaços correspondentes, presentes no
+I Emboscada Frustrada. Depois do defensor jo - topo do mapa: 2 M , 2 B , 1 C , 1 H , 2 S , 2 T , 2 X .
+gar uma carta de emboscada, oatacante pode 5.1.6 6 Passo: Demais Componentes. Distribua cartas
+cancelar seu efeito jogando, também, uma car - de resumo das facções eposicione os 2 dados pró -
+ta de emboscada correspondente à clareira da ximos ao mapa.
+batalha. (Odefensor ainda deve descartar sua car - 5.1.7 7 Passo: Prepare as Facções. Na ordem alfabética
+ta de emboscada) . de acordo com aletra presente na seçãode prepara -
+4.3.2 2 Passo: Role os Dados e Danos Adicionais. çãodos tabuleiros de facção, cada jogador segue a
+Role ambos os dados. Oatacante causarádanos preparaçãode sua facção, aqual também é mostra -
+iguais ao maior resultado e odefensor, iguais ao da na seçãode regras de sua facçãonos manuais. V Vmenor resultado. Caso ambos os dados mostrem
+omesmo resultado, tanto oatacante quanto o 6. Marqueses M Mdefensor causarão amesma quantidade de dano.
+(Note que overbo estáno futuro, pois odano sóserá 6.1 Resumo
+realmente causado no 3 Passo) . A A Os Marqueses ocupam a Floresta da Madeira equerem
+I Dano Máximo. Amaior quantidade de dano transformá-la em um complexo industrial euma forçamili -
+que vocêpode causar na rolagem dos dados tar. Cada vez que os Marqueses erguem uma de suas cons -
+é igual aquantidade de guerreiros que vocêtruções oficina, serraria ou recrutador eles ganham PVs.
+possui na clareira da batalha, independente Quanto mais construções do mesmo tipo eles possuírem
+de ser oatacante ou odefensor. V Vno mapa, mais PVs eles recebem. Contudo, para manter as
+II Danos Adicionais. Depois de saber os danos construções contínuas, os Marqueses devem possuir uma
+gerados pela rolagem dos dados, tanto oatacan - economia de madeira forte einterconectada.
+te quanto odefensor podem somar danos adi -
+cionais , usando habilidades especiais ou outros 6.2 Regras da Facção e Habilidades
+efeitos presentes em sua área de jogo. Odano 6.2.1 Criando. Os Marqueses sópodem criar durante oadicional nãoestálimitado pela quantidade de Dia, ativando suas oficinas.
+guerreiros presentes na clareira da batalha.
+6.2.2 A Torre da Guarda. Apenas os Marqueses podem
+III Indefeso. Se odefensor nãopossuir nenhum posicionar peças na clareira que possui atorre da
+guerreiro na clareira da batalha, então oata - guarda (mas peças podem ser movidas para esta clareira) .
+cante causa um dano adicional. V V Se atorre da guarda é removida, ela retorna para a
+4.3.3 3 Passo: Causando Danos. Tanto oatacante caixa do jogo.
+quanto odefensor causam danos simultaneamen -
+te. Cada dano causado remove uma peça. Ojo - 6.2.3 Hospitais de Batalha. Sempre que qualquer quan -
+gador que estárecebendo odano escolhe qual de tidade de guerreiros Marqueses forem removidos de
+suas peças seráremovida da clareira da batalha, uma clareira, os Marqueses podem gastar uma carta
+mas todos os seus guerreiros devem ser removi - com naipe correspondente aclareira destes guerreiros
+dos antes de qualquer construçãoou marcadores. para posicioná-los na clareira com a Torre da Guarda.
+Construções emarcadores poderão, então, ser re -
+tirados em qualquer ordem. (Vocêganha 1 PV para
+4 cada construçãoou marcador inimigo removido.)
+
+6.3 Preparação
+6.3.1 1 Passo: Receber Guerreiros e Madeira. Forme 7. Dinastia das Rapinas E Eum suprimento de 25 guerreiros e 8 madeiras pró - 7.1 Resumo
+ximos de você. As Rapinas querem restaurar seu antigo status de glória
+6.3.2 2 Passo: Posicione a Torre da Guarda. Posicio - na Floresta da Madeira, retomando ocontrole das clarei -
+ne atorre da guarda em uma das 4 clareiras pre - ras. Durante seu anoitecer, as Rapinas marcam PVs ba -
+sentes nos cantos do mapa. seados na quantidade de ninhos no mapa. Quanto maior
+6.3.3 3 Passo: Guarnição. Posicione um guerreiro em sua presençano mapa, maiores seus ganhos. Contudo, as
+cada clareira, exceto na clareira diagonalmente Rapinas sãolimitadas pelos seus decretos , um conjunto
+oposta aquela que encontra-se atorre da guarda. sempre crescente de ações obrigatórias prometidas por
+seu líder . Acada novo turno elas devem realizar todas
+6.3.4 4 Passo: Posicione as Construções Iniciais. Posi - as ações de seu decreto ou entrar em tumulto .
+cione 1 serraria, 1 oficina e 1 recrutador. Vocêpode
+posicioná-las na clareira com atorre da guarda ou 7.2 Regras da Facção e Habilidades
+nas clareiras adjacentes aesta, em qualquer combi -
+nação (nãoprecisam ser todas na mesma clareira) . 7.2.1 Criar. As Rapinas criam antes de resolver os decretos,
+durante odia, atravésda ativaçãode seus ninhos.
+6.3.5 5 Passo: Preencha as Trilhas de Construção. Po -
+sicione as construções restantes (5 serrarias, 5 ofici - 7.2.2 Lordes da Floresta. As Rapinas governam uma clarei -
+nas e 5 recrutadores) nos espaços correspondentes da ra apartir do momento que estejam empatadas pela
+trilha de construções, cobrindo todos os espaços, maior quantidade combinada de guerreiros econstru -
+exceto oespaço mais aesquerda de cada trilha. ções nela. Elas nãogovernam clareiras vazias. L L
+7.2.3 Desprezo pelo Comércio. Sempre que uma Rapi -
+6.4 Amanhecer na criar um item, ela ignora ovalor em PVs mos -
+Posicione uma madeira em cada serraria presente no tabuleiro. trados nele, recebendo somente 1 PV.
+6.5 Dia 7.3 Preparação
+Primeiro, vocêpode acionar oficinas para criar cartas da sua
+mão. Depois, vocêpode realizar atétrês ações - mais uma 7.3.1 1 Passo: Receber Guerreiros. Forme um supri -
+açãopor carta de pássaro que vocêgastar (eque nãoseja parte mento de 20 guerreiros próximos de você.
+de outra ação) - em qualquer ordem ou combinação. 7.3.2 2 Passo: Posicione Ninhos e Guerreiros Iniciais.
+Posicione 1 ninho e 6 guerreiros na clareira diago -
+6.5.1 Batalha. Inicie abatalha nalmente oposta à clareira onde encontra-se atorre
+6.5.2 Marcha. Realize até 2 movimentos. da guarda. Caso os Marqueses nãoparticipem des -
+6.5.3 Recrutamento. Posicione 1 guerreiro em cada re - ta partida, posicione estas peças em qualquer uma
+crutador. Você sópode realizar esta açãouma vez das clareiras dos cantos do mapa.
+por rodada. 7.3.3 3 Passo: Escolha o Líder. Escolha uma das qua -
+tro cartas de líder das rapinas e acoloque no espa -
+6.5.4 Erguer. Posicione uma construção. çopara acarta do líder de seu tabuleiro de facção.
+I Escolha a Construção. Escolha se vocêquer er - Deixe as demais 3 cartas, com afrente para cima,
+guer uma serraria, oficina ou recrutador. Pegue empilhadas ao seu lado.
+aconstrução mais à esquerda da trilha escolhida 7.3.4 4 Passo: Aloque os Vizires. Posicione as duas car -
+de seu tabuleiro de facção. Observe ocusto de tas de vizires leais, mostrando seu naipe, nas colu -
+construçãomostrado na coluna logo acima. nas de decretos acima do seu tabuleiro de facção,
+II Escolha a Clareira e Pague os Custos. Escolha conforme descrito na carta de líder.
+qualquer clareira que vocêgoverne. Remova tan - 7.3.5 5 Passo: Preencha as Trilhas de Ninhos. Posicione
+tas madeiras quanto ocusto da nova construção, os ninhos restantes nos espaços correspondentes da
+provenientes da clareira escolhida, clareiras vizi - trilha de ninhos, cobrindo todos os espaços, exceto
+nhas que vocêgoverne eclareiras que vocêgover - oespaço mais à esquerda desta trilha.
+ne, conectadas à clareira escolhida por qualquer
+quantidade de outras clareiras que vocêgoverne. 7.4 Amanhecer
+III Posicione a Construção e Receba PVs. Posi - Seu Amanhecer possui 3 etapas, realizadas na ordem aseguir.
+cione aconstrução escolhida na clareira esco - 7.4.1 Ordens Emergenciais. Se vocênão tiver nenhuma
+lhida ereceba tantos PVs quanto mostrados carta em sua mão, compre uma carta.
+no espaçode seu tabuleiro de facçãode onde a 7.4.2 Adicione ao Decreto. Vocêdeve adicionar 1 ou 2
+construçãofoi retirada. cartas ao decreto, mas apenas uma delas pode ser
+6.5.5 Hora Extra. Gaste uma carta correspondente à uma carta de pássaro. Vocêpode colocar cada uma
+clareira de uma serraria, eposicione um marcador das cartas em qualquer uma das colunas, ecada co -
+de madeira ali. luna pode ter qualquer quantidade de cartas.
+6.6 Anoitecer 7.4.3 Um Novo Ninho. Se vocênão possui nenhum ni -
+Compre 1 carta, mais 1 para cada bônus de compra nãonho no mapa, posicione um ninho e 3 guerreiros
+coberto. Depois, se vocêpossuir mais que 5 cartas na na clareira com amenor quantidade de guerreiros
+mão, descarte quaisquer cartas atéque reste apenas 5. eonde todas estas peças possam ser posicionadas.
+5
+
+7.5 Dia 7.8.4 Déspota. Os vizires leais começam em Mover e
+Seu Dia possui dois passos, realizados na ordem abaixo. Construir. Sempre que vocêremover, durante
+7.5.1 Criar. Vocêpode ativar ninhos para criar cartas uma batalha, ao menos uma construçãoinimiga
+da sua mão. ou marcador, vocêrecebe 1 PV.
+7.5.2 Resolver o Decreto. Vocêdeve resolver odecreto,
+começando pela coluna esquerda eseguindo para 8. Aliançada Floresta A A
+adireita. Em cada coluna vocêdeve resolver todas
+as cartas, mas em qualquer ordem. Para cada carta 8.1 Resumo
+vocêdeve realizar aação correspondente asua colu - A Aliançada Floresta da Madeira trabalha para ganhar
+na. Se vocênão puder realizar completamente uma asimpatia das várias criaturas da Floresta da Madeira
+ação, vocêimediatamente cai em tumulto (7.7). que estãodescontentes com suas condições atuais. Cada
+I Recrutar. Posicione um guerreiro em uma cla - vez que a Aliançaposiciona um marcador de simpatia ,
+reira com ninho na qual onaipe corresponda ela pode receber PVs. Quanto mais simpatia existir no
+ao naipe da carta. mapa, mais PVs ela recebe. Ganhar asimpatia do povo
+requer apoiadores . Estes apoiadores tambémpodem
+II Mover. Mova pelo menos um guerreiro partin -
+do de uma clareira qualquer cujo naipe corres - ser usados para fins violentos, incitando rebeliões por
+ponda ao naipe da carta. toda afloresta. Quando uma revolta explode, a Aliançaestabeleceráuma base . Bases permitem à Aliançatrei -
+III Batalha. Inicie uma batalha em uma clareira qual - nar oficiais que aumentam sua flexibilidade militar.
+quer cujo naipe corresponda ao naipe da carta.
+IV Construir. Posicione um ninho em uma clareira 8.2 Regras da Facção e Habilidades
+qualquer que vocêgoverne, cujo naipe correspon -
+da ao naipe da carta eque nãopossua um ninho. 8.2.1 Criando. A Aliançacria durante odia, atravésda
+ativaçãode seus marcadores de simpatia.
+7.6 Anoitecer 8.2.2 Guerrilha. Como defensor em uma batalha, a Alian -
+Seu Anoitecer possui dois passos, realizados na ordem abaixo. çairácausar danos igual ao maior valor rolado, e o
+7.6.1 Receber PVs. Receba tantos PVs quanto mostra - atacante, ao menor valor rolado.
+dos no espaçomais à direita edescoberto da trilha
+de ninhos de seu tabuleiro de facção. 8.2.3 Baralho de Apoiadores. Para realizar várias ações, a
+7.6.2 Compre e Descarte. Compre 1 carta, mais 1 para Aliançagasta apoiadores , que sãoas cartas em seu
+cada bônus de compra nãocoberto. Depois, se baralho de apoiadores. Apoiadores sópodem ser
+vocêpossuir mais que 5 cartas na mão, descarte utilizados pelos seus naipes enão contam na quan -
+quaisquer cartas atéque reste apenas 5. tidade de cartas na mão. Apoiadores permanecem
+com overso para cima, mas a Aliançapode olhar as
+7.7 Tumulto cartas sempre que quiser.
+Caso vocênão consiga realizar completamente uma I Capacidade. Se a Aliançanão possui nenhuma
+açãodo decreto (7.5.2), por qualquer razãoque seja, base no mapa, então obaralho de apoiadores
+vocêcai em tumulto. pode comportar apenas 5 cartas. Caso a Aliança
+7.7.1 1 Passo: Humilhar. Perca 1 PV por carta de pás - fosse receber um apoiador, eseu limite jáesteja
+saro (incluindo os vizires leais) presentes no decreto. completo, entãoesta carta é descartada. Se qual -
+7.7.2 2 Passo: Expurgar. Descarte todas as cartas do quer base encontra-se no mapa, entãoesta capa -
+decreto, exceto os vizires leais. cidade é ilimitada.
+7.7.3 3 Passo: Destituir. Vire com aface para baixo 8.2.4 Removendo Bases. Sempre que uma base é removi -
+sua carta de líder atual eescolha, entre os restan - da, a Aliançadeve descartar todos os apoiadores do
+tes com aface para cima, um novo líder, posicio - naipe correspondente (incluindo pássaros) , eremover
+nando-oem seu tabuleiro de facção. Posicione as metade de seus oficiais (arredondado para cima) . Caso aduas cartas de vizires leais nas colunas de decretos Aliançanão possua mais bases no mapa eseu baralho
+conforme descrito no novo líder . de apoiadores tenha mais de 5 cartas, entãoela deve
+I Uma nova ninhada. Caso vocêtenha que es - descartar cartas deste baralho atéchegar no limite de 5.
+colher um novo líder, mas nenhum esteja com 8.2.5 Marcadores de Simpatia. A Aliançapossui 10
+aface virada para cima, vire todos novamente marcadores de simpatia.
+com aface para cima. I Limites de Colocação. Cada clareira suporta
+7.7.4 4 Passo: Descansar. Termine o Dia ecomece oapenas 1 marcador de simpatia.
+anoitecer. II Terminologia. Uma clareira simpática é
+7.8 Referência para os Líderes uma que possua um marcador de simpatia.
+As Rapinas possuem quatro cartas de líder. Uma clareira neutra é uma que nãopossua
+um marcador de simpatia.
+7.8.1 Construtor. Os vizires leais começam em Recrutar
+e Mover. Sempre que vocêcriar, vocêignora ahabi - 8.2.6 Ultraje. Sempre que outro jogador remover um mar -
+lidade especial de desprezo pelo comércio (7.2.3). cador de simpatia ou mover guerreiros (lembre-se que opeão do Malandro não é um guerreiro) para uma clareira
+7.8.2 Carismático. Os vizires leais começam em Recrutar esimpática, ele deve colocar uma carta de sua mãodo
+Batalha. Sempre que vocêrealizar uma açãode recrutar, naipe correspondente à clareira afetada, no baralho de
+vocêdeve posicionar 2 guerreiros no lugar de apenas 1. apoiadores. Caso ele nãopossua cartas corresponden -
+7.8.3 Comandante. Os vizires leais começam em Mover tes (incluindo de pássaro) , entãoele deve mostrar amão
+para a Aliança e a Aliançacompra uma carta do baralho
+6 e Batalha. Em batalhas como atacante, vocêcausa
+1 dano adicional. compartilhado eadicionar ao baralho de apoiadores.
+
+8.3 Preparação 8.6 Anoitecer
+8.3.1 1 Passo: Receber Guerreiros. Forme um supri - Seu Anoitecer possui dois passos, realizados na ordem
+mento de 10 guerreiros próximos de você. abaixo.
+8.3.2 2 Passo: Posicione Bases. Posicione suas 3 bases nos 8.6.1 Operações Militares. Vocêpode realizar as ações
+locais correspondentes de seu tabuleiro de facções. aseguir, em qualquer ordem ou combinação, tantas
+vezes quanto oficiais vocêpossui.
+8.3.3 3 Passo: Preencha a Trilha de Simpatia. Posi -
+cione seus 10 marcadores de simpatia na trilha I Mover. Realize 1 movimento.
+correspondente de seu tabuleiro de facção. II Batalha. Inicie uma batalha.
+8.3.4 4 Passo: Receba Apoiadores. Compre 3 cartas e III Recrutar. Posicione 1 guerreiro em qualquer
+coloque-as, com overso para cima, como seu ba - clareira com uma base.
+ralho de apoiadores. IV Organizar. Remova um de seus guerreiros pre -
+sentes em uma clareira neutra, posicione um mar -
+8.4 Amanhecer cador de simpatia lá ereceba os PVs mostrados
+Seu Amanhecer possui duas fases, realizadas na ordem no espaçorevelado de seu tabuleiro de facção.
+aseguir.
+8.6.2 Compre e Descarte. Compre 1 carta, mais 1 para
+8.4.1 Revolta. Remova peças inimigas eposicione uma
+base eguerreiros, conforme mostrado aseguir. cada bônus de compra nãocoberto. Depois, se
+vocêpossuir mais que 5 cartas na mão, descarte
+Vocêpode revoltar-se quantas vezes quiser . quaisquer cartas atéque reste apenas 5.
+I Escolha uma Clareira. Uma clareira simpática
+que nãopossua uma base ecujo naipe corresponda 9. Malandro V V
+auma base que vocêainda nãotenha construído.
+II Gaste Apoiadores. Gaste 2 apoiadores corres - 9.1 Resumo
+pondentes ao naipe da clareira escolhida. O Malandro joga em todos os lados do conflito enquanto se
+aventuram em tarefas para aumentar sua fama na Flo -
+III Resolver o Efeito. Remova todas as peças ini - resta da Madeira. Cada vez que o Malandro melhora
+migas da clareira escolhida. Entãoposicione sua relaçãocom outra facçãoou remove um guerreiro
+abase correspondente aclareira bem como pertencente auma facçãohostil aele, ele recebe PVs.
+guerreiros em quantidade igual ao número de Ele tambémpode completar tarefas para receber PVs.
+clareiras simpáticas correspondentes ao naipe Para mover-se eagir efetivamente, o Malandro precisa
+da base. Finalmente, posicione 1 guerreiro na gerenciar seu conjunto de itens , expandindo sua sele -
+seçãode Oficiais. Este guerreiro é, agora, um çãoatravés da exploraçãode ruínas na floresta, eofere -
+oficial . (Lembre-se de receber 1 PV para cada cendo ajuda para outras facções.
+marcador econstrução removidos.)
+8.4.2 Distribua Simpatia. Posicione um marcador de 9.2 Regras da Facção e Habilidades
+simpatia conforme mostrado aseguir. Vocêpode 9.2.1 Criar. O Malandro exaure Hpara criar. Todos os
+distribuir simpatia quantas vezes quiser. seus Hcorrespondem ao naipe da clareira atual. Se
+I Escolha uma Clareira. Uma clareira neutra o Malandro cria um item, ojogador pode pegá-lo
+adjacente auma clareira simpática. Caso nãoimediatamente, com afrente voltada para cima.
+exista nenhuma clareira simpática, vocêpode
+escolher qualquer clareira. 9.2.2 Andarilho Solitário. Opeão do Malandro não é um
+guerreiro, logo ele nãopode governar uma clareira
+II Gaste Apoiadores. Gaste apoiadores corres - ou impedir que outro jogador governe. Opeão do
+pondentes ao naipe da clareira. Aquantidade Malandro nãopode ser removido do mapa.
+de apoiadores necessária é mostrada acima do
+marcador de simpatia. I Remoção Completa. Sempre que um jogador
+inimigo usar um efeito que diga para remover
+a Lei Marcial. Vocêdeve gastar um apoiador todas as peças inimigas de uma clareira (como,
+adicional caso aclareira possua pelo menos por exemplo, arevolta da Aliança) que tenha o
+3 guerreiros pertencentes aoutro jogador. Malandro, então omalando danifica 3 itens.
+III Resolver o Efeito. Posicione um marcador de 9.2.3 Ágil. O Malandro pode mover-se independente
+simpatia na clareira atual. Receba os PVs mostra - de quem governe aclareira de origem e ade des -
+dos no espaçorevelado de seu tabuleiro de facção. tino (4.2.1).
+8.5 Dia 9.2.4 Indefeso. Em uma batalha, o Malandro é indefeso
+Vocêpode realizar as seguintes ações em qualquer (4.3.2.III) caso ele nãopossua nenhuma Snão
+ordem ou combinação. danificada.
+8.5.1 Criar. Vocêpode ativar marcadores de simpatia 9.2.5 Itens. As capacidades do Malandro dependem
+para criar cartas da sua mão. dos itens que ele adquiriu. Os itens no tabuleiro
+8.5.2 Mobilizar. Adicione uma carta da sua mãopara ode facçãopodem estar viradas para cima (clara) ou
+baralho de apoiadores. para baixo (escura) . O Malandro exaure um item
+nãodanificado, virando sua face para baixo, para
+8.5.3 Treinar. Gaste uma carta cujo naipe corresponda realizar diversas ações.
+auma base jáerguida para posicionar 1 guerreiro 7
+na seçãode Oficiais. Ele passa aser um oficial .
+
+I Trilha de Itens. T , X , e Brecebidos, sãocoloca - Vocênão trata guerreiros aliados como seus
+dos, com afrente para cima, em suas respectivas caso afacção deles seja adefensora .
+trilhas. Cada trilha pode abrigar apenas 3 itens. d Recebendo Danos com Aliados. Em uma
+II Mochila. M , S , C , F , e Hrecebidos, sãoco - batalha em que vocêtrate guerreiros aliados
+locados, com afrente para cima, na mochila do como seus, vocêpode receber dano retirando
+Malandro. guerreiros aliados. Porém, se vocêreceber mais
+III Movendo Itens. O Malandro pode mover T , danos retirando guerreiros aliados do que dani -
+X , e Bnão danificados entre as trilhas e amo - ficando itens durante uma batalha, entãoesta
+chila livremente. facçãoaliada se tornaráhostil ao final da bata -
+lha (9.2.9.III). Esta regra suprime as condições
+9.2.6 Dano Máximo Rolado. Em batalha, odano máximo para uma facçãotornar-se hostil em 9.2.9.III.
+rolado (4.3.2.I) pelo Malandro é igual aquantidade III Status de Hostil. Se vocêremover um guerrei -
+de S , nãodanificadas, viradas para cima ou para ro de uma facçãonão hostil, mova omarcador
+baixo, presentes em sua mochila. de relaçãodesta facçãoimediatamente para o
+9.2.7 Recebendo Danos. Sempre que um Malandro espaçohostil. Esta facçãopassa aser hostil .
+receber dano (4.3.3), ele danifica um item nãoda - a Infâmia. Sempre que vocêremover do mapa
+nificado, movendo-opara aseção de Itens Danifi - uma peçade uma facçãohostil em batalha
+cados. Caso nãoexista nenhum item para ser dani - durante seu turno, vocêrecebe 1 PV. (Adicio -
+ficado, o Malandro ignora odano excedente. ne aos pontos marcados por construções emarca -
+9.2.8 Cartas de Domínio e Coalizões. Em partidas com 4 dores inimigos. Nãomarque ponto pela remoçãoou mais jogadores, o Malandro poderáativar uma car - do guerreiro que tornou esta facçãohostil.)
+ta de domínio para formar uma coalizãocom ojoga - b Movendo-se para Clareiras Hostis. Vocêdor que possui amenor quantidade de PVs, excluindo deve exaurir um Mextra para se mover para
+ele mesmo, posicionando seu marcador de pontos no uma clareira que possua qualquer quantida -
+tabuleiro da facçãodo jogador escolhido. Caso exis - de de guerreiros de quaisquer facções hostis
+ta empate pela menor quantidade de PVs, ele escolhe
+um dos empatados. Caso ojogador escolhido ganhe c Ajudando Facções Hostis. Vocênão pode
+ojogo, o Malandro ganha junto. (O Malandro nãoirámover omarcador de relaçãopara fora do
+mais receber PVs. Ele nãopode formar uma coalizãocom um espaçohostil usando aajuda, mas vocêain -
+jogador que játenha ativado uma carta de domínio.) da pode ajudar uma facçãohostil para pegar
+itens artesanais.
+9.2.9 Relações. Seu tabuleiro de facçãomostra uma
+tabela de relações que possui 4 espaços na trilha d Coalizãocom Facções Hostis. Vocêpode
+de aliados eum espaçohostil. Estes espaços abri - formar uma coalizão (9.2.8) com uma facçãogarão um marcador de relaçãopara cada facção, hostil. Caso ofaça, mova omarcador de re -
+exceto o Malandro, que estiver em jogo. laçãodela para oespaço indiferente .
+I Melhorando a Relação. Vocêpode melhorar 9.3 Preparação
+arelação com uma facçãonão hostil usando aação de ajuda . 9.3.1 1 Passo: Escolha o Personagem. Escolha uma carta
+de personagem ecoloque-ano espaçoapropriado.
+a Custo. Ajude uma facçãonão hostil onúmero
+de vezes mostrado entre onível atual da trilha 9.3.2 2 Passo: Posicione o Peão. Posicione seu peãode aliados e opróximo nível. (Uma açãode ajuda em qualquer floresta.
+conta apenas para um passo de melhora na relação.) 9.3.3 3 Passo: Receba Tarefas. Embaralhe as cartas de
+b Efeito. Avance omarcador de relaçãodesta tarefa, compre 3 edeixe-as com afrente para cima,
+facçãoem um passo para adireita. Receba próximas de você.
+os PVs indicados no novo nível. 9.3.4 4 Passo: Povoe as Ruínas. Pegue as 4 ruínas do
+II Status de Aliado. Se um marcador de facçãomapa eos itens B , M , H , e Smarcados com R .
+alcança onível final da trilha de aliados, os Coloque um abaixo de cada ruína eembaralhe-as,
+guerreiros daquela facçãopassam aconfiar em retornando-as, em seguida, para os seus respecti -
+você. Esta facçãoagora é sua aliada . vos locais no mapa.
+9.3.5 5 Passo: Receba Itens Iniciais. Receba os itens
+a Ajudando Aliados. Cada vez que ajudar um marcados com S , mostrados na sua carta de per -
+aliado, vocêrecebe 2 PVs. sonagem. Posicione quaisquer T , X , e Bcom a
+b Movendo-se com o Aliados. Sempre que vocêfrente para cima, nas respectivas trilhas de seu tabu -
+se mover para uma clareira, vocêpode mover leiro de facção. Todos os demais itens listados sãoguerreiros de uma facçãoaliada com você, da colocados, com afrente para cima, na sua mochila.
+clareira de origem até aclareira de destino. Retorne quaisquer itens marcados com S restantes
+para acaixa.
+c Atacando com Aliados. Sempre que vocêiniciar uma batalha, vocêpode tratar guer - 9.3.6 6 Passo: Ajuste as Relações. Pegue um marcador
+reiros de uma facçãoaliada na clareira da ba - de relaçãopara cada facçãoalém dos Malandros
+talha como se fossem seus. Odano máximo em jogo, ecoloque-os no espaço indiferente de
+rolado é igual aquantidade de guerreiros sua trilha de relação.
+8 aliados mais seu total de Snão danificadas.
+
+9.4 Amanhecer 9.5.9 Ação Especial. Exaure um Fpara realizar aação
+Seu Amanhecer possui duas fases, realizadas na ordem listada na sua carta de personagem.
+aseguir.
+9.6 Anoitecer
+9.4.1 Reanimar. Vire dois itens exauridos para cima para Seu Anoitecer possui 4 passos, realizados na ordem abaixo.
+cada Tvoltado para cima no início de seu amanhe -
+cer. Depois, vire mais 3 itens exauridos para cima. 9.6.1 Um Descanso ao Pôrdo Sol. Se vocêse encontra
+9.4.2 Deslizar. Vocêpode se mover para uma floresta ou na floresta, mova todos os itens de sua seçãode
+clareira adjacente sem precisar exaurir M , mesmo Danificados para sua mochila ou as trilhas corres -
+movendo-se para uma clareira hostil (9.2.9.IIIb). Este pondentes, deixando-os com afrente para cima.
+movimento ignora todo equalquer efeito que previna 9.6.2 Compre Cartas. Compre 1 carta, mais 1 por X
+omovimento para dentro ou fora de uma clareira). voltada para cima na sua trilha.
+9.5 Dia 9.6.3 Descarte Cartas. Se vocêpossui mais que 5 cartas
+Vocêpode exaurir itens para realizar as seguintes ações, na sua mão, descarte cartas à sua escolha atéper -
+em qualquer ordem ecombinação. Se vocêexaurir um manecer apenas com 5.
+X , T , ou Bde uma trilha, mova-opara amochila. 9.6.4 Verifique sua Capacidade de Itens. Se vocêpossui
+9.5.1 Mover. Exaure um Mpara mover, mais um Muma quantidade de itens em sua mochila eseção de
+caso aclareira de destino possuir qualquer guer - Danificados juntos maior que seu limite 6 mais 2
+reiro hostil. Vocêpode mover-se com guerreiros por Bcom afrente para cima em sua trilha remo -
+aliados (9.2.9.IIb). Vocênão pode mover-se para va itens de sua mochila e/ou seçãode Danificados
+uma floresta. Se estiver em uma floresta, você sóatéque chegue aeste limite, devolvendo-os para apode mover-se para uma clareira adjacente caixa do jogo.
+9.5.2 Batalhar. Exaure um Spara iniciar uma bata -
+lha. Vocêpode batalhar com guerreiros aliados 9.7 Jogando com 2 Malandros
+(9.2.9.IIc). (Verifique sua relaçãocom odefensor.) Se vocêpossui a Expansão Ribeirinha , vocêpode jogar
+com 2 Malandros, seguindo as regras abaixo.
+9.5.3 Explorar. Exaure um Fpara pegar um item debai -
+xo de uma ruína na clareira onde vocêse encontra, 9.7.1 Adicione Itens Extras nas Ruínas. Durante arevelá-lo ecolocá-lo em sua mochila ou na sua trilha preparaçãouse ambos os conjuntos de itens R 
+correspondente. Depois, receba 1 PV. Se vocêreti - eposicione 2 em cada ruína. Quando um Malan -
+dro explora uma ruína com 2 itens, ele pode olhar
+rou oúltimo item de uma ruína, remova-ado mapa . ambos eescolher qual pegar (utilizando 2 ações de
+9.5.4 Ajuda. Exaure um item qualquer para entregar uma exploraçãoele pode pegar ambos os itens da ruína) .
+de suas cartas que corresponda asua clareira para Ele nãopode pegar um item R que seja idêntico
+qualquer jogador que tenha peças lá (mesmo hostil) . De - aoutro item R jápresente em seu tabuleiro de
+pois, vocêpode pegar um item qualquer da seçãode facção. Caso ele explore mas nãopegue nenhum
+itens artesanais daquele jogador eposicioná-lo, com aitem, ele nãorecebe 1 PV, porém atocha estaráface para cima, em sua mochila ou na trilha correspon - exaurida de qualquer maneira.
+dente. (Verifique sua relaçãocom aquela facção.) 9.7.2 Aleatorização. Determine, de uma forma aleató -
+9.5.5 Tarefas. Escolha uma carta de tarefa cujo naipe cor - ria, qual Malandro joga primeiro.
+responda à sua clareira eexaure os dois itens mostra - 9.7.3 Compartilhe Tarefas. Qualquer um dos Malan -
+dos nesta carta para completá-la. Posicione atarefa dros pode completar qualquer uma das 3 cartas
+na sua área de jogo ecompre uma nova carta de ta - de tarefa abertas. Nãoabra cartas de tarefa adicio -
+refa, posicionando-apróximo do mapa. Vocêpode nais durante apreparação.
+receber 1 PV para cada carta de tarefa que possua omesmo naipe da que vocêacaba de cumprir, incluin -
+do ela mesma, ou comprar duas cartas do baralho.
+9.5.6 Ataque. Exaure um Cpara remover um guerreiro
+de sua clareira. Se ojogador nãopossuir nenhum
+guerreiro lá, vocêpode remover uma construçãoou marcador daquele jogador. (Verifique sua rela -
+çãocom aquela facção.)
+9.5.7 Reparar. Exaure um Hpara mover um item dani -
+ficado para amochila ou para sua trilha correspon -
+dente (caso X , T , Bcom aface para cima) , cuidando
+para nãoalterar olado em que oitem se encontrava.
+9.5.8 Criar. Jogue uma carta de sua mão eexaure Hdo
+naipe exigido para criar seu efeito. Todos os seus
+Hcorrespondem ao naipe da sua clareira. Caso acarta necessite de múltiplos de um mesmo naipe
+para ser criada, vocêdeve exaurir esta quantidade
+de H . Se vocêcria um item, vocêpode posicioná -
+-lo, imediatamente com afrente para cima, em sua
+mochila ou na trilha correspondente. 9
+
+As duas seções aseguir referem-se afacções 10.4 Amanhecer
+disponíveis na expansão Ribeirinha . Seu Amanhecer possui 3 passos, realizados na sequência
+aseguir.
+10.4.1 Ajuste o Pária. Olhe as cartas do baralho das almas
+10. Lagartos Cultistas L Lperdidas, ignorando pássaros. Onaipe com amaior
+quantidade de cartas será onovo pária mova o
+10.1 Resumo marcador de pária, mostrando olado de pária, para
+Alimentando-se das criaturas descartadas pelas outras onaipe correspondente. Caso este naipe jáfosse ofacções, os Lagartos Cultistas procuram sobrepujar seus pária, vire omarcador para mostrar olado de ódio.
+inimigos atravésda pura forçade vontade. Em clarei - Caso nenhum naipe possua uma maioria absoluta, oras governadas por Cultistas poderãoser construídos marcador permanece em seu espaçoatual e, caso nãojardins, os quais irãoespalhar apalavra deles entre os esteja em condiçãode Ódio, vire para olado de Ódio.
+animais que moram lá. Enquanto outras facções gastam 10.4.2 Descarte as Almas Perdidas. Descarte todas as
+cartas para atingir seus objetivos, os Cultistas agem cartas do baralho das almas perdidas para omon -
+principalmente revelando cartas e, gradualmente, crian - te de descarte (cartas de domínio ficam disponíveis
+do oconjunto ideal de seguidores. Amenos que sejam para serem tomadas) .
+usadas para pontuação, estas cartas retornam para a 10.4.3 Realize Conspirações. Vocêpode gastar acólitos,
+mãodo cultista ao anoitecer. Contudo, sua aproxima - retornando-os para seu suprimento, para realizar
+çãogentil torna movimentos eoperações de combate di - conspirações em clareiras correspondentes ao seu
+fíceis, de modo que estas ações sópodem ser realizadas pária, em qualquer ordem ecombinação, da manei -
+ra aseguir. Se opária é odiado, aconspiração custa
+pelos membros mais radicais dos Cultistas. um acólito amenos. Se vocêrealizar a Conversãoou
+a Santificação, vocêdeve completar aconspiração.
+10.2 Regras da Facção e Habilidades
+I Cruzada. Gaste 2 acólitos para iniciar uma batalha
+10.2.1 Criando. Os Cultistas criam durante oanoitecer, em uma clareira pária ou para mover pelo menos um
+ativando jardins que correspondam ao naipe do guerreiro apartir de uma clareira pária e, então, se
+pária (10.4.1). quiser, começar uma batalha na clareira de destino.
+10.2.2 Ódio aos Pássaros. Cartas de pássaro nãosão II Conversão. Gaste 2 acólitos para remover um
+curingas para os rituais dos Cultistas. guerreiro inimigo de uma clareira pária e, depois,
+colocar um guerreiro lá.
+10.2.3 Vingança. Sempre que um guerreiro cultista for
+removido quando estava defendendo em uma ba - III Santificação. Gaste 3 acólitos para remover uma
+talha, omesmo é colocado no espaçopara acóli - construçãoinimiga de uma clareira pária e, depois,
+tos, enão no suprimento pessoal. posicionar um jardim do naipe correspondente lá.
+10.2.4 Peregrino. Os Cultistas governam qualquer clarei - 10.5 Dia
+ra na qual eles possuam um jardim. Isto supera a Vocêpode revelar uma quantidade qualquer de cartas
+habilidade Lordes da Floresta das Rapinas (7.2.2). da sua mão (para sua área de jogo) erealizar um ritual
+10.2.5 Medo dos Fiéis. Sempre que um jardim for removi - para cada carta revelada, em qualquer ordem ou com -
+do, os Cultistas devem descartar uma carta aleatória. binação. Cartas reveladas desta forma nãopodem ser
+usadas para quaisquer outros propósitos durante odia.
+10.2.6 O Baralho das Almas Perdidas. Sempre que uma 10.5.1 Construir. Em uma clareira que vocêgoverne ecarta for gasta ou descartada por qualquer jogador que combine com acarta revelada, posicione um
+(inclusive cartas de domínio) , coloque-ano baralho jardim do naipe correspondente.
+das almas perdidas no lugar do monte de descarte.
+Obaralho das almas perdidas pode ser verificado 10.5.2 Recrutar. Em uma clareira que combine com apor qualquer jogador aqualquer momento. carta revelada, posicione um guerreiro.
+10.5.3 Pontuar. Gaste amesma carta que vocêrevelou
+10.3 Preparação (colocando-ano baralho das almas perdidas) para mar -
+10.3.1 1 Passo: Receber Guerreiros. Forme um supri - car os PVs mostrados acima do espaçode jardim
+mento de 25 guerreiros. vazio mais adireita de seu tabuleiro de facção, do
+naipe correspondente à carta revelada. Você sópode
+10.3.2 2 Passo: Posicione os Guerreiros. Na clareira realizar esta açãouma vez por rodada, por naipe.
+oposta à Torre da Guarda dos Marqueses ou do 10.5.4 Sacrificar. Posicione um guerreiro de seu supri -
+Ninho inicial das Rapinas, posicione 4 guerreiros mento no espaçode acólitos. Para realizar esta
+e 1 jardim correspondente à clareira. Caso tantos açãovocêdeve revelar uma carta de pássaro.
+Marqueses quanto as Rapinas estejam em jogo,
+escolha um dos outros 2 cantos. Depois, posicione 10.6 Anoitecer
+1 guerreiro em cada clareira adjacente. Seu Anoitecer possui trêspassos, na ordem aseguir.
+10.3.3 3 Passo: Escolha o Pária. Posicione omarcador de 10.6.1 Retornar Cartas. Retorne todas as cartas revela -
+pária em qualquer naipe na seção Pária do tabuleiro das para asua mão.
+de facção. Onaipe escolhido é chamado de pária. 10.6.2 Criar. Vocêpode criar ativando jardins que cor -
+10.3.4 4 Passo: Complete as Trilhas de Jardins. Posi - respondam ao naipe pária.
+cione os 14 jardins restantes nos espaços corres - 10.6.3 Comprar e Descartar. Compre 1 carta, mais 1
+pondentes das trilhas de jardins, da direita para por bônus de compra revelado. Depois, caso você
+aesquerda. possua mais que 5 cartas na mão, descarte cartas
+10 atéchegar ao limite de 5 cartas.
+
+III Mercenários. Durante o Dia e o Anoitecer deste tur -
+11. Companhia Ribeirinha O Ono, ocomprador trata guerreiros Ribeirinhos como
+se fossem seus, apenas para opropósito de governar
+11.1 Resumo ebatalhas contra facções diferentes dos Ribeirinhos.
+Quando as notícias de que a Floresta da Madeira, nas mar - (Ocomprador nãopode movê-los, contá-los para domínio
+gens do grande lago, estava caminhando para aguerra, aou removê-los, exceto como resultado de danos.)
+Companhia Ribeirinha rapidamente enviou seus oficiais a Recebendo Danos. Ocomprador deve dividir
+para montarem lojas. Conforme as outras facções com - igualmente os danos recebidos, tomando danos
+pram serviços, os Ribeirinhos conseguiram cada vez mais ímpares atravésda remoçãode seus próprios guer -
+entrincheirar seus interesses comerciais atravésda cons - reiros (nãodos Ribeirinhos) , caso existam, ou de
+truçãode entrepostos comerciais ao longo da floresta. Aconstruções ou marcadores seus apenas caso nãoconstrução de entrepostos comerciais é uma forma viável existam mais guerreiros (incluindo guerreiros Ribeiri -
+de marcar PVs, mas aacumulação simples de riqueza tam - nhos) na clareira da batalha.
+bém é. Contudo, um tesouro muito grande torna-se um b Mercenários para o Malandro. O Malandro
+alvo fácil, de modo que os Ribeirinhos devem balancear anão pode comprar mercenários Ribeirinhos.
+proteçãode seu crescente tesouro com aexpansão de suas
+operações em clareiras mais perigosas da floresta. 11.3 Preparação
+11.2 Regras da Facção e Habilidades 11.3.1 1 Passo: Receber Guerreiros. Forme um supri -
+mento de 15 guerreiros.
+11.2.1 Criar. Os Ribeirinhos criam durante o Dia, com -
+prometendo fundos para espaços vazios na trilha 11.3.2 2 Passo: Posicione Guerreiros. Posicione 4 guer -
+de entrepostos. (Eles nãopossuem peças artesanais.) reiros em uma ou mais clareiras conectadas com
+orio.
+11.2.2 Nadadores. Os Ribeirinhos tratam rios como cami -
+nhos epodem mover-se por rios independente de 11.3.3 3 Passo: Preencha as trilhas de entrepostos co -
+quem governa as clareiras de origem edestino (em - merciais. Posicione os 9 entrepostos comerciais
+bora eles ainda possam se mover por caminhos também) . nos espaços correspondentes da trilha de entre -
+postos comerciais.
+11.2.3 Mão Pública. Os Ribeirinhos mantémsuas cartas
+de mãoreveladas acima de seu tabuleiro de facção. 11.3.4 4 Passo: Recebendo Fundos Iniciais. Posicione
+Se um jogador deve pegar uma carta aleatória da 3 guerreiros na seçãode Pagamento.
+mãode um Ribeirinho, entãoas cartas sãovoltadas 11.3.5 5 Passo: Ajustando os Preços Iniciais. Posicione
+para baixo eembaralhadas e, depois da compra, um marcador de serviçoem um espaçode cada
+novamente colocadas com afrente para cima. trilha de serviço.
+11.2.4 Fundos. Para realizar muitas ações, os Ribeiri - 11.4 Amanhecer
+nhos devem comprometer egastar fundos : guer - Seu Amanhecer possui 3 passos, realizados na ordem areiros na seção Fundos. seguir.
+11.2.5 Entrepostos Comerciais. Os Ribeirinhos recebem 11.4.1 Protecionismo. Caso aseção de pagamentos este -
+PVs quando constroem entrepostos comerciais. ja vazia, posicione 2 guerreiros lá.
+I Perturbaçãodo Comércio. Sempre que um en - 11.4.2 Dividendos. Caso exista algum entreposto comer -
+treposto comercial é removido, os Ribeirinhos cial no mapa, receba 1 PV para cada 2 fundos (vocêremovem metade de seus fundos, arredondado nãorecebe pontos pelos guerreiros na seçãode pagamento
+para cima, eretornam oentreposto comercial ou de comprometido) .
+para acaixa do jogo. 11.4.3 Angariando Fundos. Mova todos os guerreiros presen -
+11.2.6 Comprando Serviços. No início do Amanhecer tes no seu tabuleiro de facçãopara aseção de fundos.
+de outro jogador, aquele jogador pode comprar
+os serviços dos Ribeirinhos. 11.5 Dia
+I Custo. Ocomprador deve posicionar guerrei - Vocêpode comprometer egastar fundos para realizar
+ros provenientes de seu suprimento, na seçãoações, em qualquer ordem ou combinação. Quando vocêde pagamentos dos Ribeirinhos, em quantida - compromete um fundo, mova oguerreiro para aseção de
+de igual ao custo do serviço, conforme mostra - comprometido. Quando vocêgasta um fundo, retorne odo na trilha de serviços dos Ribeirinhos. guerreiro para osuprimento de seu dono.
+II Quantidade de Serviços. Acada rodada, um jo - 11.5.1 Mover. Comprometa 1 fundo para realizar 1 movimento.
+gador pode comprar um serviço, mais um para 11.5.2 Batalhar. Comprometa 1 fundo para iniciar uma
+cada clareira que possua um entreposto comer - batalha.
+cial onde aquele jogador tenha qualquer peça. 11.5.3 Criar. Comprometa fundos para criar uma carta de
+III Fundos do Malandro. O Malandro paga por sua mão. Em vez de mover os guerreiros para ase -
+serviços exaurindo itens para cada item exau - çãode comprometido, vocêdeve colocá-los em lo -
+rido, os Ribeirinhos posicionam um de seus cais vazios das trilhas de entrepostos comerciais cor -
+próprios guerreiros na seçãode pagamentos. respondentes aos naipes listado no custo para criar.
+11.2.7 Serviços dos Ribeirinhos. Os Ribeirinhos pres - I Exportar. Vocêpode ignorar obenefício lis -
+tam trêsdiferentes serviços. tado na carta, descartando-a, para posicionar
+um de seus guerreiros na seçãode pagamento.
+I Carta da Mão. Ocomprador toma uma carta 11.5.4 Comprar. Comprometa 1 fundo para comprar
+qualquer da mãodos Ribeirinhos, adicionando - uma carta.
+-a asua própria mão. (Ocomprador pode realizar 11.5.5 Recrutar. Gaste 1 fundo para posicionar 1 guer -
+esta açãodiversas vezes, desde que tenha acesso areiro em qualquer clareira com rio.
+entrepostos comerciais suficientes.) 11.5.6 Estabeleçaum Entreposto Comercial com Guar -
+II Botes. Ocomprador trata rios como caminhos nição. Gaste 2 fundos para posicionar um entre - 11
+até ofinal de seu turno. posto comercial eum guerreiro.
+
+12.3.3 3 Passo: Vápara a Superfície. Posicione 2 guer -
+I Escolha a Clareira. Escolha qualquer clarei - reiros e 1 túnel em uma clareira de canto que nãora sem um entreposto comercial, que seja go - possua a Torre da Guarda dos Marqueses, o Ninho
+vernada por qualquer jogador. inicial das Rapinas ou o Jardim inicial dos Cultistas,
+II Gaste fundos. Gaste 2 fundos do jogador eque esteja diagonalmente oposto auma destas es -
+que governa aclareira. truturas, caso possível. Depois, posicione 2 guerrei -
+III Posicione o Entreposto Comercial, o Guer - ros em cada clareira adjacente, exceto na Toca.
+reiro e Pontue. Posicione oentreposto co - 12.3.4 4 Passo: Complete as Trilhas. Posicione as 3 Cida -
+mercial correspondente e 1 guerreiro na cla - delas eos 3 Mercados nos espaços correspondentes.
+reira escolhida. Receba PVs de acordo com oespaço revelado em seu tabuleiro de facção. 12.3.5 5 Passo: Receba Ministros. Posicione as 9 cartas de ministros, com afrente para cima, no seu bara -
+11.6 Anoitecer lho de ministros nãoinfluenciados.
+Seu Anoitecer possui 2 etapas, realizadas na ordem 12.3.6 6 Passo: Complete as Coroas. Posicione as 9 co -
+mostrada aseguir. roas nos espaços com PVs de seu tabuleiro de facção.
+11.6.1 Descarte Cartas. Caso vocêpossua mais que 5
+cartas na sua mão, descarte cartas atéficar com 12.4 Amanhecer
+apenas 5. Posicione, na Toca, 1 guerreiro, mais 1 guerreiro para
+11.6.2 Ajuste os Preços. Vocêpode mover cada marca - cada ícone de guerreiro visível.
+dor de serviçopara qualquer espaçona respecti -
+va trilha, ajustando um novo preço. 12.5 Dia
+Seu Dia possui trêspassos, realizados na ordem abaixo.
+As duas seções aseguir referem-se afacções 12.5.1 Montar. Vocêpode realizar atéduas ações, em
+disponíveis na expansão Submundo. qualquer ordem ecombinação, conforme segue.
+I Construir. Revele uma carta para posicionar
+12. Ducado Subterrâneo D Duma cidadela ou mercado em uma clareira cor -
+respondente que vocêgoverne.
+12.1 Resumo II Recrutar. Posicione 1 guerreiro na Toca.
+O Ducado Subterrâneo quer mostrar para as es - III Mover. Realize 1 movimento.
+tranhas criaturas da Floresta da Madeira que elas
+estariam melhores com eles. Ao mesmo tempo que IV Batalhar. Inicie abatalha.
+eles fincam postos avançados na floresta, eles podem V Escavar. Gaste uma carta para posicionar um
+influenciar ministros para sua causa, recebendo PVs marcador de túnel em uma clareira correspon -
+edesviando mais recursos do Duque. Mas cuidado dente que jánão possua um túnel. Depois,
+aperda da fortuna pode causar humilhaçãopública, mova atéquatro guerreiros presentes na Toca
+levando os ministros aabandonarem suas tarefas. para esta clareira. (Caso todos os túneis estejam no
+mapa, vocêpode retirar um deles primeiro.)
+12.2 Regras da Facção e Habilidades 12.5.2 Parlamento. Vocêpode realizar aação de cada mi -
+12.2.1 Criar. O Ducado cria durante oanoitecer, ati - nistro influenciado uma vez, em qualquer ordem.
+vando Cidadelas e Mercados. I Capataz. Revele qualquer carta para posicionar
+12.2.2 A Toca. Atoca é uma clareira que estáadjacen - uma cidadela ou mercado em qualquer clareira
+te atodas as clareiras que possuem um marca - (correspondente ou não) que vocêgoverne.
+dor de túnel. Apenas o Ducado pode posicionar II Capitão. Inicie abatalha.
+peças na Toca ou mover peças para lá. O Duca -
+do sempre governa a Toca (mesmo sem peças lá) . III Marechal. Realize 1 movimento.
+12.2.3 O Preçoda Derrota. Sempre que qualquer quan - IV Brigadeiro. Realize até 2 movimentos ou inicie
+tidade de construções do Ducado é removida, oaté 2 batalhas.
+Ducado descarta uma carta aleatória, retorna sua V Banqueiro. Gaste uma quantidade qualquer de
+carta de ministro influenciado de maior nível (lor - cartas (mesmo uma) de mesmo naipe para rece -
+de, seguido de nobre ecomuns) para seu baralho de ber amesma quantidade de PVs.
+ministros nãoinfluenciados eremove sua coroa VI Prefeito. Realize aação de qualquer nobre ou
+permanentemente do jogo. Caso ele possua mais comum influenciado.
+do que um ministro influenciado empatado no VII Duquesa da Lama. Receba 2 PVs caso todos os
+maior nível, então o Ducado escolhe qual retornar. trêstúneis estejam no mapa.
+12.2.4 Túneis. O Ducado possui trêsmarcadores de tú - VIII Barãoda Terra. Receba 1 PV por Mer cado no mapa.
+neis. Caso o Ducado seja instruído aposicionar
+um túnel mas todos os três jáestejam no mapa, IX Conde da Pedra. Receba 1 PV por Cidadela no mapa.
+o Ducado pode, primeiro, remover um do mapa. 12.5.3 Influenciar. Vocêpode influenciar um ministro,
+como segue.
+12.3 Preparação I Escolha o Ministro. Escolha uma carta de
+12.3.1 1 Passo: Receber Guerreiros e Túneis. Forme ministro de seu baralho de ministros nãoin -
+um suprimento de 20 guerreiros e 3 túneis próxi - fluenciados. Vocêdeve ter uma coroa em seu
+mos de você. tabuleiro de facçãoque corresponda ao nível
+(comum, nobre ou lorde) deste ministro.
+12.3.2 2 Passo: Prepare a Toca. Posicione otabuleiro II Revele Cartas. Revele aquantidade de cartas
+12 da Toca próximo do mapa.
+mostradas no ministro escolhido. Para cada
+
+carta que vocêdeseje revelar, vocêdeve ter pelo 13.3 Preparaçãomenos uma peçaem uma clareira cujo naipe cor -
+responda acarta revelada. Cada clareira, indepen - 13.3.1 1 Passo: Receber Guerreiros e Tramas. Forme
+dente da quantidade de peças suas presentes, sóum suprimento de 15 guerreiros e 8 marcadores
+permite revelar uma carta correspondente. de trama voltados para baixo, próximos de você.
+III Influenciar o Ministro e Pontuar. Pegue acar - 13.3.2 2 Passo: Espalhar. Posicione 1 guerreiro em uma
+ta de ministro escolhida ecoloque-aacima de clareira qualquer de cada naipe (totalizando 3 guer -
+seu tabuleiro de facção. Pegue uma coroa da - reiros posicionados) .
+quele nível de ministro, proveniente de seu ta - 13.4 Amanhecer
+buleiro de facção, e acoloque sobre acarta de
+ministro. Receba os PVs mostrados no espaço Seu Amanhecer possui trêspassos, realizados na ordem
+revelado de seu tabuleiro de facção. abaix o.
+13.4.1 Criar. Vocêpode ativar marcadores de trama (vi -
+12.6 Anoitecer rados para baixo ou para cima) para criar cartas di -
+Seu Anoitecer possui trêspassos, realizados na ordem reto de sua mão.
+abaixo. 13.4.2 Revelar Tramas. Uma quantidade de vezes qualquer,
+12.6.1 Descarte e Retorne Cartas Reveladas. Descarte revele um marcador de trama, deixando-ovirado para
+quaisquer cartas de pássaro que vocêrevelou nes - cima, em uma clareira com qualquer quantidade de guerreiros da Conspiração ereceba 1 PV por cada mar -
+ta rodada e, depois, retorne todas as demais cartas cador de trama virado para cima presente no mapa (in -
+reveladas por vocêneste turno para sua mão. cluindo oque acaba de ser revelado) e, depois, resolva seu
+12.6.2 Criar. Vocêpode criar ativando cidadelas emerca - efeito caso seja uma bomba ou uma extorsão.
+dos. (Ambas funcionam de forma idêntica para este fim.) 13.4.3 Recrutar. Uma vez por turno, vocêpode gastar
+12.6.3 Compre e Descarte. Compre 1 carta, mais 1 para uma carta qualquer para posicionar um guerreiro
+cada bônus de compra nãocoberto. Depois, se em cada clareira correspondente. (Caso vocêgaste
+vocêpossuir mais que 5 cartas na mão, descarte uma carta de pássaro, escolha um naipe onde serãopo -
+quaisquer cartas atéque reste apenas 5. sicionados os guerreiros.)
+13.5 Dia
+13. Conspiração Corvídea C C Vocêpode realizar atétrês ações dentre as seguintes.
+13.5.1 Mover. Realize 1 movimento.
+13.1 Resumo 13.5.2 Tramar. Remova 1 guerreiro mais 1 guerreiro adicio -
+A Conspiração Corvídea quer submeter a Floresta da Ma - nal, todos da Conspiração, para cada marcador de tra -
+deira atravésda realizaçãode tramas criminosas, recebendo ma que jáfoi posicionado neste turno, provenientes de
+pontos cada vez que eles revelam um marcador de trama. uma clareira sem marcador de trama, para láposicio -
+Quanto mais tramas reveladas no mapa, mais pontos eles nar um marcador de trama virado para baixo.
+recebem. Distrações sãofundamentais caso seus planos 13.5.3 Batalhar. Inicie abatalha.
+sejam muito óbvios, a Conspiraçãose arrisca aser exposta.
+Para evitar isto, eles devem recrutar cuidadosamente ebuscar 13.5.4 Despistar. Troque aposição de dois marcadores de trama presentes no mapa entre eles. Ambos os
+quaisquer oportunidades de subterfúgios eextorsão. marcadores devem estar virados para cima ou am -
+bos virados para baixo.
+13.2 Regras da Facção e Habilidades
+13.2.1 Criar. A Conspiraçãocria durante o Amanhecer, 13.6 Anoitecer
+ativando marcadores de trama (revelados ou não) . Seu Anoitecer possui dois passos, realizados na ordem
+abaixo.
+13.2.2 Marcadores de Trama. A Conspiraçãopossui 8
+marcadores de trama, dois de cada tipo. 13.6.1 Exceder. Vocêpode realizar uma açãodo Dia caso
+escolha nãocomprar cartas durante oanoitecer.
+I Apresentação. Enquanto estiverem no estoque da
+Conspiração, os marcadores de trama sãodeixados 13.6.2 Compre e Descarte. Compre 1 carta, mais 1 para
+virados (pena) . Uma vez no mapa, um marcador cada marcador de trama de extorsãovirado para
+de trama pode estar virado para cima (ícone único) cima epresente no mapa. Depois, se vocêpossuir
+ou para baixo. A Conspiraçãopode inspecionar mais que 5 cartas na mão, descarte quaisquer car -
+quaisquer marcadores voltados para baixo aqual - tas atéque reste apenas 5.
+quer momento. 13.7 Referência dos Marcadores de Trama
+II Limites de Posicionamento. Cada clareira pode 13.7.1 Bomba. Sempre que um marcador de bomba for re -
+acomodar apenas um único marcador de trama. velado (13.4.2), remova todas as peças inimigas na
+13.2.3 Ágeis. A Conspiraçãopode mover-se independente clareira e, depois, remova omarcador de bomba.
+de quem governe aclareira inicial e afinal (4.2.1). 13.7.2 Armadilha. Enquanto um marcador de armadi -
+lha estiver virado para cima, peças inimigas não
+13.2.4 Exposição. Aqualquer momento em seus turnos, po - podem ser posicionadas nesta clareira, tampouco
+rémantes de comprar quaisquer cartas no Anoitecer, movidas para fora desta clareira.
+um jogador inimigo que possua pelo menos uma peçaem uma clareira contendo um marcador de trama vira - 13.7.3 Extorsão. Sempre que um marcador de extorsãodo para baixo, pode mostrar para a Conspiraçãouma for revelado (13.4.2), pegue uma carta aleatória
+carta correspondente para tentar adivinhar otipo de de cada jogador com pelo menos uma peçana
+marcador de conspiraçãopresente na clareira. Caso respectiva clareira. Enquanto um marcador de
+erre, a Conspiraçãoresponde "não" e ojogador inimi - extorsãopermanecer no mapa virado para cima,
+go entrega acarta mostrada para a Conspiração. Caso compre uma carta adicional durante o Anoitecer.
+acerte, ojogador inimigo remove omarcador de trama 13.7.4 Ataque. Sempre que um marcador de ataque for
+(recebendo 1 PV) eignora seu efeito. removido (virado para cima ou para baixo) , posicio -
+ne um guerreiro em cada clareira adjacente àquela
+13.2.5 Agentes Escondidos. Como defensor em batalha, da qual omarcador de ataque foi removido. (Ignore
+caso a Conspiraçãopossua um marcador de trama este efeito caso omarcador de ataque tenha sido removido
+virado para baixo na clareira da batalha (mesmo 13
+que esteja indefeso) , ela realiza 1 dano adicional. pela Exposição (13.2.4).)
+
+de relação, 11 itens (3 Botas, 3 Espadas, 1 Bolsa, 1
+APÊNDICES Martelo, 1 Moeda, 1 Besta, 1 Tocha) e 17 peças extras
+com letras para cenários futuros.
+B.2.3 Peças de Madeira. 40 guerreiros (25 lagartos e 15
+A. Combinações de Facções ribeirinhos) e 1 peãodo malandro.
+Existem centenas de modos de jogar Root. Para ajudá-lo aescolher facções que proporcionarãoum jogo interessan - B.2.4 Cartas. 4 Espiões, 2 cartas de resumo geral e 3
+te, use este sistema simples. Cada facçãopossui um valor Personagens do Malandro.
+específico chamado de alcance . Para criar uma prepara - B.2.5 Outros Componentes. 4 Tabuleiros de Facção (segun -
+çãoviável, as facções escolhidas devem ter um Alcance do Malandro, Lagartos, Ribeirinhos, Marquês Mecânico),
+total que seja igual ou superior aaquele apresentado na 3 Marcadores de serviços e 1 Suporte para cartas.
+tabela, de acordo com aquantidade de jogadores. Jogado -
+res audaciosos podem tentar usar quaisquer combinações B.3 Expansão Submundo Lde facções que totalizem pelo menos 17 de Alcance.
+B.3.1 Manuais. Aprenda a Jogar eesta Lei.
+Somas para Jogos Viáveis B.3.2 Peças Cartonadas. 6 construções (3 Mercados, 3 Ci -
+Jogadores 2 3 4 5 6 dadelas) , 19 marcadores (8 Tramas, 8 Tramas extras, 3
+Túneis) , 1 Toca, 2 marcadores de pontuação, 4 marca -
+Alcance Total 17+ 18+ 21+ 25+ 28+ dores de relação e 6 marcadores de caminho fechado.
+B.3.3 Peças de Madeira. 35 guerreiros (20 ducados, 15
+conspiração) , 1 Balsa, 1 Torre e 9 coroas.
+Valores de Alcance
+Marqueses 10 B.3.4 Cartas. 9 Ministros e 2 cartas de visãogeral.
+Ducado Subterrâneo 8 B.3.5 Outros Componentes. Tabuleiro (Lago e Montanhas) , 2
+Dados, 2 Tabuleiros de Facção (Ducado e Conspiração) .
+Dinastia das Rapinas 7
+Malandro (primeiro) 5 B.4 Expansão Autômata C
+Companhia Ribeirinha 5 B.4.1 Manuais. Leis da Rootbótica.
+Aliançada Floresta 3 B.4.2 Peças Cartonadas. 12 marcadores de prioridade.
+Conspiração Corvídea 3 B.4.3 Cartas. 12 Dificuldades, 16 Traços e 3 Persona -
+gens do Automalandro.
+Malandro (segundo) 2
+Lagartos Cultistas 2 B.4.4 Outros Componentes. 4 Tabuleiros de Facção.
+B.5 Baralho de Exilados e Partisans P
+B. Componentes B.5.1 Cartas. 54 cartas do baralho comum.
+B.1 Root B.6 Pacote do Malandro B
+B.1.1 Manuais. Passo a Passo atravésde Root, Aprenda B.6.1 Peças Cartonadas. 3 itens (1 Bota, 1 Martelo, 1 Moeda).
+a Jogar eesta Lei.
+B.6.2 Peças de Madeira. 7 peões do malandro.
+B.1.2 Peças Cartonadas. 28 construções (7 ninhos, 6 ser -
+rarias, 6 recrutadores, 6 oficinas, 3 bases) , 19 marca - B.6.3 Cartas. 3 Personagens do Malandro.
+dores (10 simpatia, 8 madeiras, 1 torre da guarda) , 12
+marcadores de naipe (4 coelhos, 4 raposas, 4 ratos) , 4 C. Preparação Alternativa
+ruínas, 4 marcadores de pontuação, 3 marcadores Antes do primeiro passo da preparação (5.1.1), vocêde relação e 23 itens (4 Botas, 4 Espadas, 4 Bolsas, 3 pode escolher seguir qualquer um dos seguintes pas -
+Martelos, 3 Chás, 2 Moedas, 2 Bestas, 1 Tocha) . sos, na ordem mostrada.
+B.1.3 Peças de Madeira. 55 guerreiros (25 marqueses, 20
+rapinas, 10 alianças) e 1 peãodo malandro. C.1 Passo C1: Escolha o Mapa
+B.1.4 Cartas. 54 cartas do baralho comum, 16 cartas de Vocêpode jogar em um mapa diferente do mapa de
+resumo, 4 Líderes das Rapinas, 2 Vizires das Rapi - outono. Caso ofaça, recolha os 12 marcadores de
+nas, 3 Personagens do Malandro, 15 Trabalhos do naipe, coloque-os com aface para baixo emisture-os,
+Malandro e 4 Cartas de Instruções. colocando um em cada clareira, cobrindo onaipe
+B.1.5 Outros Componentes. Tabuleiro (outono einver - impresso, caso exista. Finalmente, siga as instruções de
+no) , 2 Dados, 4 Tabuleiros de Facção (Marqueses, alterações na preparaçãodo referido mapa.
+Rapinas, Aliança e Malandro) .
+C.2 Passo C2: Escolha o Baralho P
+B.2 Expansão Ribeirinha X
+Vocêpode substituir completamente obaralho da caixa
+B.2.1 Manuais. Aprenda a Jogar. base pelo baralho de Exilados e Partisans.
+B.2.2 Peças Cartonadas. 15 construções (15 Jardins) , 9
+marcadores (9 Entrepostos Comerciais) , 3 marcad o - C.3 Passo C3: Escolha os Autômatos Cres de pontuação, 1 marcador de Pária, 9 marcado res Vocêpode jogar com autômatos, conforme descrito
+14 nas Leis da Rootbótica.
+
+E.2 Funileiro
+D. Mapas Alternativos E.2.1 Itens Iniciais. Comece com M , F , B , H .
+D.1 Mapa do Inverno E.2.2 Ação Especial: Dia de Trabalho. Exaure 1 Fpara
+pegar uma carta do monte de descarte cujo naipe
+D.1.1 Rio Revolto. Orio divide as florestas como se cada corresponda à sua clareira (vocêsempre pode pegar
+espaçode rio entre duas clareiras fosse um caminho. uma carta de pássaro) .
+D.2 Mapa do Lago L E.3 Andarilho
+D.2.1 Alterações na Preparação. Posicione a Balsa na cla - E.3.1 Itens Iniciais. Comece com M , F , C , S .
+reira de canto que também é uma clareira costeira.
+E.3.2 Ação Especial: Esconderijo. Exaure 1 Fpara
+D.2.2 Lago. Olago estáno centro do mapa. Olago é reparar 3 itens e, imediatamente, termine o Dia etratado como rios ligando todas as clareiras cos -
+teiras com qualquer outra clareira costeira. siga para o Anoitecer.
+D.2.3 Clareiras Costeiras. Todas as clareiras que tocam E.4 Vagabundo X
+o Lago (nãoseparadas por uma floresta) sãoclarei - E.4.1 Itens Iniciais. Comece com X , F , M .
+ras costeiras .
+E.4.2 Ação Especial: Instigar. Exaure 1 Fpara iniciar
+D.2.4 Florestas Costeiras. Florestas que tocam o Lago uma batalha em sua clareira. Vocêescolhe oata -
+sãoflorestas costeiras . Cada floresta costeira é cante e odefensor evocêescolhe aordem em que
+adjacente aduas outras florestas costeiras vizinhas eles removem construções emarcadores. (Receba 1
+(separadas por uma clareira costeira) . PV para cada construçãoou marcador removido de cada
+D.2.5 Balsa. Uma vez por turno, um jogador realizando jogador epor peçahostil de cada jogador removida.)
+um movimento partindo da clareira costeira onde
+esteja abalsa, pode se mover para outra clareira E.5 Árbitro Xcosteira, movendo abalsa junto (eseguindo as re -
+gras normais de movimento) . Apósrealizar este mo - E.5.1 Itens Iniciais. Comece com M , F , S , S .
+vimento, este jogador compra uma carta. Abalsa E.5.2 Ação Especial: Proteção. Imediatamente antes
+nãopode ser atacada ou removida. que os dados sejam rolados em uma batalha, ode -
+fensor pode recrutar o Árbitro para aclareira da
+D.3 Mapa das Montanhas Lbatalha. Oárbitro recebe 1 PV eadiciona todas as
+suas Snão danificadas à quantidade máxima de
+D.3.1 Alterações na Preparação. Posicione os 6 mar - dano rolado para odefensor. O Árbitro nãopode
+cadores de caminho fechado cobrindo os 6 cami -
+nhos de cores mais escuras. Posicione a Torre na se voluntariar sozinho.
+clareira central mostrando 2 torres. E.6 Patife X
+D.3.2 Caminhos Fechados. Um caminho coberto com
+um marcador de caminho fechado é um caminho E.6.1 Itens Iniciais. Comece com M , M , F , C .
+fechado . Clareiras ligadas por caminhos fechados E.6.2 Ação Especial: Terra Queimada. Exaure 1 F e anão sãoconsideradas adjacentes. Caminhos fecha - coloque em sua clareira. Remova todas as peças
+dos cercam edividem florestas como se fossem ca - inimigas desta clareira. Pelo resto da partida, ne -
+minhos ( logo o Malandro pode deslizar cruzando eles) . nhuma peçapode ser posicionada ou movida para
+D.3.3 Removendo Caminhos Fechados. Uma vez por esta clareira. (Vocêpermanece nesta clareira. Uma vez
+turno, durante o Dia, um jogador pode gastar que se mova, vocêtambém nãopoderávoltar.)
+uma carta para remover um marcador de caminho
+fechado permanentemente, ereceber 1 PV. Para E.7 Aventureiro Bpoder fazer isto, este jogador deve ter pelo menos E.7.1 Itens Iniciais. Comece com M , F , H .
+uma peçaem uma das clareiras ligadas ao marca -
+dor de caminho fechado. E.7.2 Ação Especial: improvisar. Uma vez por turno,
+quanto fizer aação de Tarefas, vocêpode tratar um
+D.3.4 A Passagem. Aclareira marcada com atorre é aitem nãoexaurido como qualquer outro item nãopassagem . Ao final do Anoitecer de um jogador, exaurido. Quando vocêexaurir ele para completar
+caso ele governe a Passagem, ele recebe 1 PV. atarefa, também odanifique.
+D.3.5 Florestas. Todos os terrenos cercados por cami -
+nhos eclareiras no mapa das Montanhas sãocon - E.8 Ronin Bsiderados Florestas (2.2), independente da pre - E.8.1 Itens Iniciais. Comece com M , M F , S .
+sençade árvores em sua ilustração.
+E.8.2 Ação Especial: Ataque Rápido. Vocêpode exau -
+rir 1 Spara gerar 1 dano adicional em batalha
+E. Referência Dos Malandros (após arolagem).
+E.1 Ladrão E.9 Saqueador B
+E.1.1 Itens Iniciais. Comece com M , F , T , S . E.9.1 Itens Iniciais. Comece com X , F , S , C .
+E.1.2 Ação Especial: Roubo. Exaure Fpara pegar uma E.9.2 Ação Especial: Esgueirar. Exaure 1 Fpara se
+carta aleatória de um jogador na sua clareira. mover para qualquer clareira do mapa (incluindo
+hostis) sem exaurir M . 15
+
+Lendo a Lei Referências Chave
+Estas regras rápidas irãolhe ajudar aler a Lei: Criar (4.1)
+P1. Eu gostaria de fazer algo eas regras nãodizem que Jogue uma carta eative as peças artesanais dos naipes
+eu nãoposso. Posso fazer? listados no canto inferior esquerdo. (Malandro exaure
+R1. Dentro dos limites de uma ação, podemos dizer que sim. H .) Onaipe de uma peçaartesanal corresponde à sua
+clareira evocêpode ativar cada peçaartesanal apenas
+P2. Outro jogador pode nãoconsentir com uma ação? uma vez por turno.
+R2. Root nãopossui nenhuma açãoque exija consentimento. Se vocêcria um efeito imediato , resolva-o edescarte a
+Apenas faça. carta. Frequentemente estes efeitos farãocom que vocêpegue um item do suprimento compartilhado ereceba
+P3. Determinada coisa parece que deveria acontecer, mas PVs. Caso nãoexista mais oitem listado no suprimento
+as regras nãome dizem para fazer isto. Oque eu faço? compartilhado, então acarta nãopode ser criada.
+R3. Siga literalmente aletra da Lei, nãoseus instintos. Caso vocêcrie um efeito permanente , posicione acar -
+ta em sua área de jogo. Vocêpode usar seus efeitos.
+P4. Uma regra usa um termo ou açãoespecífica. Isto também Vocênão pode criar um efeito permanente se você jáincluiria outra que é relacionada com esta açãoou termo? possuir um com omesmo nome.
+R4. Não! Assuma que nósestamos nos referindo apenas ao ter -
+mo enão auma gama de termos relacionados. Por exemplo, Mover (4.2)
+ mover e posicionar sãocoisas diferentes. Pegue qualquer quantidade de guerreiros seus ou seu
+Caso vocêpossua outras questões, entre em contato peãode uma clareira emova-os para uma clareira ad -
+conosco no site da Meeple BR. jacente.
+Vocêdeve governar aclareira de origem, de destino,
+ou ambas. Uma peçapode ser movida uma quantidade
+Cole dedica este jogo para seus irmãos eirmãs mais qualquer de vezes durante um turno.
+novos, que nunca deixarãoele esquecer como jogar.
+Kyle dedica este jogo aseus filhos, que sempre Batalha (4.3)
+requisitaram desenhos de animais fofinhos. Vocêpode batalhar em clareiras onde vocêpossua
+guerreiros ou seu peão.
+1 Passo: Defensor pode Emboscar. Atacante pode
+Créditos cancelar aemboscada do defensor jogando, também,
+Autor: Cole Wehrle uma carta de emboscada.
+Ilustrações de Kyle Ferrin 2 Passo: Rolar dados esomar danos adicionais. Ata -
+Editado por Joshua Yearsley cante farádanos iguais ao maior resultado e odefensor,
+Baseado em um conceito de Patrick Leder iguais ao menor resultado.
+Aquantidade máxima de dano que vocêpode ter na
+Desenvolvido pelo time de St. Paul da Leder Games Patrick
+Leder, Cole Wehrle, Jake Tonding, Clayton Capra e Nick Bra - rolagem dos dados é igual aquantidade de guerreiros
+chmann epelo intrépido Joshua Yearsley. seus na clareira da batalha.
+Design Gráfico e Layout de Cole Wehrle, Kyle Ferrin, Nick Bra - Danos adicionais nãosão limitados pela quantidade de
+chmann e Jaime Willems. guerreiros. Caso odefensor nãotenha nenhum guerreiro
+na clareira da batalha, oatacante faz 1 dano adicional.
+Revisão Original de Kate Unrau.
+3 Passo: Receber danos simultaneamente. Cada dano re -
+Testado por Gayson Page eseu fantástico grupo (incluindo Mar - move uma peça guerreiros primeiro, depois construções
+tin, Jared, Richard, Tony, Harvey eoutros), Chas Threlkeld, Drew
+Wehrle, Blake Wehrle, Corey Porter, Kyle Kirk, Matthew Root, emarcadores aescolha do jogador que recebeu odano.
+Mark von Minden, Davey Janik-Jones, os stawart player of the First Lembre-se: Receba 1 PV cada vez que você
+Minnesota, Jim Bolland, Melissa Lewis-Gentry e Modern Myths,
+Jennifer Gutterman e o Colégio Hampshire, Matthew Snow, Justin remover uma construçãoou marcador inimigo.
+Down e o Brass Cat, todo otime do Own & Raven, Josh Houser,
+Brian Peterson, Ethan Zimmerman, Brandi Leder, Heather Brian Preparação (5.1)
+emuito outros que jogaram Root durante seu desenvolvimento. 1 Passo: Atribuir Facções, determine ojogador inicial e a
+Expansão Submundo por Patrick Leder (autor), Nick Bra - ordem de turno aleatoriamente. Entregue tabuleiros epeças.
+chmann (desenvolvimento), etestado por Andrew Olson, Joel 2 Passo: Posicione os Marcadores de Pontos no valor 0 .
+McGuire, Nathaniel Hicklin, Jacob Resler, Rae Kawalek, Nick 3 Passo: Compre edistribua 3 cartas para cada jogador.
+Sopkowiak, Aaron Greatorex-Voith, Nicole Szajner e o Brooklyn 4 Passo: Posicione Ruínas em cada local do mapa que
+Game Lab (Robert Hewitt, Jack DeWald, Joseph Esbenshade, possua um R .
+Nahvid Etedali, David Kanof, Mark Leiman, Jill Pullara). 5 Passo: Forme o Suprimento de Itens no topo do mapa.
+Tradução eadaptação de Romir G. E. Paulino. 6 Passo: Pegue as demais cartas eos 2 dados.
+Revisãode Márcio Botelho, Romir G. E. Paulino e Thiago Leite. 7 Passo: Prepare as Facções na ordem alfabética (A,
+Diagramaçãopor Isabela Ferreira. B, C, ...).
+16
