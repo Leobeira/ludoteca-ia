@@ -216,7 +216,7 @@ function Biblioteca() {
               target="_blank"
               rel="noreferrer"
             >
-              📖 {formatarNomeManual(manual)}
+              📜 {formatarNomeManual(manual)}
             </a>
           </div>
         ))}
