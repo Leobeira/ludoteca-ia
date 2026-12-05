@@ -249,3 +249,23 @@ button:active,
   line-height: 1.6;
 
 }
+
+.welcome-container {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: clamp(36px, 9vh, 84px);
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) and (orientation: portrait) {
+  .welcome-container {
+    padding-top: 32px;
+  }
+
+  .welcome-titulo {
+    margin-top: 0;
+  }
+}

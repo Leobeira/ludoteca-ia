@@ -143,11 +143,11 @@ function Biblioteca() {
             backgroundColor: "rgba(15, 12, 9, 0.72)",
             color: "#ffe894",
             border: "1.5px solid rgba(212, 175, 55, 0.75)",
-            borderRadius: "10px",
+            borderRadius: "8px",
             padding: "8px 12px",
             cursor: "pointer",
             fontWeight: "bold",
-            fontSize: "0.9rem",
+            fontSize: "0.7rem",
           }}
         >
           📱 QR Code

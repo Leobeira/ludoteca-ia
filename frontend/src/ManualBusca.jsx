@@ -466,7 +466,7 @@ export default function ManualBusca({ manual }) {
               }}
             >
               <h3 style={{ color: "#ffe894", margin: 0, fontSize: "1.2rem" }}>
-                📖 {secaoAtiva.titulo}
+                📜 {secaoAtiva.titulo}
               </h3>
               <button
                 type="button"
